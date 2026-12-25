@@ -97,13 +97,34 @@ export function sampleMoralDistractors(targetFable, allFables, count = 3, rng = 
    Comprehension Check (Per-Fable Quiz)
    ========================================================================== */
 
+/**
+ * Return cloned questions with each question's choices shuffled and
+ * `answerIndex` updated to match the moved correct choice.
+ */
+export function shuffleQuizQuestions(rawQuestions, rng = Math.random) {
+  if (!Array.isArray(rawQuestions)) return [];
+  return rawQuestions.map((q) => {
+    const tagged = (q.choices || []).map((text, idx) => ({
+      text,
+      isCorrect: idx === q.answerIndex,
+    }));
+    const shuffled = shuffleArray(tagged, rng);
+    return {
+      ...q,
+      choices: shuffled.map((item) => item.text),
+      answerIndex: shuffled.findIndex((item) => item.isCorrect),
+    };
+  });
+}
+
 export function renderComprehensionCheck(container, fable, { isCompleted = false, onComplete } = {}) {
-  const questions = Array.isArray(fable?.quiz) ? fable.quiz : [];
-  if (questions.length === 0) {
+  const rawQuestions = Array.isArray(fable?.quiz) ? fable.quiz : [];
+  if (rawQuestions.length === 0) {
     container.innerHTML = "";
     return;
   }
 
+  let questions = shuffleQuizQuestions(rawQuestions);
   const answers = new Array(questions.length).fill(null);
 
   function draw() {
@@ -213,6 +234,7 @@ export function renderComprehensionCheck(container, fable, { isCompleted = false
     });
 
     container.querySelector("#retake-quiz-btn")?.addEventListener("click", () => {
+      questions = shuffleQuizQuestions(rawQuestions);
       answers.fill(null);
       draw();
       container.scrollIntoView({ behavior: "smooth", block: "nearest" });
