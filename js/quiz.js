@@ -42,45 +42,56 @@ function oakLeafIcon(complete = false, size = 22) {
 }
 
 /**
- * Sample `count` unique distractor morals from `allFables` excluding `targetFable`.
- * Prefers distinct moral themes first so choices feel fair and varied.
+ * Sample `count` unique distractor morals for `targetFable` using `primaryPool`
+ * first (preferring distinct themes), and topping up any remaining slots from
+ * `fallbackPool` if `primaryPool` does not contain enough unique distractors.
  * Returns a shuffled array of `{ id, shortMoral, theme, isCorrect }`.
  */
-export function sampleMoralDistractors(targetFable, allFables, count = 3, rng = Math.random) {
+export function sampleMoralChoices(
+  targetFable,
+  primaryPool,
+  fallbackPool = [],
+  count = 3,
+  rng = Math.random
+) {
   const targetNorm = normalizeMoral(targetFable.shortMoral);
   const usedNorms = new Set([targetNorm]);
-  const differentTheme = [];
-  const sameTheme = [];
-
-  for (const candidate of allFables) {
-    if (!candidate || candidate.id === targetFable.id) continue;
-    const norm = normalizeMoral(candidate.shortMoral);
-    if (!norm || norm.length < 8 || usedNorms.has(norm)) continue;
-    // Skip near-identical substring matches
-    if (norm.includes(targetNorm) || targetNorm.includes(norm)) continue;
-    if (candidate.theme !== targetFable.theme) {
-      differentTheme.push(candidate);
-    } else {
-      sameTheme.push(candidate);
-    }
-  }
-
   const distractors = [];
-  const poolOrder = [shuffleArray(differentTheme, rng), shuffleArray(sameTheme, rng)];
-  for (const pool of poolOrder) {
-    for (const item of pool) {
-      if (distractors.length >= count) break;
-      const norm = normalizeMoral(item.shortMoral);
-      if (usedNorms.has(norm)) continue;
-      usedNorms.add(norm);
-      distractors.push({
-        id: item.id,
-        shortMoral: item.shortMoral,
-        theme: item.theme,
-        isCorrect: false,
-      });
+
+  const pullFromPool = (pool) => {
+    const differentTheme = [];
+    const sameTheme = [];
+    for (const candidate of pool || []) {
+      if (!candidate || candidate.id === targetFable.id) continue;
+      const norm = normalizeMoral(candidate.shortMoral);
+      if (!norm || norm.length < 8 || usedNorms.has(norm)) continue;
+      if (norm.includes(targetNorm) || targetNorm.includes(norm)) continue;
+      if (candidate.theme !== targetFable.theme) {
+        differentTheme.push(candidate);
+      } else {
+        sameTheme.push(candidate);
+      }
     }
-    if (distractors.length >= count) break;
+
+    for (const bucket of [shuffleArray(differentTheme, rng), shuffleArray(sameTheme, rng)]) {
+      for (const item of bucket) {
+        if (distractors.length >= count) return;
+        const norm = normalizeMoral(item.shortMoral);
+        if (usedNorms.has(norm)) continue;
+        usedNorms.add(norm);
+        distractors.push({
+          id: item.id,
+          shortMoral: item.shortMoral,
+          theme: item.theme,
+          isCorrect: false,
+        });
+      }
+    }
+  };
+
+  pullFromPool(primaryPool);
+  if (distractors.length < count && fallbackPool.length > 0) {
+    pullFromPool(fallbackPool);
   }
 
   const targetChoice = {
@@ -91,6 +102,15 @@ export function sampleMoralDistractors(targetFable, allFables, count = 3, rng = 
   };
 
   return shuffleArray([targetChoice, ...distractors], rng);
+}
+
+/**
+ * Sample `count` unique distractor morals from `allFables` excluding `targetFable`.
+ * Prefers distinct moral themes first so choices feel fair and varied.
+ * Returns a shuffled array of `{ id, shortMoral, theme, isCorrect }`.
+ */
+export function sampleMoralDistractors(targetFable, allFables, count = 3, rng = Math.random) {
+  return sampleMoralChoices(targetFable, allFables, [], count, rng);
 }
 
 /* ==========================================================================
@@ -248,20 +268,27 @@ export function renderComprehensionCheck(container, fable, { isCompleted = false
    Moral Match-Up Mode (Cross-Fable Quiz)
    ========================================================================== */
 
-export function renderMoralMatchUp(container, allFables, { bestScore = 0, onBestScore, onNavigateFable } = {}) {
+export function renderMoralMatchUp(
+  container,
+  allFables,
+  {
+    completedIds = new Set(),
+    bestScore = 0,
+    profileName = "",
+    nextFable = null,
+    onBestScore,
+    onNavigateFable,
+  } = {}
+) {
   const validFables = allFables.filter((f) => f && f.shortMoral && f.title);
-  const themeCounts = new Map();
-  for (const f of validFables) {
-    themeCounts.set(f.theme, (themeCounts.get(f.theme) || 0) + 1);
-  }
-  const eligibleThemes = [...themeCounts.entries()]
-    .filter(([, count]) => count >= 4)
-    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const completedSet = completedIds instanceof Set ? completedIds : new Set(completedIds || []);
+  const goldenFables = validFables.filter((f) => completedSet.has(f.id));
 
   const game = {
     phase: "setup", // setup | playing | summary
+    includeAll: false, // Default: pull strictly from completed golden leaves
     selectedTheme: "All",
-    roundCount: 5,
+    roundCount: "5", // "5" | "10" | "all"
     deck: [],
     index: 0,
     score: 0,
@@ -272,14 +299,32 @@ export function renderMoralMatchUp(container, allFables, { bestScore = 0, onBest
     bestPct: bestScore,
   };
 
+  function getActivePool() {
+    return game.includeAll ? validFables : goldenFables;
+  }
+
+  function getEligibleThemes(pool) {
+    const themeCounts = new Map();
+    for (const f of pool) {
+      themeCounts.set(f.theme, (themeCounts.get(f.theme) || 0) + 1);
+    }
+    const minCount = game.includeAll ? 4 : 1;
+    return [...themeCounts.entries()]
+      .filter(([, count]) => count >= minCount)
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  }
+
   function startRound() {
+    const activePool = getActivePool();
+    if (activePool.length === 0) return;
     const pool =
       game.selectedTheme === "All"
-        ? validFables
-        : validFables.filter((f) => f.theme === game.selectedTheme);
-    const shuffled = shuffleArray(pool);
-    const count = Math.min(game.roundCount, shuffled.length);
-    game.deck = shuffled.slice(0, count);
+        ? activePool
+        : activePool.filter((f) => f.theme === game.selectedTheme);
+    const shuffled = shuffleArray(pool.length > 0 ? pool : activePool);
+    const maxLen =
+      game.roundCount === "all" ? shuffled.length : Math.min(Number(game.roundCount) || 5, shuffled.length);
+    game.deck = shuffled.slice(0, maxLen);
     game.index = 0;
     game.score = 0;
     game.streak = 0;
@@ -293,48 +338,107 @@ export function renderMoralMatchUp(container, allFables, { bestScore = 0, onBest
   function prepareQuestion() {
     const target = game.deck[game.index];
     if (!target) return;
-    game.currentChoices = sampleMoralDistractors(target, validFables, 3);
+    const primaryPool = game.includeAll ? validFables : goldenFables;
+    game.currentChoices = sampleMoralChoices(target, primaryPool, validFables, 3);
     game.selectedIdx = null;
   }
 
   function draw() {
     if (game.phase === "setup") {
+      const activePool = getActivePool();
+      const eligibleThemes = getEligibleThemes(activePool);
+      if (
+        game.selectedTheme !== "All" &&
+        !eligibleThemes.some(([theme]) => theme === game.selectedTheme)
+      ) {
+        game.selectedTheme = "All";
+      }
+      const noGoldenYet = !game.includeAll && goldenFables.length === 0;
+      const fewGolden = !game.includeAll && goldenFables.length > 0 && goldenFables.length < 4;
+      const deckSummary = game.includeAll
+        ? `Full Grove Override: all ${validFables.length} fables`
+        : `Golden Leaves Deck: ${goldenFables.length} of ${validFables.length} fables`;
+      const allRoundLabel = game.includeAll
+        ? `All ${activePool.length} Fables`
+        : `All ${activePool.length} Golden ${activePool.length === 1 ? "Leaf" : "Leaves"}`;
+
       container.innerHTML = `
         <div class="matchup-wrap">
           <div class="matchup-panel">
             <div class="matchup-hero">
-              ${oakLeafIcon(game.bestPct > 0, 38)}
+              ${oakLeafIcon(goldenFables.length > 0 || game.bestPct > 0, 38)}
               <h1>Moral Match-Up</h1>
-              <p>Read a fable's title and short summary, then choose the matching moral from four classic lessons across the grove.</p>
+              <p>
+                Match each fable to its moral lesson${
+                  profileName ? ` — practicing <strong>${escapeHtml(profileName)}</strong>'s` : " — drawn from your"
+                } completed golden leaves by default.
+              </p>
             </div>
 
-            <div class="matchup-setup-grid">
-              <div>
-                <label class="field-label" for="matchup-theme">Moral Theme</label>
-                <select id="matchup-theme" class="field-select">
-                  <option value="All" ${game.selectedTheme === "All" ? "selected" : ""}>All Themes (${validFables.length} fables)</option>
-                  ${eligibleThemes
-                    .map(
-                      ([theme, count]) => `
-                    <option value="${escapeHtml(theme)}" ${game.selectedTheme === theme ? "selected" : ""}>
-                      ${escapeHtml(theme)} (${count} fables)
-                    </option>
-                  `
-                    )
-                    .join("")}
-                </select>
-              </div>
-              <div>
-                <label class="field-label" for="matchup-length">Round Length</label>
-                <select id="matchup-length" class="field-select">
-                  <option value="5" ${game.roundCount === 5 ? "selected" : ""}>5 Fables (Quick Walk)</option>
-                  <option value="10" ${game.roundCount === 10 ? "selected" : ""}>10 Fables (Woodland Trail)</option>
-                </select>
-              </div>
+            <div class="matchup-deck-bar">
+              <span class="matchup-deck-pill ${game.includeAll ? "is-override" : "is-golden"}">
+                ${oakLeafIcon(!game.includeAll && goldenFables.length > 0, 16)}
+                <span>${escapeHtml(deckSummary)}</span>
+              </span>
+              <label class="matchup-toggle" for="matchup-include-all">
+                <input
+                  type="checkbox"
+                  id="matchup-include-all"
+                  ${game.includeAll ? "checked" : ""}
+                >
+                <span>Include all ${validFables.length} fables (beyond my golden leaves)</span>
+              </label>
             </div>
+
+            ${
+              noGoldenYet
+                ? `
+              <div class="matchup-empty-callout" role="status">
+                <h2>Earn your first Golden Leaf to start reviewing</h2>
+                <p>Moral Match-Up quizzes you on fables you have already completed so nothing gets spoiled. Complete a fable's Comprehension Check first—or turn on the override toggle above to practice all ${validFables.length} fables right away.</p>
+                ${
+                  nextFable
+                    ? `<button type="button" class="btn btn-primary btn-sm" id="matchup-next-fable-btn">Read Fable ${nextFable.number}: ${escapeHtml(nextFable.title)} →</button>`
+                    : ""
+                }
+              </div>
+            `
+                : `
+              ${
+                fewGolden
+                  ? `<p class="matchup-note">Distractor choices will include a few other fables until you earn 4 golden leaves.</p>`
+                  : ""
+              }
+              <div class="matchup-setup-grid">
+                <div>
+                  <label class="field-label" for="matchup-theme">Moral Theme</label>
+                  <select id="matchup-theme" class="field-select">
+                    <option value="All" ${game.selectedTheme === "All" ? "selected" : ""}>All Themes (${activePool.length} ${activePool.length === 1 ? "fable" : "fables"})</option>
+                    ${eligibleThemes
+                      .map(
+                        ([theme, count]) => `
+                      <option value="${escapeHtml(theme)}" ${game.selectedTheme === theme ? "selected" : ""}>
+                        ${escapeHtml(theme)} (${count} ${count === 1 ? "fable" : "fables"})
+                      </option>
+                    `
+                      )
+                      .join("")}
+                  </select>
+                </div>
+                <div>
+                  <label class="field-label" for="matchup-length">Round Length</label>
+                  <select id="matchup-length" class="field-select">
+                    <option value="5" ${game.roundCount === "5" ? "selected" : ""}>Up to 5 Fables (Quick Walk)</option>
+                    <option value="10" ${game.roundCount === "10" ? "selected" : ""}>Up to 10 Fables (Woodland Trail)</option>
+                    <option value="all" ${game.roundCount === "all" ? "selected" : ""}>${escapeHtml(allRoundLabel)}</option>
+                  </select>
+                </div>
+              </div>
+            `
+            }
 
             <div style="display:flex;align-items:center;justify-content:center;gap:0.75rem;flex-wrap:wrap;">
-              <button type="button" class="btn btn-amber" id="start-matchup-btn" ${validFables.length < 4 ? "disabled" : ""}>
+              <button type="button" class="btn btn-amber" id="start-matchup-btn" ${activePool.length === 0 ? "disabled" : ""}>
                 Start Match-Up
               </button>
               <a href="#library" class="btn btn-ghost">Back to Library</a>
@@ -349,11 +453,18 @@ export function renderMoralMatchUp(container, allFables, { bestScore = 0, onBest
         </div>
       `;
 
+      container.querySelector("#matchup-include-all")?.addEventListener("change", (e) => {
+        game.includeAll = Boolean(e.target.checked);
+        draw();
+      });
+      container.querySelector("#matchup-next-fable-btn")?.addEventListener("click", () => {
+        if (nextFable && typeof onNavigateFable === "function") onNavigateFable(nextFable.id);
+      });
       container.querySelector("#matchup-theme")?.addEventListener("change", (e) => {
         game.selectedTheme = e.target.value;
       });
       container.querySelector("#matchup-length")?.addEventListener("change", (e) => {
-        game.roundCount = Number(e.target.value);
+        game.roundCount = e.target.value;
       });
       container.querySelector("#start-matchup-btn")?.addEventListener("click", startRound);
       return;
@@ -377,7 +488,7 @@ export function renderMoralMatchUp(container, allFables, { bestScore = 0, onBest
             </p>
             <div class="matchup-result-actions">
               <button type="button" class="btn btn-amber" id="play-again-btn">Play Again</button>
-              <button type="button" class="btn" id="change-settings-btn">Change Theme</button>
+              <button type="button" class="btn" id="change-settings-btn">Change Settings</button>
               <a href="#library" class="btn btn-ghost">Back to Library</a>
             </div>
           </div>
@@ -401,7 +512,12 @@ export function renderMoralMatchUp(container, allFables, { bestScore = 0, onBest
       <div class="matchup-wrap">
         <div class="matchup-panel">
           <div class="matchup-hud">
-            <span class="chapter-num">Round ${game.index + 1} of ${game.deck.length}</span>
+            <div style="display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;">
+              <span class="chapter-num">Round ${game.index + 1} of ${game.deck.length}</span>
+              <span class="hud-deck-badge ${game.includeAll ? "is-override" : "is-golden"}">
+                ${game.includeAll ? "All Fables" : "Golden Leaves"}
+              </span>
+            </div>
             <div class="hud-stats">
               <span class="hud-pill">Score: ${game.score}</span>
               <span class="hud-pill">Streak: ${game.streak}</span>
