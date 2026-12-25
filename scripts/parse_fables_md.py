@@ -676,10 +676,19 @@ def build_quiz(
     understanding_text: str,
     app_text: str,
 ) -> list[dict[str, Any]]:
-    if number in SHOWCASE_QUIZZES:
-        return SHOWCASE_QUIZZES[number]
-
     rng = random.Random(number * 7919 + 17)
+    if number in SHOWCASE_QUIZZES:
+        shuffled_showcase: list[dict[str, Any]] = []
+        for q in SHOWCASE_QUIZZES[number]:
+            tagged = [(text, i == q["answerIndex"]) for i, text in enumerate(q["choices"])]
+            rng.shuffle(tagged)
+            shuffled_showcase.append({
+                "question": q["question"],
+                "choices": [item[0] for item in tagged],
+                "answerIndex": next(i for i, item in enumerate(tagged) if item[1]),
+                "explanation": q["explanation"],
+            })
+        return shuffled_showcase
     all_themes = list(THEME_DESCRIPTIONS.keys())
     other_themes = [t for t in all_themes if t != theme]
     distractor_themes = rng.sample(other_themes, 2)
