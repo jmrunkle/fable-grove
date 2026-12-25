@@ -13,6 +13,7 @@ export const AUDIO_BASE_URL = "https://pub-2647d98ba3c04f4ca0e9f0cbf772352c.r2.d
 export const STORAGE_KEYS = {
   progress: "fable_grove_progress_v1",
   speed: "fable_grove_speed_v1",
+  profiles: "fable_grove_profiles_v1",
 };
 
 export const PLAYBACK_SPEEDS = [0.85, 1, 1.25];
