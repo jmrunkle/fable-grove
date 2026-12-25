@@ -492,6 +492,31 @@ def first_sentence(text: str, max_len: int = 210) -> str:
     return sent
 
 
+def clean_short_sentence(text: str, max_len: int = 135) -> str:
+    """Trim a moral statement cleanly on a clause boundary rather than mid-phrase."""
+    clean = strip_markdown_inline(text).strip()
+    if not clean:
+        return ""
+    parts = re.split(r"(?<=[.!?])\s+(?=[A-Z“\"])", clean)
+    sent = parts[0].strip() if parts else clean
+    if len(sent) <= max_len:
+        return sent if sent.endswith((".", "!", "?")) else f"{sent}."
+
+    # Try cutting cleanly at a comma/semicolon/dash clause boundary
+    window = sent[:max_len]
+    for sep in ("; ", ", which ", ", who ", ", especially ", ", rather than ", ", emphasizing ", ", warning ", ", highlighting ", ", advocating ", ", showing ", ", while ", "—", ", "):
+        pos = window.rfind(sep)
+        if pos >= 38:
+            candidate = window[:pos].rstrip(",;: ").strip()
+            if not candidate.endswith((".", "!", "?")):
+                candidate += "."
+            return candidate
+
+    # Last resort: clean word boundary ellipsis
+    cut = window.rsplit(" ", 1)[0].rstrip(",;: ")
+    return f"{cut}…"
+
+
 def title_in_text(title: str, text: str) -> bool:
     t_norm = re.sub(r"[^a-z0-9\s]", "", title.lower()).strip()
     x_norm = re.sub(r"[^a-z0-9\s]", "", text.lower()).strip()
@@ -521,7 +546,7 @@ def classify_theme(number: int, moral_text: str, understanding_text: str) -> str
 def distill_short_moral(number: int, title: str, theme: str, explicit_short_moral: str, moral_text: str) -> str:
     # Priority 1: Explicit short `## The Moral` section
     if explicit_short_moral:
-        candidate = first_sentence(explicit_short_moral, max_len=150)
+        candidate = clean_short_sentence(explicit_short_moral.split("\n\n")[0], max_len=135)
         if candidate and not title_in_text(title, candidate):
             return candidate
 
@@ -532,39 +557,54 @@ def distill_short_moral(number: int, title: str, theme: str, explicit_short_mora
     # Priority 3: Cleanly distilled 1-sentence maxim from `## The Moral of this Fable`
     if moral_text:
         para = strip_markdown_inline(moral_text.split("\n\n")[0])
-        # Remove framing clauses that leak the fable title
-        patterns = [
-            r'^(?:The\s+)?(?:central|core|primary|ultimate|overarching|timeless|key|main|essential)?\s*moral\s+(?:lesson\s+)?of\s+(?:this\s+fable|[“"][^”"]+[”"]|[^.,:]+?)\s+',
-            r'^(?:The\s+)?(?:fable|tale|story)\s+(?:of\s+[^.,:]+?\s+)?',
-            r'^This\s+(?:fable|tale|story)\s+',
-            r'^Aesop[’\']s\s+(?:fable|tale)\s+(?:of\s+[^.,:]+?\s+)?',
-        ]
+        # Remove framing clauses that leak the fable title (including quoted titles containing "The")
+        title_esc = re.escape(title)
         cleaned = para
-        for pat in patterns:
+        framing_patterns = [
+            rf'^(?:The\s+)?(?:central|core|primary|ultimate|overarching|timeless|key|main|essential)?\s*moral\s+(?:lesson\s+)?of\s+(?:the\s+fable\s+|the\s+tale\s+)?(?:[“"]{title_esc}[”"]|{title_esc}|[“"][^”"]+[”"]|this\s+(?:fable|tale|story))\s*',
+            rf'^(?:The\s+)?(?:fable|tale|story)\s+(?:of\s+)?(?:[“"]{title_esc}[”"]|{title_esc}|[“"][^”"]+[”"])\s*',
+            r'^(?:The\s+)?(?:fable|tale|story)\s+of\s+the\s+[^.,:]+?(?=\s+(?:serves|teaches|warns|cautions|reminds|shows|highlights|illustrates|underscores|emphasizes|reveals|critiques|illuminates|demonstrates|conveys|offers|presents|exposes|is\b))\s*',
+            r'^This\s+(?:fable|tale|story)\s+',
+            r'^Aesop[’\']s\s+(?:fable|tale)\s+(?:of\s+[“"][^”"]+[”"]\s*)?',
+        ]
+        for pat in framing_patterns:
             updated = re.sub(pat, "", cleaned, flags=re.IGNORECASE).strip()
             if updated != cleaned:
                 cleaned = updated
                 break
 
+        # Strip any leftover leading adverbs before verb normalization
+        cleaned = re.sub(
+            r"^(?:powerfully|primarily|vividly|strongly|deeply|sharply|clearly|profoundly|poignantly|ultimately|directly|cogently|eloquently|succinctly|starkly|gently|firmly|simply|essentially)\s+",
+            "",
+            cleaned,
+            flags=re.IGNORECASE,
+        ).strip()
+
         # Strip leftover quoted titles anywhere in the sentence
-        title_esc = re.escape(title)
-        cleaned = re.sub(rf'[“"]?{title_esc}[”"]?', "this lesson", cleaned, flags=re.IGNORECASE)
+        cleaned = re.sub(rf'[“"]?{title_esc}[”"]?', "", cleaned, flags=re.IGNORECASE).strip()
+        cleaned = re.sub(r"\s{2,}", " ", cleaned)
 
         # Remove scholarly framing tails
         cleaned = re.sub(
-            r",?\s*(?:all of which are |as )?(?:deeply rooted|illuminated|echoed|underscored)\s+in\s+.*$",
+            r",?\s*(?:all of which are |as )?(?:deeply rooted|illuminated|echoed|underscored|grounded)\s+in\s+.*$",
             ".",
             cleaned,
             flags=re.IGNORECASE,
         )
 
-        # Normalize leading verbs into natural standalone maxim phrasing
+        # Normalize leading verbs into crisp standalone maxim phrasing
         verb_prefixes = [
-            (r"^(?:underscores|emphasizes|highlights|teaches us about|reveals|illustrates|explores|centers on|revolves around|focuses on|is rooted in|delves into|speaks to|lies in)\s+", "Remember the value of "),
+            (r"^(?:serves as|stands as|acts as)\s+(?:a\s+)?(?:powerful|timeless|clear|stark|cautionary|poignant|profound|classic|vivid)?\s*(?:lesson|caution|cautionary tale|warning|reminder|critique|illustration)\s+(?:against|about|in|on|of)\s+", "Guard against "),
             (r"^(?:is\s+(?:a\s+)?(?:profound|powerful|timeless|clear|stark|gentle|vital|crucial)?\s*(?:lesson|caution|warning|reminder)\s+(?:in|against|about|of)\s+)", "Take heed of "),
-            (r"^(?:serves as (?:a\s+)?(?:powerful|timeless|clear|stark|cautionary)?\s*(?:lesson|warning|reminder)\s+(?:against|about|in|on)\s+)", "Guard against "),
             (r"^(?:warns(?:\s+us)?\s+against|cautions(?:\s+us)?\s+against)\s+", "Beware of "),
+            (r"^(?:warns(?:\s+us)?\s+that|cautions(?:\s+us)?\s+that)\s+", ""),
+            (r"^(?:critiques|condemns|exposes)\s+", "Guard against "),
+            (r"^(?:highlights|underscores|emphasizes|illuminates|illustrates|reveals|demonstrates)\s+the\s+(?:critical\s+|vital\s+|profound\s+|essential\s+)?(?:importance|value|necessity|wisdom|power)\s+of\s+", "Remember the importance of "),
+            (r"^(?:highlights|underscores|emphasizes|illuminates|illustrates|reveals|demonstrates)\s+(?:the\s+)?(?:nature\s+of\s+)?", "Recognize "),
+            (r"^(?:centers on|revolves around|focuses on|delves into|speaks to|lies in|is rooted in)\s+", "Reflect on "),
             (r"^(?:resounds with|conveys|offers|presents)\s+(?:timeless\s+truths\s+about\s+|a\s+lesson\s+in\s+)?", "Take to heart "),
+            (r"^(?:extols|praises|celebrates|commends|advocates)\s+", "Practice "),
             (r"^is\s+the\s+", "Seek the "),
             (r"^is\s+to\s+", "Strive to "),
             (r"^encourages(?:\s+us)?\s+to\s+", "Strive to "),
@@ -577,17 +617,22 @@ def distill_short_moral(number: int, title: str, theme: str, explicit_short_mora
                 cleaned = re.sub(pat, repl, cleaned, flags=re.IGNORECASE).strip()
                 break
 
-        cleaned = first_sentence(cleaned, max_len=148).strip()
+        cleaned = re.sub(r"\b(?:Recognize|Remember the importance of)\s+(?:the\s+)?(?:dangers|perils|folly)\s+of\s+", "Beware the dangers of ", cleaned, flags=re.IGNORECASE)
+        cleaned = re.sub(r"^Guard against\s+(?:the\s+)?(?:sin|vice|dangers|perils)\s+of\s+", "Guard against ", cleaned, flags=re.IGNORECASE)
+        cleaned = re.sub(r"^Beware of\s+(?:the\s+)?(?:dangers|perils)\s+of\s+", "Beware of ", cleaned, flags=re.IGNORECASE)
+        cleaned = re.sub(r"^Remember the importance of\s+(?:the\s+)?cardinal virtue of\s+", "Practice the virtue of ", cleaned, flags=re.IGNORECASE)
+
+        cleaned = clean_short_sentence(cleaned, max_len=135).strip()
         if cleaned:
             cleaned = cleaned[0].upper() + cleaned[1:]
-            if not cleaned.endswith((".", "!", "?", "…")):
-                cleaned += "."
-            # Final safeguard: never leak title or awkward stub
+            bad_starts = ("is ", "are ", "was ", "and ", "of ", "in ", "that ", "to ", "\"", "”", "'")
             if (
                 len(cleaned) >= 20
                 and not title_in_text(title, cleaned)
-                and "this lesson" not in cleaned.lower()
-                and not cleaned.lower().startswith(("is ", "are ", "was ", "and "))
+                and not cleaned.lower().startswith(bad_starts)
+                and '"' not in cleaned[:3]
+                and '”' not in cleaned
+                and not cleaned.endswith("…")
             ):
                 return cleaned
 
@@ -597,11 +642,16 @@ def distill_short_moral(number: int, title: str, theme: str, explicit_short_mora
 def build_summary(title: str, understanding_text: str, story_text: str) -> str:
     if understanding_text:
         para = strip_markdown_inline(understanding_text.split("\n\n")[0])
-        # Gently trim boilerplate opening if it starts with "This fable recounts..."
-        sent = first_sentence(para, max_len=200)
-        if sent and len(sent) >= 35:
-            return sent
-    return first_sentence(story_text, max_len=190)
+        parts = re.split(r"(?<=[.!?])\s+(?=[A-Z“\"])", para)
+        if parts:
+            sent = parts[0].strip()
+            if len(sent) < 75 and len(parts) > 1:
+                sent = f"{sent} {parts[1].strip()}"
+            if len(sent) > 210:
+                sent = clean_short_sentence(sent, max_len=205)
+            if len(sent) >= 35:
+                return sent
+    return clean_short_sentence(story_text, max_len=190)
 
 
 def extract_application_snippet(app_text: str) -> str:
@@ -614,7 +664,7 @@ def extract_application_snippet(app_text: str) -> str:
             body = strip_markdown_inline(m.group(2))
             if body:
                 return f"In {area.lower()}: {first_sentence(body, 150)}"
-    return first_sentence(app_text, 160)
+    return first_sentence(app_text.split("\n\n")[0], 160)
 
 
 def build_quiz(
@@ -635,7 +685,9 @@ def build_quiz(
     distractor_themes = rng.sample(other_themes, 2)
 
     correct_theme_desc = THEME_DESCRIPTIONS[theme][0]
-    moral_explanation = first_sentence(moral_text, 220) if moral_text else short_moral
+    moral_opening = moral_text.split("\n\n")[0] if moral_text else ""
+    moral_explanation = first_sentence(moral_opening, 220) if moral_opening else short_moral
+    moral_explanation = re.sub(r"\s+\d+\.$", ".", moral_explanation).strip()
 
     q1_items = [
         (correct_theme_desc, True),
@@ -652,7 +704,8 @@ def build_quiz(
 
     # Q2: Exposition takeaway / application
     app_snippet = extract_application_snippet(app_text)
-    understanding_snip = first_sentence(understanding_text, 190) if understanding_text else ""
+    understanding_opening = understanding_text.split("\n\n")[0] if understanding_text else ""
+    understanding_snip = first_sentence(understanding_opening, 190) if understanding_opening else ""
     correct_takeaway = short_moral
 
     d_theme_a, d_theme_b = rng.sample(other_themes, 2)
