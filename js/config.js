@@ -8,7 +8,7 @@
  * While empty (""), the reader gracefully uses built-in browser Read Aloud
  * (window.speechSynthesis) with no failed network requests.
  */
-export const AUDIO_BASE_URL = ""; // e.g. "https://audio.yourdomain.com/fables/" (Cloudflare R2 public bucket URL)
+export const AUDIO_BASE_URL = "https://pub-2647d98ba3c04f4ca0e9f0cbf772352c.r2.dev/fables/";
 
 export const STORAGE_KEYS = {
   progress: "fable_grove_progress_v1",
