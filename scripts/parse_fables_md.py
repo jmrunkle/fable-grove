@@ -654,6 +654,14 @@ def build_summary(title: str, understanding_text: str, story_text: str) -> str:
     return clean_short_sentence(story_text, max_len=190)
 
 
+def strip_trailing_list_number(text: str) -> str:
+    return re.sub(r"\s+\d+\.$", ".", text).strip()
+
+
+def normalize_moral_key(text: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9\s]", "", text.lower())).strip()
+
+
 def extract_application_snippet(app_text: str) -> str:
     if not app_text:
         return ""
@@ -663,77 +671,132 @@ def extract_application_snippet(app_text: str) -> str:
             area = m.group(1).rstrip(":").strip()
             body = strip_markdown_inline(m.group(2))
             if body:
-                return f"In {area.lower()}: {first_sentence(body, 150)}"
-    return first_sentence(app_text.split("\n\n")[0], 160)
+                return strip_trailing_list_number(f"In {area.lower()}: {first_sentence(body, 150)}")
+    return strip_trailing_list_number(first_sentence(app_text.split("\n\n")[0], 160))
+
+
+def pick_moral_distractors(
+    target_shard: dict[str, Any],
+    all_shards: list[dict[str, Any]],
+    rng: random.Random,
+    count: int = 2,
+) -> list[str]:
+    target_id = target_shard["id"]
+    target_theme = target_shard["theme"]
+    target_norm = normalize_moral_key(target_shard["shortMoral"])
+    used_norms = {target_norm}
+
+    diff_theme: list[str] = []
+    same_theme: list[str] = []
+    for cand in all_shards:
+        if cand["id"] == target_id:
+            continue
+        moral = str(cand.get("shortMoral", "")).strip()
+        norm = normalize_moral_key(moral)
+        if not norm or len(norm) < 8 or norm in used_norms:
+            continue
+        if norm in target_norm or target_norm in norm:
+            continue
+        if cand["theme"] != target_theme:
+            diff_theme.append(moral)
+        else:
+            same_theme.append(moral)
+
+    picked: list[str] = []
+    for bucket in (diff_theme, same_theme):
+        pool = list(bucket)
+        rng.shuffle(pool)
+        for moral in pool:
+            if len(picked) >= count:
+                return picked
+            norm = normalize_moral_key(moral)
+            if norm in used_norms:
+                continue
+            used_norms.add(norm)
+            picked.append(moral)
+
+    # Tiny-limit fallback using theme descriptions
+    for t_name, (_, t_moral) in THEME_DESCRIPTIONS.items():
+        if len(picked) >= count:
+            break
+        if t_name != target_theme and normalize_moral_key(t_moral) not in used_norms:
+            used_norms.add(normalize_moral_key(t_moral))
+            picked.append(t_moral)
+    return picked
 
 
 def build_quiz(
-    number: int,
-    title: str,
-    theme: str,
-    short_moral: str,
-    moral_text: str,
-    understanding_text: str,
-    app_text: str,
+    shard: dict[str, Any],
+    all_shards: list[dict[str, Any]],
 ) -> list[dict[str, Any]]:
+    number = shard["number"]
+    title = shard["title"]
+    theme = shard["theme"]
+    short_moral = shard["shortMoral"]
+    sections = shard.get("sections", {})
+    moral_text = sections.get("moral", "")
+    understanding_text = sections.get("understanding", "")
+    app_text = sections.get("application", "")
+
     rng = random.Random(number * 7919 + 17)
+
+    # Clean exposition snippets (prevent trailing " 1." from numbered lists)
+    moral_opening = moral_text.split("\n\n")[0] if moral_text else ""
+    moral_tieback = strip_trailing_list_number(first_sentence(moral_opening, 200)) if moral_opening else ""
+    understanding_opening = understanding_text.split("\n\n")[0] if understanding_text else ""
+    understanding_snip = strip_trailing_list_number(first_sentence(understanding_opening, 180)) if understanding_opening else ""
+    app_snippet = extract_application_snippet(app_text)
+
+    # Question 1 (ALL 399 fables): Explicit Key Moral question
+    distractor_morals = pick_moral_distractors(shard, all_shards, rng, count=2)
+    q1_items = [(short_moral, True)] + [(m, False) for m in distractor_morals]
+    rng.shuffle(q1_items)
+    q1_explanation = f'The moral of "{title}" is: “{short_moral}”'
+    if moral_tieback:
+        q1_explanation = f"{q1_explanation} — {moral_tieback}"
+    q1_explanation = strip_trailing_list_number(q1_explanation)
+    q1 = {
+        "isMoralQuestion": True,
+        "question": f'What is the main moral of "{title}"?',
+        "choices": [item[0] for item in q1_items],
+        "answerIndex": next(i for i, item in enumerate(q1_items) if item[1]),
+        "explanation": q1_explanation,
+    }
+
+    # Remaining questions:
+    # - 8 showcase fables: 2 handcrafted story/exposition questions (3 total)
+    # - Other 391 fables: 1 core virtue/exposition question (2 total)
     if number in SHOWCASE_QUIZZES:
-        shuffled_showcase: list[dict[str, Any]] = []
-        for q in SHOWCASE_QUIZZES[number]:
+        questions: list[dict[str, Any]] = [q1]
+        for q in SHOWCASE_QUIZZES[number][:2]:
             tagged = [(text, i == q["answerIndex"]) for i, text in enumerate(q["choices"])]
             rng.shuffle(tagged)
-            shuffled_showcase.append({
+            questions.append({
                 "question": q["question"],
                 "choices": [item[0] for item in tagged],
                 "answerIndex": next(i for i, item in enumerate(tagged) if item[1]),
-                "explanation": q["explanation"],
+                "explanation": strip_trailing_list_number(q["explanation"]),
             })
-        return shuffled_showcase
+        return questions
+
     all_themes = list(THEME_DESCRIPTIONS.keys())
     other_themes = [t for t in all_themes if t != theme]
     distractor_themes = rng.sample(other_themes, 2)
 
-    correct_theme_desc = THEME_DESCRIPTIONS[theme][0]
-    moral_opening = moral_text.split("\n\n")[0] if moral_text else ""
-    moral_explanation = first_sentence(moral_opening, 220) if moral_opening else short_moral
-    moral_explanation = re.sub(r"\s+\d+\.$", ".", moral_explanation).strip()
-
-    q1_items = [
-        (correct_theme_desc, True),
+    q2_items = [
+        (THEME_DESCRIPTIONS[theme][0], True),
         (THEME_DESCRIPTIONS[distractor_themes[0]][0], False),
         (THEME_DESCRIPTIONS[distractor_themes[1]][0], False),
     ]
-    rng.shuffle(q1_items)
-    q1 = {
-        "question": f'Which virtue or lesson best summarizes the heart of "{title}"?',
-        "choices": [item[0] for item in q1_items],
-        "answerIndex": next(i for i, item in enumerate(q1_items) if item[1]),
-        "explanation": moral_explanation,
-    }
-
-    # Q2: Exposition takeaway / application
-    app_snippet = extract_application_snippet(app_text)
-    understanding_opening = understanding_text.split("\n\n")[0] if understanding_text else ""
-    understanding_snip = first_sentence(understanding_opening, 190) if understanding_opening else ""
-    correct_takeaway = short_moral
-
-    d_theme_a, d_theme_b = rng.sample(other_themes, 2)
-    wrong_a = THEME_DESCRIPTIONS[d_theme_a][1]
-    wrong_b = THEME_DESCRIPTIONS[d_theme_b][1]
-    q2_items = [
-        (correct_takeaway, True),
-        (wrong_a, False),
-        (wrong_b, False),
-    ]
     rng.shuffle(q2_items)
-    q2_explanation = " ".join(p for p in [understanding_snip, app_snippet] if p)[:280]
-    if not q2_explanation:
-        q2_explanation = moral_explanation
+    q2_exp = strip_trailing_list_number(" ".join(p for p in [understanding_snip, app_snippet] if p)[:280])
+    if not q2_exp:
+        q2_exp = moral_tieback or short_moral
     q2 = {
-        "question": "Which takeaway best applies this fable's exposition to daily life?",
+        "question": f'Which virtue or lesson from the exposition best fits "{title}"?',
         "choices": [item[0] for item in q2_items],
         "answerIndex": next(i for i, item in enumerate(q2_items) if item[1]),
-        "explanation": q2_explanation,
+        "explanation": q2_exp,
     }
 
     return [q1, q2]
@@ -786,13 +849,11 @@ def parse_fable_file(path: Path, seq: int, audio_numbers: set[int]) -> dict[str,
 
     theme = classify_theme(number, moral_full or explicit_short, understanding or generic_exposition)
     short_moral = distill_short_moral(number, title, theme, explicit_short, moral_full or generic_exposition)
-    summary = build_summary(title, understanding or generic_exposition, story)
+    summary = strip_trailing_list_number(build_summary(title, understanding or generic_exposition, story))
 
     exposition = build_combined_exposition(understanding, moral_full, characters, application)
     if not exposition:
         exposition = generic_exposition or understanding or moral_full
-
-    quiz = build_quiz(number, title, theme, short_moral, moral_full or explicit_short, understanding or generic_exposition, application)
 
     has_audio = (number in audio_numbers) if audio_numbers else False
 
@@ -804,6 +865,7 @@ def parse_fable_file(path: Path, seq: int, audio_numbers: set[int]) -> dict[str,
         "shortMoral": short_moral,
         "summary": summary,
         "audioFile": f"{fable_id}.mp3",
+        "imageFile": f"{fable_id}.webp",
         "hasAudio": has_audio,
         "story": story,
         "exposition": exposition,
@@ -813,7 +875,7 @@ def parse_fable_file(path: Path, seq: int, audio_numbers: set[int]) -> dict[str,
             "characters": characters,
             "application": application,
         },
-        "quiz": quiz,
+        "quiz": [],
     }
     return shard
 
@@ -821,7 +883,7 @@ def parse_fable_file(path: Path, seq: int, audio_numbers: set[int]) -> dict[str,
 def validate_shard(shard: dict[str, Any]) -> list[str]:
     issues: list[str] = []
     fid = shard.get("id", "?")
-    for field in ("title", "theme", "shortMoral", "story", "exposition"):
+    for field in ("title", "theme", "shortMoral", "story", "exposition", "imageFile"):
         if not str(shard.get(field, "")).strip():
             issues.append(f"{fid}: missing {field}")
     if title_in_text(shard.get("title", ""), shard.get("shortMoral", "")):
@@ -830,13 +892,21 @@ def validate_shard(shard: dict[str, Any]) -> list[str]:
     if not isinstance(quiz, list) or len(quiz) < 2:
         issues.append(f"{fid}: expected >=2 quiz questions, got {len(quiz)}")
     else:
+        q0 = quiz[0]
+        if q0.get("isMoralQuestion") is not True:
+            issues.append(f"{fid}: Q1 missing isMoralQuestion=True")
+        elif q0.get("choices", [None])[q0.get("answerIndex", 0)] != shard.get("shortMoral"):
+            issues.append(f"{fid}: Q1 correct choice does not match canonical shortMoral")
         for i, q in enumerate(quiz):
             choices = q.get("choices", [])
             ans = q.get("answerIndex")
             if not isinstance(ans, int) or not (0 <= ans < len(choices)):
                 issues.append(f"{fid}: Q{i+1} invalid answerIndex={ans}")
-            if not str(q.get("explanation", "")).strip():
+            expl = str(q.get("explanation", "")).strip()
+            if not expl:
                 issues.append(f"{fid}: Q{i+1} missing explanation")
+            elif re.search(r"\s+\d+\.$", expl):
+                issues.append(f"{fid}: Q{i+1} explanation ends with stray numeral: '{expl[-20:]}'")
     return issues
 
 
@@ -864,21 +934,32 @@ def main() -> int:
     args.output.mkdir(parents=True, exist_ok=True)
     audio_numbers = find_audio_numbers(args.audio_dir)
 
+    # Pass 1: parse all Markdown files so Pass 2 can sample real distractor morals across the corpus
+    shards: list[dict[str, Any]] = [
+        parse_fable_file(md_path, seq, audio_numbers)
+        for seq, md_path in enumerate(md_files, start=1)
+    ]
+
     index_entries: list[dict[str, Any]] = []
     all_issues: list[str] = []
     theme_tally: dict[str, int] = {}
 
-    for seq, md_path in enumerate(md_files, start=1):
-        shard = parse_fable_file(md_path, seq, audio_numbers)
+    # Pass 2: build quizzes (with explicit Key Moral Q1), validate, and write shards
+    for shard in shards:
         shard_path = args.output / f"{shard['id']}.json"
 
+        preserved = False
         if args.preserve_quizzes and shard_path.exists():
             try:
                 old = json.loads(shard_path.read_text(encoding="utf-8"))
                 if isinstance(old.get("quiz"), list) and old["quiz"]:
                     shard["quiz"] = old["quiz"]
+                    preserved = True
             except Exception:
                 pass
+
+        if not preserved:
+            shard["quiz"] = build_quiz(shard, shards)
 
         issues = validate_shard(shard)
         all_issues.extend(issues)
@@ -894,6 +975,7 @@ def main() -> int:
             "shortMoral": shard["shortMoral"],
             "summary": shard["summary"],
             "audioFile": shard["audioFile"],
+            "imageFile": shard["imageFile"],
             "hasAudio": shard["hasAudio"],
             "file": f"data/fables/{shard['id']}.json",
         })
