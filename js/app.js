@@ -164,72 +164,125 @@ function renderMarkdownBlock(rawText) {
   if (!rawText) return "";
   const lines = String(rawText).replace(/\r\n/g, "\n").split("\n");
   const out = [];
-  let inUl = false;
-  let inOl = false;
   let para = [];
+  let listType = null; // null | "ol" | "ul"
+  let olStart = 1;
+  let listItems = [];
+  let sawBlankInList = false;
+
+  const fmt = (text) => formatInlineMarkdown(escapeHtml(text));
 
   const flushPara = () => {
     if (para.length > 0) {
-      out.push(`<p>${formatInlineMarkdown(escapeHtml(para.join(" ")))}</p>`);
+      out.push(`<p>${fmt(para.join(" "))}</p>`);
       para = [];
     }
   };
-  const closeLists = () => {
-    if (inUl) {
-      out.push("</ul>");
-      inUl = false;
+
+  const flushList = () => {
+    if (!listType || listItems.length === 0) {
+      listType = null;
+      listItems = [];
+      sawBlankInList = false;
+      return;
     }
-    if (inOl) {
-      out.push("</ol>");
-      inOl = false;
-    }
+    const openTag = listType === "ol" && olStart !== 1 ? `<ol start="${olStart}">` : `<${listType}>`;
+    const itemsHtml = listItems
+      .map((item) => {
+        const renderedParas = item.paras
+          .map((pLines) => pLines.join(" ").trim())
+          .filter(Boolean);
+        let body = "";
+        if (renderedParas.length === 1 && item.subItems.length === 0) {
+          body = fmt(renderedParas[0]);
+        } else {
+          body = renderedParas.map((p) => `<p>${fmt(p)}</p>`).join("");
+        }
+        if (item.subItems.length > 0) {
+          const subHtml = item.subItems.map((s) => `<li>${fmt(s)}</li>`).join("");
+          body += `<ul>${subHtml}</ul>`;
+        }
+        return `<li>${body}</li>`;
+      })
+      .join("\n");
+    out.push(`${openTag}\n${itemsHtml}\n</${listType}>`);
+    listType = null;
+    listItems = [];
+    olStart = 1;
+    sawBlankInList = false;
   };
 
   for (const rawLine of lines) {
+    const indent = rawLine.match(/^(\s*)/)[1].length;
     const line = rawLine.trim();
+
     if (!line) {
-      flushPara();
-      closeLists();
+      if (listType !== null) {
+        sawBlankInList = true;
+      } else {
+        flushPara();
+      }
       continue;
     }
 
-    const olMatch = line.match(/^\d+\.\s+(.*)$/);
-    const ulMatch = line.match(/^[-*]\s+(.*)$/);
     const headingMatch = line.match(/^###?\s+(.*)$/);
+    const olMatch = line.match(/^(\d+)\.\s+(.*)$/);
+    const ulMatch = line.match(/^[-*]\s+(.*)$/);
 
     if (headingMatch) {
       flushPara();
-      closeLists();
-      out.push(`<h3>${formatInlineMarkdown(escapeHtml(headingMatch[1]))}</h3>`);
-    } else if (olMatch) {
+      flushList();
+      out.push(`<h3>${fmt(headingMatch[1])}</h3>`);
+    } else if (listType !== null && indent >= 2 && ulMatch) {
+      const current = listItems[listItems.length - 1];
+      current.subItems.push(ulMatch[1]);
+      sawBlankInList = false;
+    } else if (indent < 2 && olMatch) {
       flushPara();
-      if (inUl) {
-        out.push("</ul>");
-        inUl = false;
+      if (listType === "ul") flushList();
+      if (listType !== "ol") {
+        listType = "ol";
+        olStart = Number(olMatch[1]);
       }
-      if (!inOl) {
-        out.push("<ol>");
-        inOl = true;
-      }
-      out.push(`<li>${formatInlineMarkdown(escapeHtml(olMatch[1]))}</li>`);
-    } else if (ulMatch) {
+      listItems.push({ paras: [[olMatch[2]]], subItems: [] });
+      sawBlankInList = false;
+    } else if (indent < 2 && ulMatch) {
       flushPara();
-      if (inOl) {
-        out.push("</ol>");
-        inOl = false;
+      if (listType === "ol") flushList();
+      if (listType !== "ul") {
+        listType = "ul";
       }
-      if (!inUl) {
-        out.push("<ul>");
-        inUl = true;
+      listItems.push({ paras: [[ulMatch[1]]], subItems: [] });
+      sawBlankInList = false;
+    } else if (listType !== null && indent >= 2) {
+      const current = listItems[listItems.length - 1];
+      if (current.subItems.length > 0) {
+        current.subItems[current.subItems.length - 1] += ` ${line}`;
+      } else if (sawBlankInList) {
+        current.paras.push([line]);
+      } else {
+        current.paras[current.paras.length - 1].push(line);
       }
-      out.push(`<li>${formatInlineMarkdown(escapeHtml(ulMatch[1]))}</li>`);
+      sawBlankInList = false;
+    } else if (listType !== null) {
+      if (sawBlankInList) {
+        flushList();
+        para.push(line);
+      } else {
+        const current = listItems[listItems.length - 1];
+        if (current.subItems.length > 0) {
+          current.subItems[current.subItems.length - 1] += ` ${line}`;
+        } else {
+          current.paras[current.paras.length - 1].push(line);
+        }
+      }
     } else {
       para.push(line);
     }
   }
 
   flushPara();
-  closeLists();
+  flushList();
   return out.join("\n");
 }
 

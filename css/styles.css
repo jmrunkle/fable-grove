@@ -1159,7 +1159,23 @@ select {
 
 .exposition-section li,
 .exposition-content li {
-  margin-bottom: 0.6rem;
+  margin-bottom: 0.65rem;
+}
+
+.exposition-section li p,
+.exposition-content li p {
+  margin: 0 0 0.5rem;
+}
+
+.exposition-section li p:last-child,
+.exposition-content li p:last-child {
+  margin-bottom: 0;
+}
+
+.exposition-section li ul,
+.exposition-content li ul {
+  margin: 0.45rem 0 0.25rem;
+  padding-left: 1.25rem;
 }
 
 /* ==========================================================================
