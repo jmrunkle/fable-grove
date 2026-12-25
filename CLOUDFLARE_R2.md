@@ -1,6 +1,6 @@
 # Hosting Fable Grove Audio on Cloudflare R2
 
-The 205 compressed MP3 narrations (~759 MB) are kept out of GitHub so the repository stays lightweight for GitHub Pages. Cloudflare R2's free tier includes **10 GB of storage** and **zero egress fees**, making it ideal for serving the audio library.
+The 399 compressed MP3 narrations (~1.46 GB / 1,497.75 MB) are kept out of GitHub so the repository stays lightweight for GitHub Pages. Cloudflare R2's free tier includes **10 GB of storage** and **zero egress fees**, making it ideal for serving the full audio library.
 
 ## 1. Create the R2 Bucket
 1. Sign in to the [Cloudflare Dashboard](https://dash.cloudflare.com/) and open **R2 Object Storage**.
@@ -58,4 +58,4 @@ export const AUDIO_BASE_URL = "https://pub-<id>.r2.dev/fables/";
 ```
 (Or your custom domain, e.g. `"https://audio.yourdomain.com/fables/"`.)
 
-Commit and push `js/config.js`. Fables with uploaded MP3s will stream on demand (`preload="none"`); any fable without an MP3 yet (such as #206–#399) or viewed offline will automatically fall back to the browser **🔊 Read Aloud** button.
+Commit and push `js/config.js`. All 399 fables will stream on demand (`preload="none"`), and if a recording is unavailable offline, the reader automatically falls back to the browser **🔊 Read Aloud** button.
