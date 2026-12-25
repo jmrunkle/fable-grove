@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fable Grove — Aesop's Fables &amp; Moral Wisdom</title>
+  <meta name="description" content="Explore Aesop's Fables with narrations, expositions, hide-and-reveal morals, and moral comprehension quizzes.">
+  <meta name="theme-color" content="#FBF7EE">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#library" class="brand" aria-label="Fable Grove Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 23c4-1.4 8-1.4 12 1.2 4-2.6 8-2.6 12-1.2V12c-4-1.4-8-1-12 1.6-4-2.6-8-3-12-1.6z" fill="#FFFDF8" stroke="#243026" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M16 13.6v10.6" stroke="#243026" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M16 3.5c1.5 0 2.1 1.5 2.1 2.6 1-.4 2.2.2 2.4 1.3.1.9-.4 1.6-1 2 1 .3 1.7 1.4 1.3 2.5-.3 1-1.3 1.4-2.2 1.3.7.5 1 1.4.5 2.3-.5.9-1.6 1.2-2.6 1h-1c-1 .2-2.1-.1-2.6-1-.5-.9-.2-1.8.5-2.3-.9.1-1.9-.3-2.2-1.3-.4-1.1.3-2.2 1.3-2.5-.6-.4-1.1-1.1-1-2 .2-1.1 1.4-1.7 2.4-1.3 0-1.1.6-2.6 2.1-2.6z" fill="#4A6B53" stroke="#243026" stroke-width="1.3" stroke-linejoin="round"/>
+            <circle cx="25" cy="7.5" r="2.5" fill="#C88D32"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">Fable Grove</span>
+          <span class="brand-subtitle">Aesop's Fables &amp; Woodland Wisdom</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#library" class="nav-btn" data-nav="library">
+          <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H10a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4.5A2.5 2.5 0 0 0 2 19.5z"/>
+            <path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H14a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h5.5a2.5 2.5 0 0 1 2.5 2.5z"/>
+          </svg>
+          <span>Library</span>
+        </a>
+        <a href="#match-up" class="nav-btn" data-nav="match-up">
+          <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 18h6M10 22h4"/>
+            <path d="M12 2a7 7 0 0 0-4 12.7c.7.5 1 1.2 1 2V18h6v-1.3c0-.8.3-1.5 1-2A7 7 0 0 0 12 2z"/>
+          </svg>
+          <span>Moral Match-Up</span>
+        </a>
+        <button type="button" class="nav-btn is-accent" id="random-fable-btn" title="Open a random fable">
+          <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M17 3l4 4-4 4"/>
+            <path d="M3 17l4 4-4-4"/>
+            <path d="M21 7h-5c-3 0-4.5 2.5-6 5s-3 5-6 5H3"/>
+            <path d="M21 17h-5c-1.4 0-2.6-.5-3.5-1.3"/>
+            <path d="M3 7h2c1.4 0 2.6.5 3.5 1.3"/>
+          </svg>
+          <span>Random</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="app-main" aria-live="polite">
+    <div class="loading-state">
+      <p>Opening the storybook…</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a href="https://jmrunkle.github.io/" class="all-apps-link">← All Apps</a>
+      <div class="footer-note">
+        <span>Fable Grove · Progress saved locally in your browser</span>
+        <button type="button" id="reset-progress-btn" class="link-btn">Reset Progress</button>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
