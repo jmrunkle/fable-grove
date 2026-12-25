@@ -19,31 +19,31 @@
     {
       "question": "What caused the Dog to lose the meat he was carrying?",
       "choices": [
-        "He opened his mouth to snap at his own reflection, thinking it was a bigger piece.",
+        "A sudden wave swept the meat from the bridge.",
         "He stopped to share his meal with a hungry passing fox.",
-        "A sudden wave swept the meat from the bridge."
+        "He opened his mouth to snap at his own reflection, thinking it was a bigger piece."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "Greed fooled the Dog into mistaking a shadow for a real treasure."
     },
     {
       "question": "Which vice does the exposition warn against most directly here?",
       "choices": [
-        "Greed and covetousness.",
+        "Lack of loyalty to friends.",
         "Timidity and excessive caution.",
-        "Lack of loyalty to friends."
+        "Greed and covetousness."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "Covetousness makes us lose gratitude for what we truly possess."
     },
     {
       "question": "How can someone avoid making the Dog's mistake in real life?",
       "choices": [
-        "Practice contentment and value real blessings over illusions.",
         "Always grab more whenever anything looks shiny.",
-        "Avoid crossing bridges when carrying anything important."
+        "Avoid crossing bridges when carrying anything important.",
+        "Practice contentment and value real blessings over illusions."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "Contentment protects us from risking real goods for empty appearances."
     }
   ]

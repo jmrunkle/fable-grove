@@ -20,8 +20,8 @@
       "question": "Why did the Hare lose the race to the much slower Tortoise?",
       "choices": [
         "Overconfidence led him to stop and nap while the Tortoise kept moving steadily.",
-        "The Hare took a wrong turn at the crossroads in the woods.",
-        "The Fox changed the finish line halfway through the race."
+        "The Fox changed the finish line halfway through the race.",
+        "The Hare took a wrong turn at the crossroads in the woods."
       ],
       "answerIndex": 0,
       "explanation": "Pride made the Hare careless, whereas steady perseverance carried the Tortoise to victory."
@@ -39,11 +39,11 @@
     {
       "question": "How does the exposition suggest students apply this fable at home or school?",
       "choices": [
+        "By only attempting tasks they are already naturally fastest at.",
         "By keeping up steady, consistent effort on daily responsibilities and studies.",
-        "By waiting until the very last hour so they can sprint to finish.",
-        "By only attempting tasks they are already naturally fastest at."
+        "By waiting until the very last hour so they can sprint to finish."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "Consistent daily habits accomplish far more than occasional bursts of prideful energy."
     }
   ]

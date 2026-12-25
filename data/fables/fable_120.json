@@ -19,31 +19,31 @@
     {
       "question": "Why did the Fox call the grapes 'nasty sour things' as he walked away?",
       "choices": [
-        "To hide his disappointment and pride after failing to reach them.",
         "Because he actually tasted one and found it unripe.",
-        "Because a passing crow warned him the vine was spoiled."
+        "Because a passing crow warned him the vine was spoiled.",
+        "To hide his disappointment and pride after failing to reach them."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "Rather than admit defeat humbly, the Fox belittled the very prize he had just tried so hard to win."
     },
     {
       "question": "Which flaws does the exposition highlight in the Fox's reaction?",
       "choices": [
-        "Pride, intellectual dishonesty, and lack of humility.",
         "Too much generosity toward other hungry animals.",
-        "Excessive hesitation before ever trying to jump."
+        "Excessive hesitation before ever trying to jump.",
+        "Pride, intellectual dishonesty, and lack of humility."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "Rationalizing failure as 'sour grapes' bends honesty to protect our ego."
     },
     {
       "question": "What is a healthier response when we truly cannot reach a goal?",
       "choices": [
-        "Admit the limitation honestly, learn from it, and move forward with peace.",
         "Pretend the goal was worthless all along.",
-        "Blame the people who set the goal too high."
+        "Blame the people who set the goal too high.",
+        "Admit the limitation honestly, learn from it, and move forward with peace."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "Humility and honesty keep our judgment clear even after disappointment."
     }
   ]

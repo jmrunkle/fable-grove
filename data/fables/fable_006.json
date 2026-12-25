@@ -19,29 +19,29 @@
     {
       "question": "Why did the Wolf keep inventing new accusations against the Lamb?",
       "choices": [
-        "He had already decided to harm the Lamb and only wanted a pretext.",
         "He was sincerely trying to solve a mystery about the stream.",
+        "He had already decided to harm the Lamb and only wanted a pretext.",
         "He mistook the Lamb for another animal from a distant flock."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "Even when the Lamb disproved each charge, the Wolf's malice turned to another false excuse."
     },
     {
       "question": "Which injustices does the exposition emphasize in this fable?",
       "choices": [
-        "Abuse of power and calumny (false accusation).",
         "Impatience and lack of preparation before winter.",
-        "Careless spending and foolish pride in clothing."
+        "Careless spending and foolish pride in clothing.",
+        "Abuse of power and calumny (false accusation)."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "A malevolent will can twist truth itself to justify harming someone weaker."
     },
     {
       "question": "How did the Lamb respond to the Wolf's claims?",
       "choices": [
         "With calm reason and truthful facts showing his innocence.",
-        "By running upstream to muddy the water on purpose.",
-        "By making counter-accusations against the Wolf's family."
+        "By making counter-accusations against the Wolf's family.",
+        "By running upstream to muddy the water on purpose."
       ],
       "answerIndex": 0,
       "explanation": "The Lamb's polite, honest answers expose how unjust the Wolf's behavior truly is."

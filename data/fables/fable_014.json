@@ -19,31 +19,31 @@
     {
       "question": "Why did the hands, mouth, and teeth stop working for the Belly?",
       "choices": [
-        "They resented doing all the work while thinking the Belly did nothing.",
         "They believed the Belly had asked them to rest for a festival.",
+        "They resented doing all the work while thinking the Belly did nothing.",
         "They wanted to help the feet grow stronger on their own."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "Envy and shortsightedness kept them from seeing the Belly's hidden service."
     },
     {
       "question": "What happened once the body parts refused to cooperate?",
       "choices": [
-        "The entire body grew weak, proving every part depends on the others.",
         "The hands and feet grew twice as strong independently.",
-        "Only the Belly suffered while the other parts thrived."
+        "Only the Belly suffered while the other parts thrived.",
+        "The entire body grew weak, proving every part depends on the others."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "Nourishing the whole body required the Belly's quiet work just as much as the limbs' visible labor."
     },
     {
       "question": "What principle does the exposition emphasize?",
       "choices": [
+        "Working completely alone so nobody takes credit.",
         "Interdependence and unity for the common good.",
-        "Always seeking the most visible job in a group.",
-        "Working completely alone so nobody takes credit."
+        "Always seeking the most visible job in a group."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "Communities flourish when every role—seen or unseen—is respected and carried out faithfully."
     }
   ]

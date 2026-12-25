@@ -19,29 +19,29 @@
     {
       "question": "Why did the second Frog hesitate before jumping into the cool well?",
       "choices": [
-        "He worried that if the well dried up, they would be trapped with no way out.",
         "He thought the water inside the well looked muddy and bitter.",
+        "He worried that if the well dried up, they would be trapped with no way out.",
         "He wanted to invite more animals from the forest to join them first."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "The cautious Frog practiced foresight by looking beyond immediate comfort to a possible trap."
     },
     {
       "question": "Which cardinal virtue does the exposition highlight in this fable?",
       "choices": [
-        "Prudence — discerning the true good and choosing the right means.",
         "Boldness — acting quickly before others can take the best spot.",
+        "Prudence — discerning the true good and choosing the right means.",
         "Ambition — seeking the deepest well in the entire countryside."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "Prudence is called the 'charioteer of the virtues' because it guides decisions with foresight and circumspection."
     },
     {
       "question": "What does the fable warn against in everyday decision-making?",
       "choices": [
         "Rushing into seemingly easy solutions without considering long-term consequences.",
-        "Ever leaving home when circumstances become difficult.",
-        "Listening to advice from cautious companions."
+        "Listening to advice from cautious companions.",
+        "Ever leaving home when circumstances become difficult."
       ],
       "answerIndex": 0,
       "explanation": "Careful deliberation helps us avoid dangers hidden inside immediate gratification."

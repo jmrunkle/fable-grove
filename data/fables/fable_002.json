@@ -29,21 +29,21 @@
     {
       "question": "What did Jupiter tell the Camel to do?",
       "choices": [
+        "Ask the other beasts to share their gifts equally.",
         "Take the trouble to think and appreciate what he had already been given.",
-        "Trade places with the bull for a single season.",
-        "Ask the other beasts to share their gifts equally."
+        "Trade places with the bull for a single season."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "Self-reflection and gratitude reveal how each creature is fitted for its own purpose."
     },
     {
       "question": "According to the exposition, what vice lies behind the Camel's grumbling?",
       "choices": [
-        "Envy and ingratitude toward one's own lot.",
         "Excessive caution in unfamiliar places.",
+        "Envy and ingratitude toward one's own lot.",
         "Overconfidence in running a race."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "Complaining about what others have distracts us from gratitude for our own blessings."
     }
   ]
