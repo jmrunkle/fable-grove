@@ -2262,7 +2262,7 @@
     "shortMoral": "Beware of inconstancy, deceit, and the lack of a firm identity.",
     "summary": "This fable recounts the clever survival strategy of a Bat caught in precarious situations.",
     "audioFile": "fable_206.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_206.json"
   },
   {
@@ -2273,7 +2273,7 @@
     "shortMoral": "Recognize dangerous nature of malice, spite, and the imprudent desire for destructive power.",
     "summary": "This fable recounts the story of a Bee who, having presented Jupiter with a gift of honey, was granted a wish.",
     "audioFile": "fable_207.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_207.json"
   },
   {
@@ -2284,7 +2284,7 @@
     "shortMoral": "True strength protects what is right instead of twisting excuses for gain.",
     "summary": "This fable recounts the encounter between a hungry Raven and a Snake basking in the sun.",
     "audioFile": "fable_208.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_208.json"
   },
   {
@@ -2295,7 +2295,7 @@
     "shortMoral": "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
     "summary": "This fable recounts the tale of a conceited Crow who has stolen a tempting piece of cheese.",
     "audioFile": "fable_209.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_209.json"
   },
   {
@@ -2306,7 +2306,7 @@
     "shortMoral": "Seek the virtue of gratitude and contentment, contrasting sharply with the vices of envy and ingratitude.",
     "summary": "This fable introduces an Ass and an Ape, both discontented with their physical appearance and prone to grumbling.",
     "audioFile": "fable_210.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_210.json"
   },
   {
@@ -2317,7 +2317,7 @@
     "shortMoral": "Take to heart profound lessons on the virtues of prudence and temperance, and the dangers of their absence.",
     "summary": "This fable recounts the tale of Xanthus, a philosopher who, in a state of intoxication, makes a reckless wager with one of his students.",
     "audioFile": "fable_211.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_211.json"
   },
   {
@@ -2328,7 +2328,7 @@
     "shortMoral": "Beware of undue familiarity, particularly when it leads to a loss of proper reverence, prudent caution.",
     "summary": "This fable recounts the evolving interactions of a Fox with a Lion. Initially, the Fox is overcome with immense fear upon seeing the majestic and dangerous Lion for the first time, nearly dying from fright.",
     "audioFile": "fable_212.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_212.json"
   },
   {
@@ -2339,7 +2339,7 @@
     "shortMoral": "Remember the importance of prudence, the proper exercise of authority, and the dangers of disproportionate or self-serving solutions.",
     "summary": "This fable recounts the unfortunate experience of a humble country gardener whose prized vegetables are being ravaged by a persistent hare.",
     "audioFile": "fable_213.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_213.json"
   },
   {
@@ -2350,7 +2350,7 @@
     "shortMoral": "Reflect on the affirmation of duty, honor, and noble sacrifice over a life solely dedicated to physical comfort and self-preservation.",
     "summary": "This fable presents a stark contrast between two very different approaches to life, personified by a lazy Hog and a noble War-Horse.",
     "audioFile": "fable_214.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_214.json"
   },
   {
@@ -2361,7 +2361,7 @@
     "shortMoral": "Wisdom looks past outward show to what is genuinely good and useful.",
     "summary": "In \"Jupiter’s Two Wallets,\" the supreme deity Jupiter, as the creator of humanity, bestows upon mankind a unique arrangement for observing faults.",
     "audioFile": "fable_215.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_215.json"
   },
   {
@@ -2372,7 +2372,7 @@
     "shortMoral": "Speaks profoundly to the dangers of pride, the virtue of prudence, and the error of underestimating others.",
     "summary": "This fable recounts a heated exchange and subsequent challenge between a proud Boar and a seemingly unassuming Ass.",
     "audioFile": "fable_216.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_216.json"
   },
   {
@@ -2383,7 +2383,7 @@
     "shortMoral": "Recognize virtues of humility and self-knowledge, contrasting them with the vices of pride and vanity.",
     "summary": "This fable recounts the tale of a Lion who enlists an Ass as a hunting companion.",
     "audioFile": "fable_217.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_217.json"
   },
   {
@@ -2394,7 +2394,7 @@
     "shortMoral": "Recognize preeminence of true human connection and spiritual wealth over material possessions and superficial judgments.",
     "summary": "This fable recounts an episode in the life of the ancient Greek philosopher Socrates, who had recently constructed a house.",
     "audioFile": "fable_218.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_218.json"
   },
   {
@@ -2405,7 +2405,7 @@
     "shortMoral": "Dishonesty and flattery break trust; sincerity endures.",
     "summary": "This fable recounts the story of an Ape who was aboard a ship that unfortunately met with a wreck off the coast of Greece.",
     "audioFile": "fable_219.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_219.json"
   },
   {
@@ -2416,7 +2416,7 @@
     "shortMoral": "Wisdom looks past outward show to what is genuinely good and useful.",
     "summary": "This fable recounts the unfortunate predicament of a Fox who, after a strenuous swim and being caught in an eddy, finds himself stranded and exhausted on a riverbank.",
     "audioFile": "fable_220.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_220.json"
   },
   {
@@ -2427,7 +2427,7 @@
     "shortMoral": "Resonates deeply with classical and Christian virtues.",
     "summary": "This fable introduces us to two creatures, a Cat and a Fox, engaged in a conversation about their respective survival strategies in the wild.",
     "audioFile": "fable_221.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_221.json"
   },
   {
@@ -2438,7 +2438,7 @@
     "shortMoral": "Reflect on the dangers of pride and the necessity of prudence, discernment, and humility.",
     "summary": "This fable introduces a cunning Fox who, upon discovering a powerful Horse, quickly enlists a vain and susceptible Wolf to help him assess whether the creature might be suitable prey.",
     "audioFile": "fable_222.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_222.json"
   },
   {
@@ -2449,7 +2449,7 @@
     "shortMoral": "Take heed of prudence, humility, and the dangers of presumption.",
     "summary": "This fable recounts the near-disaster of a young scholar who, while learning to swim, prematurely discarded his floats.",
     "audioFile": "fable_223.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_223.json"
   },
   {
@@ -2460,7 +2460,7 @@
     "shortMoral": "Dishonesty and flattery break trust; sincerity endures.",
     "summary": "This fable recounts the story of a Frog who, emerging from his murky marsh, climbed a mound of earth to declare himself a great physician, capable of curing all diseases for the surrounding animals.",
     "audioFile": "fable_224.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_224.json"
   },
   {
@@ -2471,7 +2471,7 @@
     "shortMoral": "Remember the importance of active virtue, responsibility, and concern for the common good over passive existence.",
     "summary": "This fable recounts an incident where Aesop's master, Xanthus, sends him to observe the public bath.",
     "audioFile": "fable_225.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_225.json"
   },
   {
@@ -2482,7 +2482,7 @@
     "shortMoral": "Reflect on the virtues of humility and prudence, and the vices of presumption and ill-considered counsel.",
     "summary": "This fable recounts the tale of a small Cock who ventures into a stable inhabited by powerful Horses.",
     "audioFile": "fable_226.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_226.json"
   },
   {
@@ -2493,7 +2493,7 @@
     "shortMoral": "Resonates with classical and theological wisdom concerning prudence, pride, and the dangers of flattery.",
     "summary": "This fable recounts the tale of a peaceful Owl, seeking to nap in the quiet of a summer afternoon, whose rest is repeatedly disrupted by a boisterous Grasshopper.",
     "audioFile": "fable_227.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_227.json"
   },
   {
@@ -2504,7 +2504,7 @@
     "shortMoral": "True strength protects what is right instead of twisting excuses for gain.",
     "summary": "This fable recounts a grave act of injustice, wherein a Dog files a lawsuit against a Sheep for an alleged debt.",
     "audioFile": "fable_228.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_228.json"
   },
   {
@@ -2515,7 +2515,7 @@
     "shortMoral": "Recognize lasting impression and enduring value of goodness, even when only its remnants remain.",
     "summary": "This fable recounts the simple discovery of an old woman who stumbles upon an empty wine cask.",
     "audioFile": "fable_229.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_229.json"
   },
   {
@@ -2526,7 +2526,7 @@
     "shortMoral": "The enduring moral of is a powerful warning against inconsistency and perceived duplicity.",
     "summary": "This fable introduces a compassionate Satyr who encounters a Traveller suffering from the bitter cold of winter.",
     "audioFile": "fable_230.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_230.json"
   },
   {
@@ -2537,7 +2537,7 @@
     "shortMoral": "Recognize vices of pride, vanity, and the uncharitable habit of judging others.",
     "summary": "In this fable, Jupiter, the king of the gods, in a moment of benevolence, invites all the animals to an assembly.",
     "audioFile": "fable_231.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_231.json"
   },
   {
@@ -2548,7 +2548,7 @@
     "shortMoral": "Guard against theft, deception, and complicity in sin, demonstrating that evasive language cannot hide moral culpability.",
     "summary": "This fable recounts the tale of two young men who enter a cook's shop with the pretense of purchasing meat.",
     "audioFile": "fable_232.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_232.json"
   },
   {
@@ -2559,7 +2559,7 @@
     "shortMoral": "Reflect on the dangers of presumption, the importance of prudence.",
     "summary": "This fable introduces a group of Travellers journeying by the sea, who observe a large object in the distance through a hazy atmosphere.",
     "audioFile": "fable_233.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_233.json"
   },
   {
@@ -2570,7 +2570,7 @@
     "shortMoral": "Beware the dangers of pride, avarice, and attachment to worldly goods.",
     "summary": "This fable tells the story of two mules traveling a dangerous road. One mule proudly carries a heavy burden of gold, delighting in the jingling of his bells and his perceived importance.",
     "audioFile": "fable_234.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_234.json"
   },
   {
@@ -2581,7 +2581,7 @@
     "shortMoral": "The enduring moral of centers on the profound value of freedom and the potential hidden costs of material comfort and security.",
     "summary": "This fable introduces us to a stark contrast between two ways of life through the encounter of a gaunt, hungry Wolf and a plump, well-fed Mastiff.",
     "audioFile": "fable_235.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_235.json"
   },
   {
@@ -2592,7 +2592,7 @@
     "shortMoral": "Beware the dangers of contentious disputes and the unjust outcomes that can arise from failing to settle matters amicably.",
     "summary": "This fable recounts the tale of two men walking along the seashore who simultaneously spot an oyster.",
     "audioFile": "fable_236.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_236.json"
   },
   {
@@ -2603,7 +2603,7 @@
     "shortMoral": "Dishonesty and flattery break trust; sincerity endures.",
     "summary": "In this fable, Aesop tells of a donkey that discovers a lion's pelt left behind.",
     "audioFile": "fable_237.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_237.json"
   },
   {
@@ -2614,7 +2614,7 @@
     "shortMoral": "Seek the critical importance of discernment and the danger of judging solely by appearances.",
     "summary": "This fable recounts the tale of a young mouse's very first venture outside his familiar hole.",
     "audioFile": "fable_238.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_238.json"
   },
   {
@@ -2625,7 +2625,7 @@
     "shortMoral": "Practicing foresight and wise deliberation helps us avoid careless traps.",
     "summary": "\"The Maid and the Pail of Milk\" tells the story of Dolly, a diligent milkmaid, who receives a pail of fresh milk as a reward.",
     "audioFile": "fable_239.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_239.json"
   },
   {
@@ -2636,7 +2636,7 @@
     "shortMoral": "Take heed of integrity, vigilance, and the steadfast adherence to duty, even in the face of temptation.",
     "summary": "\"The Thief and the Dog\" tells the story of a cunning thief attempting to rob a house, only to be thwarted by a vigilant dog guarding the premises.",
     "audioFile": "fable_240.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_240.json"
   },
   {
@@ -2647,7 +2647,7 @@
     "shortMoral": "Mutual loyalty and cooperation keep a community strong.",
     "summary": "This fable introduces Hercules, a hero known for his immense strength and direct action, on a journey where he encounters a peculiar monster.",
     "audioFile": "fable_241.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_241.json"
   },
   {
@@ -2658,7 +2658,7 @@
     "shortMoral": "Take heed of the importance of rightful authority, the necessity of prudence.",
     "summary": "This fable recounts the tale of a Serpent whose Tail, growing weary of being dragged along, rebels against the Head.",
     "audioFile": "fable_242.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_242.json"
   },
   {
@@ -2669,7 +2669,7 @@
     "shortMoral": "About the dangers of rash judgment, the importance of empathy, and the profound influence of consequences on behavior.",
     "summary": "This fable introduces a Capon, a rooster fattened for consumption, who, having witnessed the grim fate of his companions in the kitchen, lives in constant dread of being called by the farm servants.",
     "audioFile": "fable_243.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_243.json"
   },
   {
@@ -2680,7 +2680,7 @@
     "shortMoral": "Recognize destructive nature of irrational fear and anxiety, and the lack of prudence and fortitude in the face of perceived.",
     "summary": "This fable recounts the story of a Lion, who, after being injured by a Goat's horns, makes a furious decree to banish all horned animals from his kingdom on pain of death.",
     "audioFile": "fable_244.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_244.json"
   },
   {
@@ -2691,7 +2691,7 @@
     "shortMoral": "Recognize virtues of perseverance, practical wisdom, and the effective use of small.",
     "summary": "This fable recounts the tale of a thirsty Crow who discovers a pitcher containing a small amount of water, just out of reach at the bottom.",
     "audioFile": "fable_245.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_245.json"
   },
   {
@@ -2702,7 +2702,7 @@
     "shortMoral": "Reflect on the profound difficulty, if not impossibility.",
     "summary": "This fable recounts the tale of a discontented Fox who, weary of his humble diet of scrawny fowl, yearned for the more substantial and less dangerous life of a Wolf.",
     "audioFile": "fable_246.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_246.json"
   },
   {
@@ -2713,7 +2713,7 @@
     "shortMoral": "Thankfulness turns our eyes from what we lack to the blessings we hold.",
     "summary": "\"The Eagle and the Man\" tells the story of a majestic Eagle ensnared by a man who then cruelly clips its wings and chains it, stripping it of its freedom and natural dignity.",
     "audioFile": "fable_247.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_247.json"
   },
   {
@@ -2724,7 +2724,7 @@
     "shortMoral": "Concerns the dangers of naivety and the sinfulness of deceit and covetousness.",
     "summary": "This fable recounts the encounter between two crows on a seashore. The first crow, having found a mussel, is laboriously trying to break its shell by pecking it against a stone.",
     "audioFile": "fable_248.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_248.json"
   },
   {
@@ -2735,7 +2735,7 @@
     "shortMoral": "The enduring moral of is that unity is strength, and division leads to weakness and ultimately, destruction.",
     "summary": "This fable recounts the tale of four bulls who shared such a strong bond of friendship that they always grazed together, ensuring their collective safety.",
     "audioFile": "fable_249.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_249.json"
   },
   {
@@ -2746,7 +2746,7 @@
     "shortMoral": "Guard against hypocrisy and highlights the nature of true virtue.",
     "summary": "This fable presents a brief encounter between a Bear and a Fox. The Bear is heard boasting about a peculiar \"virtue\": his refusal to touch the dead body of a man, framing it as a profound respect for humankind.",
     "audioFile": "fable_250.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_250.json"
   },
   {
@@ -2757,7 +2757,7 @@
     "shortMoral": "Guard against duplicity, treachery, and the corrosive nature of deceit, even when masked by a show of loyalty.",
     "summary": "This fable tells the story of a shepherd who discovers a young wolf cub and raises it among his loyal sheepdogs.",
     "audioFile": "fable_251.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_251.json"
   },
   {
@@ -2768,7 +2768,7 @@
     "shortMoral": "Beware the dangers of self-deception, vanity, and subjective bias.",
     "summary": "This fable recounts the story of an Eagle and an Owl who, after much contention, decide to become allies and swear not to harm each other's young.",
     "audioFile": "fable_252.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_252.json"
   },
   {
@@ -2779,7 +2779,7 @@
     "shortMoral": "Wisdom looks past outward show to what is genuinely good and useful.",
     "summary": "This fable recounts a humorous contest between a professional entertainer, a Merry-andrew, and a simple Countryman.",
     "audioFile": "fable_253.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_253.json"
   },
   {
@@ -2790,7 +2790,7 @@
     "shortMoral": "Wisdom looks past outward show to what is genuinely good and useful.",
     "summary": "This fable recounts the journey of an Old Man and his young Son, who are taking their Ass to market to sell it.",
     "audioFile": "fable_254.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_254.json"
   },
   {
@@ -2801,7 +2801,7 @@
     "shortMoral": "Probes themes of justice, pride, and the particular suffering that can accompany a fall from power.",
     "summary": "The fable of \"The Old Lion\" presents a powerful and once-feared monarch of the jungle, now rendered weak and helpless by the inevitable decay of old age.",
     "audioFile": "fable_255.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_255.json"
   },
   {
@@ -2812,7 +2812,7 @@
     "shortMoral": "Dishonesty and flattery break trust; sincerity endures.",
     "summary": "This fable introduces us to two men embarking on a journey, each possessing a starkly different disposition.",
     "audioFile": "fable_256.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_256.json"
   },
   {
@@ -2823,7 +2823,7 @@
     "shortMoral": "Beware the dangers of pride and the eventual vulnerability of those who boast of their earthly advantages.",
     "summary": "This fable recounts the interaction between a majestic Fir-tree and a lowly Bramble growing at its base.",
     "audioFile": "fable_257.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_257.json"
   },
   {
@@ -2834,7 +2834,7 @@
     "shortMoral": "Guard against hypocrisy, dishonesty, and the dereliction of duty.",
     "summary": "This fable tells the story of a dishonest Groom who was entrusted with the care of a Horse.",
     "audioFile": "fable_258.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_258.json"
   },
   {
@@ -2845,7 +2845,7 @@
     "shortMoral": "Recognize virtue of sincerity and the vice of duplicity, emphasizing the distress caused by inconsistent or unclear intentions.",
     "summary": "This fable recounts the perplexing encounter between a nimble Hare and a Dog.",
     "audioFile": "fable_259.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_259.json"
   },
   {
@@ -2856,7 +2856,7 @@
     "shortMoral": "Reflect on the virtues of prudence, the dangers of uncontrolled anger and vengeance.",
     "summary": "This fable recounts the unusual \"friendship\" between a Sparrow and a Cat, which began when the bird was given to the kitten.",
     "audioFile": "fable_260.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_260.json"
   },
   {
@@ -2867,7 +2867,7 @@
     "shortMoral": "Guard against the vices of cowardice and deceit, contrasting them with the virtues of fortitude and truthfulness.",
     "summary": "This fable introduces a Wolf and a Lion embarking on a shared adventure, highlighting a stark contrast in their characters.",
     "audioFile": "fable_261.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_261.json"
   },
   {
@@ -2878,7 +2878,7 @@
     "shortMoral": "Reflect on the often-bitter irony of contributing, even unknowingly, to one's own downfall or the means of one's suffering.",
     "summary": "This fable recounts the ironic and tragic demise of a powerful eagle. An archer, finding a feather shed from an eagle's wing, ingeniously uses it to fletch one of his arrows.",
     "audioFile": "fable_262.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_262.json"
   },
   {
@@ -2889,7 +2889,7 @@
     "shortMoral": "Reflect on the virtues of truthfulness and prudence, and the vices of lying and rash judgment.",
     "summary": "This fable tells the story of a hungry Wolf who overhears a Nurse trying to quiet a crying child.",
     "audioFile": "fable_263.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_263.json"
   },
   {
@@ -2900,7 +2900,7 @@
     "shortMoral": "Wisdom looks past outward show to what is genuinely good and useful.",
     "summary": "This fable recounts the tale of a group of travellers who, at the outset of their journey, encounter a one-eyed crow flying across their path.",
     "audioFile": "fable_264.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_264.json"
   },
   {
@@ -2911,7 +2911,7 @@
     "shortMoral": "Remember the importance of prudence, the danger of avarice, and the value of a good reputation.",
     "summary": "This fable recounts an incident involving Hercules after he ascended to Olympus and was granted the status of a god.",
     "audioFile": "fable_265.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_265.json"
   },
   {
@@ -2922,7 +2922,7 @@
     "shortMoral": "Recognize vices of pride and rash judgment, contrasting them with the virtues of humility, patience, and hope in transformation.",
     "summary": "This fable introduces an industrious Ant, bustling about in the sunshine, who comes across a seemingly helpless Chrysalis.",
     "audioFile": "fable_266.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_266.json"
   },
   {
@@ -2933,7 +2933,7 @@
     "shortMoral": "Guard against pride, uncontrolled anger, and rashness, while commending humility, temperance, and discretion.",
     "summary": "This fable recounts a heated encounter between a proud Bee and a humble Fly.",
     "audioFile": "fable_267.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_267.json"
   },
   {
@@ -2944,7 +2944,7 @@
     "shortMoral": "Vividly illustrates the vice of ingratitude and the lack of contentment.",
     "summary": "This fable tells the story of an Ass who is perpetually discontent with his current circumstances.",
     "audioFile": "fable_268.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_268.json"
   },
   {
@@ -2955,7 +2955,7 @@
     "shortMoral": "Reflect on the nature of true companionship versus superficial relationships.",
     "summary": "\"The Hare and Many Friends\" tells the story of a young Hare who boasts of his many companions—a cow, a goat, a sheep, and others.",
     "audioFile": "fable_269.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_269.json"
   },
   {
@@ -2966,7 +2966,7 @@
     "shortMoral": "Reflect on the critical importance of responsibility, diligence, and understanding the full scope of one's desires and blessings.",
     "summary": "In this inferred fable, a Mother, consumed by the desire for a son, fervently prays, \"Give me a son!\" A benevolent Fairy, observing her devotion, grants her wish, and a beautiful child is born.",
     "audioFile": "fable_270.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_270.json"
   },
   {
@@ -2977,7 +2977,7 @@
     "shortMoral": "Remember the importance of cultivating one's unique talents and making genuine, original contributions.",
     "summary": "This fable introduces us to a unique American bird, the Mocking Bird, known for its extraordinary ability to perfectly imitate the songs of all other birds.",
     "audioFile": "fable_271.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_271.json"
   },
   {
@@ -2988,7 +2988,7 @@
     "shortMoral": "Wisdom looks past outward show to what is genuinely good and useful.",
     "summary": "In this fable, Aesop (via the poetic expansion often attributed to John Gay) satirizes the idea that travel and \"high society\" automatically result in wisdom.",
     "audioFile": "fable_272.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_272.json"
   },
   {
@@ -2999,7 +2999,7 @@
     "shortMoral": "Recognize interconnectedness of actions and consequences, particularly concerning justice, charity.",
     "summary": "This fable tells the story of a diligent Ass, long-serving and loyal to a severe Master who consistently overworked and underfed him.",
     "audioFile": "fable_273.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_273.json"
   },
   {
@@ -3010,7 +3010,7 @@
     "shortMoral": "The virtues of humility and interdependence.",
     "summary": "This fable introduces a conversation between a mechanical Clock, proud of its ability to tell time independently, and a Sundial, which relies entirely on the sun.",
     "audioFile": "fable_274.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_274.json"
   },
   {
@@ -3021,7 +3021,7 @@
     "shortMoral": "Beware the dangers of self-serving greed, the injustice of neglecting dependents, and the cyclical nature of exploitation.",
     "summary": "This fable introduces us to a Beggar and his faithful Dog, seated at the gate of a noble courtier, about to partake of fragments from the kitchen.",
     "audioFile": "fable_275.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_275.json"
   },
   {
@@ -3032,7 +3032,7 @@
     "shortMoral": "Remember the importance of cultivating virtues, diligence, and self-reliance.",
     "summary": "This fable recounts the tale of two tame geese who, after straying from their farmyard, discovered a large morass offering abundant food.",
     "audioFile": "fable_276.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_276.json"
   },
   {
@@ -3043,7 +3043,7 @@
     "shortMoral": "Recognize immense value and delicate nature of a good name, emphasizing the profound and often irreversible damage caused by its loss.",
     "summary": "This fable introduces three allegorical figures: Genius, Virtue, and Reputation, portrayed as close friends preparing for a journey.",
     "audioFile": "fable_277.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_277.json"
   },
   {
@@ -3054,7 +3054,7 @@
     "shortMoral": "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
     "summary": "This fable recounts a contest of strength between a proud Willow and a mighty Oak.",
     "audioFile": "fable_278.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_278.json"
   },
   {
@@ -3065,7 +3065,7 @@
     "shortMoral": "Recognize virtue of prudence and the vices of insolence and servile flattery, especially in interactions with those in power.",
     "summary": "This fable recounts the perilous situation faced by forest animals summoned to the den of their tyrannical ruler, the Lion.",
     "audioFile": "fable_279.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_279.json"
   },
   {
@@ -3076,7 +3076,7 @@
     "shortMoral": "Particularly with a goose characterized as \"affected, empty, vain,\" strongly condemns pride, pretense, and the lack of humility.",
     "summary": "This fable introduces us to a particular Goose, described as \"affected, empty, vain.\" Such a goose, observing the elegant Swans gliding gracefully upon the water.",
     "audioFile": "fable_280.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_280.json"
   },
   {
@@ -3087,7 +3087,7 @@
     "shortMoral": "Guard against pride and extols the virtues of prudence and humility, especially when one lacks the power to back up arrogant claims.",
     "summary": "This fable introduces a Goose who, having recently hatched her young, becomes exceedingly proud and territorial over a pond she claims as her own.",
     "audioFile": "fable_281.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_281.json"
   },
   {
@@ -3098,7 +3098,7 @@
     "shortMoral": "Resonates with fundamental principles of classical and Christian thought.",
     "summary": "This fable tells the story of a spirited young Colt who, full of youthful vigor and a desire for unchecked freedom, resists the Farmer's attempts to train him for work.",
     "audioFile": "fable_282.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_282.json"
   },
   {
@@ -3109,7 +3109,7 @@
     "shortMoral": "Resonates deeply with classical and theological teachings.",
     "summary": "This fable recounts the tale of a wolf who, having become too recognizable to the sheep he preyed upon, devises a cunning plan to continue his depredations without immediate detection.",
     "audioFile": "fable_283.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_283.json"
   },
   {
@@ -3120,7 +3120,7 @@
     "shortMoral": "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
     "summary": "This fable tells the tale of a small gnat, which, after perching for some time on the horn of a large, stately ox, asks the ox if its departure would be a welcome relief.",
     "audioFile": "fable_284.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_284.json"
   },
   {
@@ -3131,7 +3131,7 @@
     "shortMoral": "Recognize virtue of prudence and the necessity of finding a mean between extremes.",
     "summary": "This fable recounts the tale of a Master who entrusts his flower garden, complete with a water pond for both irrigation and fish, to a Gardener.",
     "audioFile": "fable_285.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_285.json"
   },
   {
@@ -3142,7 +3142,7 @@
     "shortMoral": "Beware of vanity, covetousness, and the uncritical admiration of superficial appearances.",
     "summary": "This fable introduces a young, naive lobster who encounters the discarded shell of a boiled lobster on the seashore.",
     "audioFile": "fable_286.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_286.json"
   },
   {
@@ -3153,7 +3153,7 @@
     "shortMoral": "Recognize vice of pride and the virtue of humility, emphasizing the interconnectedness of creation and the folly of self-sufficiency.",
     "summary": "This fable recounts the story of a Paper Kite that, soaring high in the sky, boasts of its lofty achievements.",
     "audioFile": "fable_287.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_287.json"
   },
   {
@@ -3164,7 +3164,7 @@
     "shortMoral": "Practice for diligence, purposeful labor, and the continual refinement of one's abilities.",
     "summary": "This fable introduces us to two scythes, instruments designed for cutting grass and grain, both stored in the same barn.",
     "audioFile": "fable_288.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_288.json"
   },
   {
@@ -3175,7 +3175,7 @@
     "shortMoral": "Beware the dangers of pride, contempt, and the unjust abuse of power, reminding us that humility and respect are crucial.",
     "summary": "This fable recounts the tale of a powerful Lion, hungry and unsuccessful in his hunt.",
     "audioFile": "fable_289.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_289.json"
   },
   {
@@ -3186,7 +3186,7 @@
     "shortMoral": "Mutual loyalty and cooperation keep a community strong.",
     "summary": "This fable recounts the tale of a once-sighted Sheep who, having become blind some years prior, is offered a cure by an Owl, an esteemed Oculist to the Eagle.",
     "audioFile": "fable_290.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_290.json"
   },
   {
@@ -3197,7 +3197,7 @@
     "shortMoral": "Remember the importance of humility, the intrinsic value of small contributions, and the immense power found in unity and cooperation.",
     "summary": "This fable tells the story of a single, tiny drop of rain that experiences feelings of insignificance upon falling from its cloud.",
     "audioFile": "fable_291.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_291.json"
   },
   {
@@ -3208,7 +3208,7 @@
     "shortMoral": "Recognize destructive nature of deceit and the profound sin of exploiting others for selfish ends.",
     "summary": "This fable recounts the tale of a shrewd, aged rat who discovers a delicious piece of cheese set as bait in a trap.",
     "audioFile": "fable_292.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_292.json"
   },
   {
@@ -3219,7 +3219,7 @@
     "shortMoral": "Thankfulness turns our eyes from what we lack to the blessings we hold.",
     "summary": "This fable recounts the gathering of owls, bats, and other nocturnal birds in a shaded spot, where they engage in the unseemly practice of slandering their neighbors.",
     "audioFile": "fable_293.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_293.json"
   },
   {
@@ -3230,7 +3230,7 @@
     "shortMoral": "Reflect on the transformative power of trials and tribulations.",
     "summary": "This fable tells the story of an Ear of Corn that laments its fate as it is being threshed by a farmer.",
     "audioFile": "fable_294.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_294.json"
   },
   {
@@ -3241,7 +3241,7 @@
     "shortMoral": "Chasing what we do not need often costs us the peace we already have.",
     "summary": "This fable explores the themes of envy, identity, and the natural order.",
     "audioFile": "fable_295.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_295.json"
   },
   {
@@ -3252,7 +3252,7 @@
     "shortMoral": "Seek the profound wisdom found in contentment with one's lot, humility, and gratitude for Divine Providence.",
     "summary": "This fable introduces two lizards basking peacefully, a scene of humble contentment.",
     "audioFile": "fable_296.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_296.json"
   },
   {
@@ -3263,7 +3263,7 @@
     "shortMoral": "Remember the importance of prudence and the perils of rash judgment.",
     "summary": "This fable tells the story of a powerful Eagle, high in the sky, who spots what it believes to be an easy meal: a fat Hare sleeping below.",
     "audioFile": "fable_297.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_297.json"
   },
   {
@@ -3274,7 +3274,7 @@
     "shortMoral": "Beware the dangers of pride, envy, and ingratitude.",
     "summary": "This fable recounts how Jupiter, desiring to please humanity, established a lottery with no losing tickets, offering Wisdom as the grandest prize.",
     "audioFile": "fable_298.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_298.json"
   },
   {
@@ -3285,7 +3285,7 @@
     "shortMoral": "Recognize distinction between work driven by vanity and harmful intent versus work characterized by diligence and a noble purpose.",
     "summary": "This fable introduces us to two industrious creatures with vastly different approaches to their work: a slow-moving Silkworm and a swift Spider.",
     "audioFile": "fable_299.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_299.json"
   },
   {
@@ -3296,7 +3296,7 @@
     "shortMoral": "Guard against deception and the folly of credulity, emphasizing the critical importance of prudence.",
     "summary": "This fable recounts the tale of an aging Cormorant, whose failing eyesight prevents him from hunting fish effectively.",
     "audioFile": "fable_300.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_300.json"
   },
   {
@@ -3307,7 +3307,7 @@
     "shortMoral": "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
     "summary": "In this fable, the encounter between Celia and the Caterpillar serves as a sharp critique of vanity and hypocrisy.",
     "audioFile": "fable_301.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_301.json"
   },
   {
@@ -3318,7 +3318,7 @@
     "shortMoral": "Beware of the vice of envy and encourages contentment with the gifts bestowed upon us by God and nature.",
     "summary": "This fable introduces us to a humble Glow-worm, naturally illuminating a garden with its own modest light.",
     "audioFile": "fable_302.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_302.json"
   },
   {
@@ -3329,7 +3329,7 @@
     "shortMoral": "Wisdom looks past outward show to what is genuinely good and useful.",
     "summary": "This fable tells the story of a fowler, a bird catcher, who, in the act of killing birds he had captured, accidentally wounds his own hand.",
     "audioFile": "fable_303.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_303.json"
   },
   {
@@ -3340,7 +3340,7 @@
     "shortMoral": "Reflect on the virtues of magnanimity, patience, and self-control in the face of petty provocations.",
     "summary": "This fable introduces a scene where a dignified Mastiff, a guardian of his village, walks calmly with his young puppy.",
     "audioFile": "fable_304.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_304.json"
   },
   {
@@ -3351,7 +3351,7 @@
     "shortMoral": "Resonates deeply with principles taught in classical philosophy and Christian theology.",
     "summary": "This fable, commonly known as \"The Fox and the Raven,\" illustrates the dangerous consequences of vanity and the cunning nature of flattery.",
     "audioFile": "fable_305.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_305.json"
   },
   {
@@ -3362,7 +3362,7 @@
     "shortMoral": "Reflect on the virtue of prudence, magnanimity, and self-control when faced with ignoble provocation.",
     "summary": "This fable recounts the tale of a conceited Ass who, with unseemly boldness, began to utter contemptuous insults against a majestic Lion.",
     "audioFile": "fable_306.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_306.json"
   },
   {
@@ -3373,7 +3373,7 @@
     "shortMoral": "Reflect on the virtues of intellectual humility, prudence, and charity, and the avoidance of rash judgment and pride.",
     "summary": "This fable introduces two travelers who become embroiled in a heated argument over the color of a chameleon they each claim to have seen.",
     "audioFile": "fable_307.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_307.json"
   },
   {
@@ -3384,7 +3384,7 @@
     "shortMoral": "The profound moral of is that our internal moral character—our virtues or vices.",
     "summary": "This fable presents a vivid dispute between two powerful entities: Fortune and Vice.",
     "audioFile": "fable_308.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_308.json"
   },
   {
@@ -3395,7 +3395,7 @@
     "shortMoral": "Beware of the grave sin of superstition, the misuse of power, and the profound lack of prudence and proper ordering of one's desires.",
     "summary": "This fable recounts the tale of an \"ill-natured Sorceress\" who, under the cloak of night, enters a dark wood to practice her fearful arts.",
     "audioFile": "fable_309.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_309.json"
   },
   {
@@ -3406,7 +3406,7 @@
     "shortMoral": "The enduring moral of is a profound lesson in humility, contentment with one's God-given gifts.",
     "summary": "The fable of \"The Lynx and the Mole\" presents a powerful contrast between two creatures, highlighting the dangers of pride and the virtues of humility and contentment.",
     "audioFile": "fable_310.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_310.json"
   },
   {
@@ -3417,7 +3417,7 @@
     "shortMoral": "Recognize virtues of prudence, humility, and the respect for the labor and property of others.",
     "summary": "This fable recounts the tale of an inquisitive ape observing a carpenter diligently splitting a piece of wood using two wedges.",
     "audioFile": "fable_311.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_311.json"
   },
   {
@@ -3428,7 +3428,7 @@
     "shortMoral": "True strength protects what is right instead of twisting excuses for gain.",
     "summary": "This fable recounts the transformation of a tyrannical king into a just and benevolent ruler.",
     "audioFile": "fable_312.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_312.json"
   },
   {
@@ -3439,7 +3439,7 @@
     "shortMoral": "Beware of the vice of gluttony and unrestrained desire, illustrating how such excesses inevitably lead to self-destruction.",
     "summary": "This fable recounts the unfortunate demise of a perpetually hungry Cat. Though provided for by its master, the Cat was fed sparingly, leading it to constantly seek more food.",
     "audioFile": "fable_313.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_313.json"
   },
   {
@@ -3450,7 +3450,7 @@
     "shortMoral": "Seek the admonition against idle criticism, especially from those who themselves contribute nothing of worth.",
     "summary": "This fable introduces us to a boisterous Hen, whose triumphant cackling disturbs the peace of a nearby Frog.",
     "audioFile": "fable_314.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_314.json"
   },
   {
@@ -3461,7 +3461,7 @@
     "shortMoral": "Reflect on the dangers of rash judgment, vainglory, and the inherent difficulties in achieving true justice when human sinfulness.",
     "summary": "This fable presents a common dilemma in governance: how to fairly distribute burdens, specifically taxation.",
     "audioFile": "fable_315.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_315.json"
   },
   {
@@ -3472,7 +3472,7 @@
     "shortMoral": "Recognize profound danger of evil counsel and malicious collaboration, particularly when it targets the innocent and vulnerable.",
     "summary": "This fable recounts the tragic fate of a timid Rabbit who lives securely in his underground burrow, safe from the lurking Fox.",
     "audioFile": "fable_316.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_316.json"
   },
   {
@@ -3483,7 +3483,7 @@
     "shortMoral": "The virtues of humility and patient cooperation, while condemning the vice of pride and isolated self-sufficiency.",
     "summary": "This fable introduces two springs that originate from the same source, but immediately embark on vastly different courses.",
     "audioFile": "fable_317.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_317.json"
   },
   {
@@ -3494,7 +3494,7 @@
     "shortMoral": "Recognize virtues of prudence, diligence, and foresight, while cautioning against the vices of negligence and procrastination.",
     "summary": "This fable recounts the unfortunate demise of a trooper who failed to address a minor issue with his horse's equipment.",
     "audioFile": "fable_318.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_318.json"
   },
   {
@@ -3505,7 +3505,7 @@
     "shortMoral": "Wisdom looks past outward show to what is genuinely good and useful.",
     "summary": "In this fable, the Farmer's Wife represents the human tendency to use superstition to avoid taking responsibility for poor judgment.",
     "audioFile": "fable_319.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_319.json"
   },
   {
@@ -3516,7 +3516,7 @@
     "shortMoral": "Reflect on the dire consequences of imprudence, gullibility, and the failure to discern true character.",
     "summary": "This fable recounts the unfortunate encounter between a young, inexperienced lamb and a cunning, hungry wolf.",
     "audioFile": "fable_320.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_320.json"
   },
   {
@@ -3527,7 +3527,7 @@
     "shortMoral": "Seek the paramount importance of prudence and temperance in avoiding temptation and its destructive consequences.",
     "summary": "This fable recounts the tale of a group of mice encountering a tempting piece of toasted bacon inside a small room, which is in fact a trap.",
     "audioFile": "fable_321.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_321.json"
   },
   {
@@ -3538,7 +3538,7 @@
     "shortMoral": "Reflect on the dangers of vanity, hypocrisy, and prioritizing superficial appearances over truth and substance.",
     "summary": "This fable recounts a dramatic and ultimately ironic tale of a duel between a Spanish Cavalier and a Dutchman over a lady.",
     "audioFile": "fable_322.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_322.json"
   },
   {
@@ -3549,7 +3549,7 @@
     "shortMoral": "Take heed of the virtue of prudent silence and discretion, particularly in a world prone to misunderstanding or depravity.",
     "summary": "In this fable, Minerva, the Roman goddess of wisdom, confronts her Owl, a creature traditionally associated with sagacity and keen observation.",
     "audioFile": "fable_323.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_323.json"
   },
   {
@@ -3560,7 +3560,7 @@
     "shortMoral": "Resonates deeply with core principles of classical and Christian thought.",
     "summary": "This fable recounts the tale of a wise Elephant, who, observing numerous moral failings and vices among the animal kingdom, convenes an assembly to address these issues.",
     "audioFile": "fable_324.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_324.json"
   },
   {
@@ -3571,7 +3571,7 @@
     "shortMoral": "Seek the paramount importance of prudence, foresight.",
     "summary": "This fable introduces us to three fish of differing wisdom—one prudent, one of little wit, and one a mere fool—dwelling in a clear pond connected to a river by a small channel.",
     "audioFile": "fable_325.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_325.json"
   },
   {
@@ -3582,7 +3582,7 @@
     "shortMoral": "Recognize profound truth that external appearances can be deceptive, and true worth lies in substance, not show.",
     "summary": "This fable introduces a young Tadpole, mesmerized by the apparent strength and beauty of a nearby canebrake, expressing its admiration to its mother.",
     "audioFile": "fable_326.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_326.json"
   },
   {
@@ -3593,7 +3593,7 @@
     "shortMoral": "Take heed of the virtues of humility, docility, and prudence, while cautioning against the vices of pride and presumption.",
     "summary": "This fable introduces a young boy who, brimming with impatience and self-confidence, embarks on lessons in tightrope dancing.",
     "audioFile": "fable_327.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_327.json"
   },
   {
@@ -3604,7 +3604,7 @@
     "shortMoral": "Beware of superficial judgment, valuing outward appearances over genuine substance.",
     "summary": "This fable recounts the story of a lonely widower who, seeking companionship and conversation, decides to buy a parrot.",
     "audioFile": "fable_328.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_328.json"
   },
   {
@@ -3615,7 +3615,7 @@
     "shortMoral": "Seek the absolute necessity of discretion and fidelity, and the dire consequences that befall those who betray a sacred trust.",
     "summary": "This fable recounts the tale of a powerful and just Prince who, desiring to confide a grave secret, devises a riding contest to separate himself from his retinue and speak privately with a trusted servant.",
     "audioFile": "fable_329.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_329.json"
   },
   {
@@ -3626,7 +3626,7 @@
     "shortMoral": "Reflect on the destructive power of unchecked vices, specifically gluttony and avarice.",
     "summary": "\"The Two Foxes\" tells the tale of two cunning predators who successfully infiltrate a hen-roost, slaughtering all the fowl within.",
     "audioFile": "fable_330.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_330.json"
   },
   {
@@ -3637,7 +3637,7 @@
     "shortMoral": "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
     "summary": "This fable recounts a heated argument between a Bee and a Spider over which of them possesses superior artistic skill.",
     "audioFile": "fable_331.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_331.json"
   },
   {
@@ -3648,7 +3648,7 @@
     "shortMoral": "Brilliantly exposes the vice of pride and the folly of contention.",
     "summary": "This fable recounts a scene at the royal court of the Eagle, attended by all his feathered subjects.",
     "audioFile": "fable_332.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_332.json"
   },
   {
@@ -3659,7 +3659,7 @@
     "shortMoral": "Seek the profound virtue of sacrificial love, particularly parental duty, and the deep joy found in self-giving.",
     "summary": "This fable introduces us to a striking contrast in parental philosophy, embodied by the Ostrich and the Pelican.",
     "audioFile": "fable_333.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_333.json"
   },
   {
@@ -3670,7 +3670,7 @@
     "shortMoral": "Points to the necessity of temperance and the dangers of avarice.",
     "summary": "This fable recounts the simple tale of a young boy who, upon discovering a pitcher filled with figs and filberts, greedily thrusts his hand inside.",
     "audioFile": "fable_334.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_334.json"
   },
   {
@@ -3681,7 +3681,7 @@
     "shortMoral": "Champions the virtue of practical wisdom and the inherent value of utility.",
     "summary": "This fable recounts a discussion among the gods regarding their preferred trees.",
     "audioFile": "fable_335.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_335.json"
   },
   {
@@ -3692,7 +3692,7 @@
     "shortMoral": "Remember the importance of reason, prudence, and the dangers of rash judgment and impulsive anger.",
     "summary": "This fable recounts the unfortunate journey of an Ass who had lost his tail, a misfortune that caused him great distress.",
     "audioFile": "fable_336.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_336.json"
   },
   {
@@ -3703,7 +3703,7 @@
     "shortMoral": "Wisdom looks past outward show to what is genuinely good and useful.",
     "summary": "This fable recounts the tale of a dog running along the treacherous banks of the Nile River.",
     "audioFile": "fable_337.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_337.json"
   },
   {
@@ -3714,7 +3714,7 @@
     "shortMoral": "Reflect on the destructive nature of greed and the necessity of justice, particularly distributive justice.",
     "summary": "This fable tells the tale of several hungry rats who discover a large wheel of cheese, a bounty ample enough for all of them.",
     "audioFile": "fable_338.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_338.json"
   },
   {
@@ -3725,7 +3725,7 @@
     "shortMoral": "Reflect on the virtue of universal charity and a just regard for all creation.",
     "summary": "This fable introduces us to a lone traveller who encounters two very different sets of creatures on his journey.",
     "audioFile": "fable_339.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_339.json"
   },
   {
@@ -3736,7 +3736,7 @@
     "shortMoral": "Beware of the human tendency to prioritize novelty and fleeting attractions over enduring worth and established goodness.",
     "summary": "This fable recounts the tale of a cavalry officer who, despite owning an \"excellent horse,\" purchases another of lesser quality.",
     "audioFile": "fable_340.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_340.json"
   },
   {
@@ -3747,7 +3747,7 @@
     "shortMoral": "Beware the dangers of pride and vainglory, contrasting them with the quiet dignity of humble, purposeful labor.",
     "summary": "This fable introduces us to two creatures, a busy Spider and an industrious Silkworm, each engaged in their unique form of labor.",
     "audioFile": "fable_341.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_341.json"
   },
   {
@@ -3758,7 +3758,7 @@
     "shortMoral": "Reflect on the virtues of diligence, prudence, and responsibility, while cautioning against the vice of sloth, often termed acedia.",
     "summary": "This fable introduces an indolent young man who, when questioned about his prolonged stay in bed, offers a whimsical yet telling excuse.",
     "audioFile": "fable_342.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_342.json"
   },
   {
@@ -3769,7 +3769,7 @@
     "shortMoral": "Reflect on the nature of courage, the irrationality of fear, and the profound importance of trusting in Divine Providence.",
     "summary": "This fable recounts a perilous journey at sea where a violent storm threatens to capsize a vessel.",
     "audioFile": "fable_343.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_343.json"
   },
   {
@@ -3780,7 +3780,7 @@
     "shortMoral": "Reflect on the sin of hypocrisy and rash judgment, particularly the vice of condemning in others what one practices oneself.",
     "summary": "This fable recounts the observation of a hungry Wolf who peers into a shepherd's hut.",
     "audioFile": "fable_344.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_344.json"
   },
   {
@@ -3791,7 +3791,7 @@
     "shortMoral": "Dishonesty and flattery break trust; sincerity endures.",
     "summary": "In this fable, a wise philosopher is seen meditating in a graveyard, comparing the skeletal remains of two men who occupied opposite ends of the social hierarchy: a powerful duke and a lowly beggar.",
     "audioFile": "fable_345.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_345.json"
   },
   {
@@ -3802,7 +3802,7 @@
     "shortMoral": "Guard against the perversion of justice when power and self-interest corrupt judgment.",
     "summary": "In \"The Plague among the Beasts,\" a deadly disease afflicts the animal kingdom, leading them to believe it is divine punishment for their collective sins.",
     "audioFile": "fable_346.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_346.json"
   },
   {
@@ -3813,7 +3813,7 @@
     "shortMoral": "Wisdom looks past outward show to what is genuinely good and useful.",
     "summary": "This fable recounts the encounter between a clever Farmer and a Lawyer, beginning with the Farmer expressing distress over an accident: his bull gored the Lawyer's ox.",
     "audioFile": "fable_347.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_347.json"
   },
   {
@@ -3824,7 +3824,7 @@
     "shortMoral": "Seek the grave sin of hypocrisy—the disconnect between what one professes to believe or value and how one actually behaves.",
     "summary": "This fable introduces a Fox and a Cat, two companions on a journey who pass the time by engaging in deep philosophical discussions.",
     "audioFile": "fable_348.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_348.json"
   },
   {
@@ -3835,7 +3835,7 @@
     "shortMoral": "Reflect on the dangers of self-deception, the betrayal of vows.",
     "summary": "This fable tells the story of a Cat who, having devoured her master's favorite bird, overhears him threatening her life.",
     "audioFile": "fable_349.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_349.json"
   },
   {
@@ -3846,7 +3846,7 @@
     "shortMoral": "Beware of pride, vanity, and a lack of self-knowledge, advocating instead for humility and prudence.",
     "summary": "This fable introduces a young Owl who, upon seeing his reflection in a crystal fountain, becomes deeply enamored with his own perceived beauty.",
     "audioFile": "fable_350.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_350.json"
   },
   {
@@ -3857,7 +3857,7 @@
     "shortMoral": "Guard against intellectual pride, pedantry.",
     "summary": "This fable introduces us to a solemn Owl, who, having spent many years among dusty old manuscripts, has come to believe himself profoundly learned.",
     "audioFile": "fable_351.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_351.json"
   },
   {
@@ -3868,7 +3868,7 @@
     "shortMoral": "Serves as a profound allegory for the diversity and subjectivity of human opinions.",
     "summary": "This fable recounts how Jupiter, in a moment of mirth, decided to grant humanity a remedy for its inherent short-sightedness.",
     "audioFile": "fable_352.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_352.json"
   },
   {
@@ -3879,7 +3879,7 @@
     "shortMoral": "Reflect on the vice of avarice and the proper use of material wealth.",
     "summary": "This fable introduces us to a Miser, a man whose sole preoccupation is counting and hoarding his vast sums of gold.",
     "audioFile": "fable_353.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_353.json"
   },
   {
@@ -3890,7 +3890,7 @@
     "shortMoral": "Reflect on the human capacity for fortitude and resilience.",
     "summary": "This fable, though remarkably brief, presents a poignant snapshot of human vulnerability in the face of sorrow.",
     "audioFile": "fable_354.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_354.json"
   },
   {
@@ -3901,7 +3901,7 @@
     "shortMoral": "Reflect on the virtues of humility, purity of intention, and charity.",
     "summary": "This fable introduces us to a Redbreast singing its autumnal song from a tree beside a rural cottage.",
     "audioFile": "fable_355.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_355.json"
   },
   {
@@ -3912,7 +3912,7 @@
     "shortMoral": "Recognize virtues of prudence and caution, while condemning the vices of avarice, presumption, and recklessness.",
     "summary": "This fable tells the story of a Hunter who, captivated by the beautiful skin of a Fox, devises a cunning trap to capture it alive.",
     "audioFile": "fable_356.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_356.json"
   },
   {
@@ -3923,7 +3923,7 @@
     "shortMoral": "Take heed of humility, authentic self-worth, and the dangers of vainglory.",
     "summary": "This fable introduces us to a magnificent Diamond, which, by happenstance, falls from a lady's setting into a garden.",
     "audioFile": "fable_357.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_357.json"
   },
   {
@@ -3934,7 +3934,7 @@
     "shortMoral": "Beware the dangers of both deception and uncritical credulity, highlighting how human pride can inadvertently perpetuate injustice.",
     "summary": "\"The Village Quack\" tells the tale of a clever but lazy individual in a country town who seeks to exploit the simplicity of his neighbors for personal gain.",
     "audioFile": "fable_358.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_358.json"
   },
   {
@@ -3945,7 +3945,7 @@
     "shortMoral": "Take to heart timeless warnings against the destructive power of pride, contention, and the folly of escalating trivial disputes.",
     "summary": "This fable introduces two proud cocks, described as \"genuine game breed,\" who meet at the boundaries of their respective territories.",
     "audioFile": "fable_359.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_359.json"
   },
   {
@@ -3956,7 +3956,7 @@
     "shortMoral": "Take to heart timeless truths concerning the nature of sin, justice.",
     "summary": "This fable recounts the ill-fated scheme of two thieves who set out to steal a calf from an ox’s stall.",
     "audioFile": "fable_360.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_360.json"
   },
   {
@@ -3967,7 +3967,7 @@
     "shortMoral": "Challenges our natural human desire for justice, particularly regarding the distribution of earthly goods.",
     "summary": "This fable introduces Plutus, the Greek god of wealth, who is confronted by a man complaining that wealth seldom finds its way to individuals of integrity and virtue.",
     "audioFile": "fable_361.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_361.json"
   },
   {
@@ -3978,7 +3978,7 @@
     "shortMoral": "Remember the importance of temperance and the proper ordering of one's passions under the guidance of reason and virtue.",
     "summary": "This fable introduces three personified virtues—Honour, Prudence, and Pleasure—who decide to live together and manage a common household.",
     "audioFile": "fable_362.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_362.json"
   },
   {
@@ -3989,7 +3989,7 @@
     "shortMoral": "Diligence and patience succeed where overconfidence or laziness fail.",
     "summary": "In this fable, the Lion represents power and authority, but also the insecurity that often accompanies them.",
     "audioFile": "fable_363.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_363.json"
   },
   {
@@ -4000,7 +4000,7 @@
     "shortMoral": "Strive to cultivate charity, humility, and an appreciation for diverse gifts, while warning against rash judgment and detraction.",
     "summary": "This fable recounts a brief interaction between a hardworking Bee and a Cuckoo.",
     "audioFile": "fable_364.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_364.json"
   },
   {
@@ -4011,7 +4011,7 @@
     "shortMoral": "Seek the profound importance of choosing one's companions wisely, for our associations significantly impact our reputation, safety.",
     "summary": "This fable recounts the tale of Tray, a good-natured Spaniel, who encounters Tiger, a surly Mastiff, while traveling.",
     "audioFile": "fable_365.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_365.json"
   },
   {
@@ -4022,7 +4022,7 @@
     "shortMoral": "Remember the importance of custom in shaping human life and the virtue of contentment.",
     "summary": "This fable recounts an encounter on the Mississippi River between an \"airy Frenchman\" and a Native American Indian.",
     "audioFile": "fable_366.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_366.json"
   },
   {
@@ -4033,7 +4033,7 @@
     "shortMoral": "Reflect on the indispensable need for wisdom, prudence, and proper guidance to direct one's strength, talents.",
     "summary": "This fable, though brief in its explicit text, draws its profound meaning from its evocative title.",
     "audioFile": "fable_367.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_367.json"
   },
   {
@@ -4044,7 +4044,7 @@
     "shortMoral": "Recognize destructive and self-defeating nature of envy, especially when directed at genuine beauty, virtue, or excellence.",
     "summary": "This fable tells the story of a magnificent Statue of Venus, celebrated for its exquisite beauty and perfect proportions, placed in a grove dedicated to art.",
     "audioFile": "fable_368.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_368.json"
   },
   {
@@ -4055,7 +4055,7 @@
     "shortMoral": "Take heed of unchecked greed, the dangers of disputes.",
     "summary": "This fable introduces two hungry cats who, having successfully stolen a piece of cheese, find themselves locked in a fierce disagreement over how to divide their illicit prize.",
     "audioFile": "fable_369.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_369.json"
   },
   {
@@ -4066,7 +4066,7 @@
     "shortMoral": "Seek the necessity of intellectual humility, prudence, and diligent verification, warning against rash judgment and intellectual pride.",
     "summary": "This fable recounts the story of an Astronomer diligently observing the Sun through his telescope, seeking to map its spots.",
     "audioFile": "fable_370.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_370.json"
   },
   {
@@ -4077,7 +4077,7 @@
     "shortMoral": "True strength protects what is right instead of twisting excuses for gain.",
     "summary": "This fable, commonly known as \"The Horse and the Stag,\" tells the story of a horse who, enjoying his peaceful pasture, is disturbed by a stag that begins to eat his grass.",
     "audioFile": "fable_371.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_371.json"
   },
   {
@@ -4088,7 +4088,7 @@
     "shortMoral": "Beware of seeking immediate, ill-considered comfort or solutions, which can lead to unforeseen losses and entrapment.",
     "summary": "This fable tells the story of a Sheep caught in a severe storm, seeking immediate refuge.",
     "audioFile": "fable_372.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_372.json"
   },
   {
@@ -4099,7 +4099,7 @@
     "shortMoral": "The moral of Aesop's observation is a timeless warning against hypocrisy and the vice of boastfulness.",
     "summary": "In this short fable, Aesop, while enslaved, is observed by his curious neighbors intently watching some poultry in an enclosure.",
     "audioFile": "fable_373.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_373.json"
   },
   {
@@ -4110,7 +4110,7 @@
     "shortMoral": "Recognize destructive consequences of avarice, presumption, and a lack of fraternal charity.",
     "summary": "This fable recounts the tale of an old man, consumed by avarice, who amassed a great fortune in gold and secured it in three hidden vases.",
     "audioFile": "fable_374.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_374.json"
   },
   {
@@ -4121,7 +4121,7 @@
     "shortMoral": "Recognize supreme value of prudence, temperance, and patience over mere physical strength or impulsive action.",
     "summary": "This fable recounts the tale of an Angler who, while fishing for small fish with exceptionally delicate tackle—a hook attached to a single hair—unexpectedly snags a large and powerful Salmon.",
     "audioFile": "fable_375.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_375.json"
   },
   {
@@ -4132,7 +4132,7 @@
     "shortMoral": "Remember the importance of industry, prudence, and responsibility in securing one's well-being and contributing to the common good.",
     "summary": "This fable recounts the encounter between a Gnat, suffering from cold and hunger, and a diligent Bee.",
     "audioFile": "fable_376.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_376.json"
   },
   {
@@ -4143,7 +4143,7 @@
     "shortMoral": "Recognize moral imperative of honesty, humility, and genuine repentance in the face of our misdeeds.",
     "summary": "\"The Farmer and his Three Enemies\" presents a cautionary tale about the varied responses to wrongdoing and their corresponding consequences.",
     "audioFile": "fable_377.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_377.json"
   },
   {
@@ -4154,7 +4154,7 @@
     "shortMoral": "Recognize cardinal virtue of prudence, the necessity of wise counsel, and the peril of rashness.",
     "summary": "This fable introduces a scene by a river where a cunning fisherman dangles an artificial fly.",
     "audioFile": "fable_378.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_378.json"
   },
   {
@@ -4165,7 +4165,7 @@
     "shortMoral": "Take to heart profound moral insights, particularly concerning prudence, true freedom, and contentment.",
     "summary": "This fable recounts the story of a Nightingale who, despite being well-fed and housed in a luxurious cage by a kind owner, grew discontent with his comfortable but confined life.",
     "audioFile": "fable_379.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_379.json"
   },
   {
@@ -4176,7 +4176,7 @@
     "shortMoral": "Beware the dangers of immoderate desires and the lack of temperance, particularly in relation to bodily pleasures.",
     "summary": "This fable tells the story of a Woodcock and a Mallard, two birds feeding in a marsh, who exemplify opposing vices related to appetite.",
     "audioFile": "fable_380.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_380.json"
   },
   {
@@ -4187,7 +4187,7 @@
     "shortMoral": "Unequivocally champions respect for religious practices and condemns the vice of irreverence and mockery.",
     "summary": "This fable introduces a Bear from Siberia who, in his travels, stumbles upon a farmer's yard.",
     "audioFile": "fable_381.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_381.json"
   },
   {
@@ -4198,7 +4198,7 @@
     "shortMoral": "Recognize profound truth that true dignity and worth derive from actively living a purposeful and virtuous life.",
     "summary": "This fable introduces us to a truly ancient creature, a colossal Toad discovered by workmen while they were digging marble deep within a mountain.",
     "audioFile": "fable_382.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_382.json"
   },
   {
@@ -4209,7 +4209,7 @@
     "shortMoral": "Take to heart timeless wisdom, primarily cautioning against the vice of pride and extolling the virtues of humility, prudence.",
     "summary": "This fable introduces us to a proud and vain Rose, full of the ephemeral beauty of June, which looks with utter contempt upon a humble Laurustinus shrub.",
     "audioFile": "fable_383.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_383.json"
   },
   {
@@ -4220,7 +4220,7 @@
     "shortMoral": "Reflect on the themes of respect for labor, property, and the just defense of what is good and valuable.",
     "summary": "This fable introduces us to an Ape, driven by a strong desire for the delicious honey stored within a bustling Bee-hive.",
     "audioFile": "fable_384.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_384.json"
   },
   {
@@ -4231,7 +4231,7 @@
     "shortMoral": "Seek the profound danger of rash judgment and the imperative to govern one's passions, especially anger, with prudence and reason.",
     "summary": "This sobering fable recounts the tragic tale of a farmer whose rash judgment leads to an irreparable loss.",
     "audioFile": "fable_385.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_385.json"
   },
   {
@@ -4242,7 +4242,7 @@
     "shortMoral": "Take heed of humility, prudence, and the dangers of presumptuous judgment.",
     "summary": "This fable introduces a small Fly diligently making its way up one of the grand columns of St.",
     "audioFile": "fable_386.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_386.json"
   },
   {
@@ -4253,7 +4253,7 @@
     "shortMoral": "Recognize virtue of fortitude and the perils of irresolution.",
     "summary": "This fable recounts the experience of a young boy who, while playing in a field, is stung by a nettle.",
     "audioFile": "fable_387.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_387.json"
   },
   {
@@ -4264,7 +4264,7 @@
     "shortMoral": "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
     "summary": "This fable tells the story of a Peacock who was initially distinguished only by a small crest.",
     "audioFile": "fable_388.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_388.json"
   },
   {
@@ -4275,7 +4275,7 @@
     "shortMoral": "Remember the importance of mutual concession, compromise.",
     "summary": "This fable recounts the tale of Jowler and Vixen, two young hounds who, despite their prior affection and constant companionship.",
     "audioFile": "fable_389.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_389.json"
   },
   {
@@ -4286,7 +4286,7 @@
     "shortMoral": "Reflect on the dangers of vanity, superficiality, and pride, urging a focus on inner virtue over external adornment.",
     "summary": "This unique Aesop's Fable is not a story with characters and a plot in the traditional sense, but rather a succinct observation, almost an aphorism.",
     "audioFile": "fable_390.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_390.json"
   },
   {
@@ -4297,7 +4297,7 @@
     "shortMoral": "Mutual loyalty and cooperation keep a community strong.",
     "summary": "This fable introduces us to a Blind Man who finds himself stranded on a perilous road, unable to see the path ahead, and a Lame Man who is unable to move efficiently despite his sight.",
     "audioFile": "fable_391.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_391.json"
   },
   {
@@ -4308,7 +4308,7 @@
     "shortMoral": "Practicing foresight and wise deliberation helps us avoid careless traps.",
     "summary": "This fable tells the story of a young Mouse who grows weary of the constant threat of cats and traps in her current home.",
     "audioFile": "fable_392.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_392.json"
   },
   {
@@ -4319,7 +4319,7 @@
     "shortMoral": "Reflect on the virtues of responsibility, gratitude, and justice, contrasting them sharply with the vices of idleness, ingratitude.",
     "summary": "This fable introduces us to a contrast in diligence and responsibility.",
     "audioFile": "fable_393.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_393.json"
   },
   {
@@ -4330,7 +4330,7 @@
     "shortMoral": "Reflect on the profound contemplation of mortality and the preparation for our inevitable end.",
     "summary": "The brief but profound fable, \"The Court of Death,\" presents a stark image of Death personified not merely as an end, but as a powerful, majestic sovereign.",
     "audioFile": "fable_394.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_394.json"
   },
   {
@@ -4341,7 +4341,7 @@
     "shortMoral": "Take to heart the critical importance of prudence.",
     "summary": "This fable recounts the story of a solitary Hermit who once performed a kind deed for a Bear.",
     "audioFile": "fable_395.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_395.json"
   },
   {
@@ -4352,7 +4352,7 @@
     "shortMoral": "Take heed of prudence, temperance, and the singularity of purpose, warning against the pitfalls of greed and divided attention.",
     "summary": "This fable recounts the tale of a Sportsman who, while out hunting with his experienced Spaniel, unexpectedly encountered both a Snipe and a covey of Partridges at nearly the same moment.",
     "audioFile": "fable_396.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_396.json"
   },
   {
@@ -4363,7 +4363,7 @@
     "shortMoral": "Recognize pitfalls of rash judgment and the virtue of prudence in seeking truth.",
     "summary": "This fable recounts a celestial incident where the Moon, finding herself in darkness, complains to the Sun about his perceived neglect.",
     "audioFile": "fable_397.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_397.json"
   },
   {
@@ -4374,7 +4374,7 @@
     "shortMoral": "Reflect on the discernment between superficial appearances and intrinsic worth.",
     "summary": "This fable introduces us to a seemingly promising object: a piece of wood sighted far out at sea.",
     "audioFile": "fable_398.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_398.json"
   },
   {
@@ -4385,7 +4385,7 @@
     "shortMoral": "Remember the importance of prudence, foresight, and patience, warning against the dangers of rash decisions driven by impatience.",
     "summary": "This fable recounts the perilous journey of a ship whose progress is stalled by a lack of wind.",
     "audioFile": "fable_399.mp3",
-    "hasAudio": false,
+    "hasAudio": true,
     "file": "data/fables/fable_399.json"
   }
 ]
