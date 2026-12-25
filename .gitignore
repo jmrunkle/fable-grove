@@ -1,0 +1,18 @@
+# Audio assets live on Cloudflare R2, never in git
+*.mp3
+*.wav
+*.m4a
+*.ogg
+
+# Secrets & local environment
+.env
+.env.*
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
