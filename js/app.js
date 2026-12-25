@@ -1,12 +1,24 @@
 import {
   AUDIO_BASE_URL,
   DATA_INDEX_URL,
-  DEFAULT_PLAYBACK_SPEED,
   FEATURED_IDS,
   PAGE_SIZE,
   PLAYBACK_SPEEDS,
-  STORAGE_KEYS,
 } from "./config.js";
+import {
+  PROFILE_AVATARS,
+  createProfile,
+  deleteProfile,
+  getActiveProfile,
+  getNextRecommendedFable,
+  loadProfileStore,
+  markProfileFableCompleted,
+  resetActiveProfileProgress,
+  setProfilePlaybackSpeed,
+  switchProfile,
+  updateProfile,
+  updateProfileMatchUpBest,
+} from "./profiles.js";
 import { renderComprehensionCheck, renderMoralMatchUp } from "./quiz.js";
 
 /* ==========================================================================
@@ -32,10 +44,40 @@ const ICONS = {
   search: `<svg class="icon search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>`,
   chevron: `<svg class="icon exposition-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>`,
   woodland: `<svg class="hero-silhouette" viewBox="0 0 260 150" fill="currentColor" aria-hidden="true"><path d="M20 150v-32l-14 0 22-30-11 0 19-28-8 0 16-24 16 24-8 0 19 28-11 0 22 30-14 0v32z"/><path d="M92 150v-20l-12 0 18-26-9 0 15-22 15 22-9 0 18 26-12 0v20z" opacity="0.72"/><path d="M155 150v-42l-18 0 26-34-12 0 22-32-10 0 19-26 19 26-10 0 22 32-12 0 26 34-18 0v42z"/><path d="M225 150v-25l-10 0 16-23-7 0 12-19 12 19-7 0 16 23-10 0v25z" opacity="0.8"/><path d="M0 142 Q65 128 130 140 T260 136 L260 150 L0 150 Z"/></svg>`,
+  pine: `<svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l5 7h-3l4 6h-4l3 5H7l3-5H6l4-6H7l5-7z"/><path d="M12 20v2"/></svg>`,
+  user: `<svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>`,
+  close: `<svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>`,
 };
 
+const AVATAR_LABELS = {
+  oak: "Oak Leaf",
+  acorn: "Acorn",
+  lantern: "Lantern",
+  quill: "Quill",
+  book: "Storybook",
+  pine: "Pine Tree",
+};
+
+function renderAvatarSvg(avatar, size = 18) {
+  switch (avatar) {
+    case "acorn":
+      return ICONS.acorn.replaceAll('width="18" height="18"', `width="${size}" height="${size}"`);
+    case "lantern":
+      return ICONS.lantern.replaceAll('width="18" height="18"', `width="${size}" height="${size}"`);
+    case "quill":
+      return ICONS.quill.replaceAll('width="18" height="18"', `width="${size}" height="${size}"`);
+    case "book":
+      return ICONS.book.replaceAll('width="18" height="18"', `width="${size}" height="${size}"`);
+    case "pine":
+      return ICONS.pine.replaceAll('width="18" height="18"', `width="${size}" height="${size}"`);
+    case "oak":
+    default:
+      return oakLeafSvg({ complete: true, size });
+  }
+}
+
 /* ==========================================================================
-   State & Storage Helpers
+   State & Profile Helpers
    ========================================================================== */
 
 const state = {
@@ -45,82 +87,57 @@ const state = {
   selectedTheme: "All",
   selectedStatus: "all",
   page: 1,
-  progress: loadProgress(),
-  playbackSpeed: loadPlaybackSpeed(),
+  profileStore: loadProfileStore(),
   currentAudioEl: null,
+  modalEditingId: null,
+  modalNewAvatar: "acorn",
+  modalEditAvatar: "oak",
+  modalError: "",
 };
 
-function loadProgress() {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEYS.progress);
-    if (!raw) return { completed: {}, matchUpBest: 0 };
-    const parsed = JSON.parse(raw);
-    return {
-      completed: parsed && typeof parsed.completed === "object" && parsed.completed ? parsed.completed : {},
-      matchUpBest: typeof parsed?.matchUpBest === "number" ? parsed.matchUpBest : 0,
-    };
-  } catch {
-    return { completed: {}, matchUpBest: 0 };
-  }
+function activeProfile() {
+  return getActiveProfile(state.profileStore);
 }
 
-function saveProgress() {
-  try {
-    localStorage.setItem(STORAGE_KEYS.progress, JSON.stringify(state.progress));
-  } catch {
-    // Ignore storage quota or privacy-mode errors gracefully
-  }
+function getPlaybackSpeed() {
+  return activeProfile().playbackSpeed;
 }
 
 export function isFableCompleted(fableId) {
-  return Boolean(state.progress.completed[fableId]);
+  return Boolean(activeProfile().progress.completed[fableId]);
 }
 
 function markFableCompleted(fableId, score, total) {
-  const prev = state.progress.completed[fableId];
-  const bestScore = prev ? Math.max(prev.score || 0, score) : score;
-  state.progress.completed[fableId] = {
-    completedAt: new Date().toISOString(),
-    score: bestScore,
-    total,
-  };
-  saveProgress();
+  markProfileFableCompleted(state.profileStore, fableId, score, total);
+  renderProfileSwitcher();
 }
 
 function updateMatchUpBest(score, total) {
-  const pct = total > 0 ? Math.round((score / total) * 100) : 0;
-  if (pct > state.progress.matchUpBest) {
-    state.progress.matchUpBest = pct;
-    saveProgress();
-  }
-  return state.progress.matchUpBest;
+  return updateProfileMatchUpBest(state.profileStore, score, total);
 }
 
 function getCompletedCount() {
-  return Object.keys(state.progress.completed).length;
-}
-
-function loadPlaybackSpeed() {
-  try {
-    const val = parseFloat(localStorage.getItem(STORAGE_KEYS.speed));
-    if (PLAYBACK_SPEEDS.includes(val)) return val;
-  } catch {
-    // Ignore
-  }
-  return DEFAULT_PLAYBACK_SPEED;
+  return Object.keys(activeProfile().progress.completed).length;
 }
 
 function setPlaybackSpeed(speed) {
-  if (!PLAYBACK_SPEEDS.includes(speed)) return;
-  state.playbackSpeed = speed;
-  try {
-    localStorage.setItem(STORAGE_KEYS.speed, String(speed));
-  } catch {
-    // Ignore
-  }
+  if (!setProfilePlaybackSpeed(state.profileStore, speed)) return;
   if (state.currentAudioEl) {
     state.currentAudioEl.playbackRate = speed;
   }
+}
+
+function renderProfileSwitcher() {
+  const btn = document.getElementById("profile-switcher-btn");
+  if (!btn) return;
+  const profile = activeProfile();
+  const count = Object.keys(profile.progress.completed).length;
+  btn.innerHTML = `
+    <span class="profile-pill-avatar">${renderAvatarSvg(profile.avatar, 16)}</span>
+    <span class="profile-pill-name">${escapeHtml(profile.name)}</span>
+    <span class="profile-pill-count" title="${count} golden leaves">${count}</span>
+  `;
+  btn.setAttribute("aria-label", `Reader profile: ${profile.name} (${count} golden leaves). Click to switch or manage.`);
 }
 
 function stopAllSpeechAndAudio() {
@@ -412,11 +429,13 @@ function getThemeCounts() {
 }
 
 function renderLibraryView(container) {
+  const profile = activeProfile();
   const total = state.fables.length;
   const completed = getCompletedCount();
   const pct = total > 0 ? Math.min(100, Math.round((completed / total) * 100)) : 0;
   const themeCounts = getThemeCounts();
-  const showFeatured =
+  const nextFable = getNextRecommendedFable(state.fables, profile.progress.completed);
+  const showHomeHighlights =
     !state.searchQuery.trim() &&
     state.selectedTheme === "All" &&
     state.selectedStatus === "all" &&
@@ -427,6 +446,10 @@ function renderLibraryView(container) {
 
   const audioBase = getNormalizedAudioBaseUrl();
   const narratedCount = state.fables.filter((f) => f.hasAudio ?? Boolean(audioBase && f.audioFile)).length;
+  const treeHeading =
+    state.profileStore.profiles.length > 1
+      ? `${profile.name}'s Fable Tree`
+      : "The Fable Tree";
 
   container.innerHTML = `
     <section class="hero" aria-labelledby="hero-heading">
@@ -436,9 +459,15 @@ function renderLibraryView(container) {
         <h1 id="hero-heading">Walk through Aesop's Fable Grove</h1>
         <p>Read classic fables, listen along with narration or Read Aloud, uncover each hidden moral, and light up the golden leaves on the Fable Tree.</p>
         <div class="hero-actions">
-          <a href="#fable/${escapeHtml(state.fables[0]?.id || "fable_001")}" class="btn btn-primary">
-            ${ICONS.book} Start Reading
-          </a>
+          ${
+            nextFable
+              ? `<a href="#fable/${escapeHtml(nextFable.id)}" class="btn btn-primary">
+                  ${ICONS.book} ${completed === 0 ? `Start Fable ${nextFable.number}` : `Continue: Fable ${nextFable.number}`}
+                </a>`
+              : `<a href="#match-up" class="btn btn-primary">
+                  ${oakLeafSvg({ complete: true, size: 18 })} All ${total} Complete — Match-Up
+                </a>`
+          }
           <a href="#match-up" class="btn btn-amber">
             ${ICONS.lantern} Play Moral Match-Up
           </a>
@@ -447,7 +476,7 @@ function renderLibraryView(container) {
 
       <aside class="tree-card" aria-label="Fable Tree Progress">
         <div class="tree-card-header">
-          <h2 class="tree-card-title">${oakLeafSvg({ complete: completed > 0, size: 22 })} The Fable Tree</h2>
+          <h2 class="tree-card-title">${oakLeafSvg({ complete: completed > 0, size: 22 })} ${escapeHtml(treeHeading)}</h2>
           <span class="tree-count">${completed} / ${total}</span>
         </div>
         <div class="tree-progress-track" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100">
@@ -462,15 +491,52 @@ function renderLibraryView(container) {
           ${
             completed === 0
               ? "Complete any fable's Comprehension Check to turn its leaf glowing gold."
-              : `${completed} golden ${completed === 1 ? "leaf" : "leaves"} lit · Best Match-Up: ${state.progress.matchUpBest}%`
+              : `${completed} golden ${completed === 1 ? "leaf" : "leaves"} lit · Best Match-Up: ${profile.progress.matchUpBest}%`
           }
         </p>
       </aside>
     </section>
 
+    <div id="up-next-slot" ${showHomeHighlights ? "" : 'style="display:none"'}>
+      ${
+        nextFable
+          ? `
+        <section class="up-next-card" aria-label="Up Next recommended fable">
+          <div class="up-next-main">
+            <div class="up-next-meta">
+              <span class="up-next-eyebrow">${oakLeafSvg({ complete: false, size: 16 })} Up Next on Your Trail · Fable ${nextFable.number} of ${total}</span>
+              <span class="${getThemeBadgeClass(nextFable.theme)}">${escapeHtml(nextFable.theme)}</span>
+            </div>
+            <h2 class="up-next-title">${escapeHtml(nextFable.title)}</h2>
+            <p class="up-next-summary">${escapeHtml(nextFable.summary || "Continue your journey through Aesop's Fables with the next unlit leaf in lesson order.")}</p>
+          </div>
+          <div class="up-next-action">
+            <a href="#fable/${escapeHtml(nextFable.id)}" class="btn btn-primary">
+              Read &amp; Listen →
+            </a>
+          </div>
+        </section>
+      `
+          : `
+        <section class="up-next-card is-all-done" aria-label="All fables completed">
+          <div class="up-next-main">
+            <div class="up-next-meta">
+              <span class="up-next-eyebrow">${oakLeafSvg({ complete: true, size: 18 })} Journey Complete</span>
+            </div>
+            <h2 class="up-next-title">Every Leaf Illuminated!</h2>
+            <p class="up-next-summary">${escapeHtml(profile.name)} has completed all ${total} fables in the grove. Revisit any classic or test your wisdom in Moral Match-Up.</p>
+          </div>
+          <div class="up-next-action">
+            <a href="#match-up" class="btn btn-amber">Play Moral Match-Up →</a>
+          </div>
+        </section>
+      `
+      }
+    </div>
+
     <div id="featured-slot">
       ${
-        showFeatured && featuredFables.length > 0
+        showHomeHighlights && featuredFables.length > 0
           ? `
         <div class="section-heading">
           <h2>${ICONS.acorn} Beloved Classics</h2>
@@ -595,6 +661,7 @@ function updateGridSlot(container) {
   const slot = container.querySelector("#fable-grid-slot");
   const meta = container.querySelector("#library-count-meta");
   const featuredSlot = container.querySelector("#featured-slot");
+  const upNextSlot = container.querySelector("#up-next-slot");
   if (!slot) return;
 
   const isFiltered =
@@ -604,6 +671,9 @@ function updateGridSlot(container) {
 
   if (featuredSlot) {
     featuredSlot.style.display = isFiltered || state.page > 1 ? "none" : "";
+  }
+  if (upNextSlot) {
+    upNextSlot.style.display = isFiltered || state.page > 1 ? "none" : "";
   }
 
   const filtered = getFilteredFables();
@@ -708,7 +778,7 @@ function renderSpeedSelectorHtml() {
         (speed) => `
         <button
           type="button"
-          class="speed-btn ${state.playbackSpeed === speed ? "is-active" : ""}"
+          class="speed-btn ${getPlaybackSpeed() === speed ? "is-active" : ""}"
           data-speed="${speed}"
         >${speed}x</button>
       `
@@ -777,7 +847,7 @@ function mountTtsFallback(panel, fable, reasonNote = "") {
     if (!hasSpeech) return;
     window.speechSynthesis.cancel();
     const utter = new SpeechSynthesisUtterance(narrationText);
-    utter.rate = state.playbackSpeed;
+    utter.rate = getPlaybackSpeed();
     utter.lang = "en-US";
     utter.onstart = () => {
       if (playBtn) playBtn.textContent = "Restart";
@@ -786,7 +856,7 @@ function mountTtsFallback(panel, fable, reasonNote = "") {
         pauseBtn.textContent = "Pause";
       }
       if (stopBtn) stopBtn.hidden = false;
-      if (statusEl) statusEl.textContent = `Reading aloud at ${state.playbackSpeed}x…`;
+      if (statusEl) statusEl.textContent = `Reading aloud at ${getPlaybackSpeed()}x…`;
     };
     utter.onend = () => resetControls("Finished reading aloud.");
     utter.onerror = (ev) => {
@@ -812,7 +882,7 @@ function mountTtsFallback(panel, fable, reasonNote = "") {
     if (window.speechSynthesis.paused) {
       window.speechSynthesis.resume();
       pauseBtn.textContent = "Pause";
-      if (statusEl) statusEl.textContent = `Reading aloud at ${state.playbackSpeed}x…`;
+      if (statusEl) statusEl.textContent = `Reading aloud at ${getPlaybackSpeed()}x…`;
     } else if (window.speechSynthesis.speaking) {
       window.speechSynthesis.pause();
       pauseBtn.textContent = "Resume";
@@ -857,7 +927,7 @@ function mountAudioPlayer(panel, fable) {
   });
 
   const applyRate = () => {
-    audioEl.playbackRate = state.playbackSpeed;
+    audioEl.playbackRate = getPlaybackSpeed();
   };
   audioEl.addEventListener("loadedmetadata", applyRate);
   audioEl.addEventListener("play", applyRate);
@@ -1032,8 +1102,14 @@ async function renderReaderView(container, fableId) {
    ========================================================================== */
 
 function renderMatchUpView(container) {
+  const profile = activeProfile();
+  const completedIds = new Set(Object.keys(profile.progress.completed));
+  const nextFable = getNextRecommendedFable(state.fables, profile.progress.completed);
   renderMoralMatchUp(container, state.fables, {
-    bestScore: state.progress.matchUpBest,
+    completedIds,
+    bestScore: profile.progress.matchUpBest,
+    profileName: profile.name,
+    nextFable,
     onBestScore: updateMatchUpBest,
     onNavigateFable: (id) => {
       window.location.hash = `#fable/${id}`;
@@ -1042,11 +1118,254 @@ function renderMatchUpView(container) {
 }
 
 /* ==========================================================================
+   Reader Profiles Modal
+   ========================================================================== */
+
+function renderAvatarPickerHtml(selectedAvatar, groupName) {
+  return `
+    <div class="avatar-picker" role="radiogroup" aria-label="Choose an emblem">
+      ${PROFILE_AVATARS.map(
+        (av) => `
+        <button
+          type="button"
+          class="avatar-option ${selectedAvatar === av ? "is-selected" : ""}"
+          data-avatar-group="${escapeHtml(groupName)}"
+          data-avatar="${escapeHtml(av)}"
+          aria-checked="${selectedAvatar === av ? "true" : "false"}"
+          role="radio"
+          title="${escapeHtml(AVATAR_LABELS[av] || av)}"
+        >
+          ${renderAvatarSvg(av, 20)}
+        </button>
+      `
+      ).join("")}
+    </div>
+  `;
+}
+
+function renderProfileModal() {
+  const dialog = document.getElementById("profile-modal");
+  if (!dialog) return;
+  const active = activeProfile();
+  const total = state.fables.length;
+  const canDelete = state.profileStore.profiles.length > 1;
+
+  dialog.innerHTML = `
+    <div class="profile-modal-card">
+      <div class="profile-modal-header">
+        <div>
+          <h2 id="profile-modal-title">Reader Profiles</h2>
+          <p>Each reader keeps their own golden leaves, Match-Up score, and playback speed.</p>
+        </div>
+        <button type="button" class="btn btn-ghost btn-sm icon-close-btn" id="close-profile-modal-btn" aria-label="Close profiles dialog">
+          ${ICONS.close}
+        </button>
+      </div>
+
+      ${state.modalError ? `<div class="profile-error" role="alert">${escapeHtml(state.modalError)}</div>` : ""}
+
+      <div class="profile-list" role="list">
+        ${state.profileStore.profiles
+          .map((p) => {
+            const isActive = p.id === active.id;
+            const count = Object.keys(p.progress.completed).length;
+            const isEditing = state.modalEditingId === p.id;
+
+            if (isEditing) {
+              return `
+                <form class="profile-row is-editing" data-edit-form="${escapeHtml(p.id)}">
+                  <div class="profile-edit-fields">
+                    <input
+                      type="text"
+                      class="profile-input"
+                      id="edit-profile-name"
+                      value="${escapeHtml(p.name)}"
+                      maxlength="28"
+                      required
+                      aria-label="Edit reader name"
+                    >
+                    ${renderAvatarPickerHtml(state.modalEditAvatar, "edit")}
+                  </div>
+                  <div class="profile-edit-actions">
+                    <button type="submit" class="btn btn-primary btn-sm">Save</button>
+                    <button type="button" class="btn btn-ghost btn-sm" id="cancel-edit-profile-btn">Cancel</button>
+                  </div>
+                </form>
+              `;
+            }
+
+            return `
+              <div class="profile-row ${isActive ? "is-active" : ""}" role="listitem">
+                <button type="button" class="profile-select-btn" data-switch-profile="${escapeHtml(p.id)}">
+                  <span class="profile-row-avatar">${renderAvatarSvg(p.avatar, 22)}</span>
+                  <span class="profile-row-info">
+                    <span class="profile-row-name">
+                      ${escapeHtml(p.name)}
+                      ${isActive ? `<span class="profile-active-tag">Active</span>` : ""}
+                    </span>
+                    <span class="profile-row-stats">
+                      ${count} / ${total} golden ${count === 1 ? "leaf" : "leaves"} · Best Match-Up: ${p.progress.matchUpBest}%
+                    </span>
+                  </span>
+                </button>
+                <div class="profile-row-actions">
+                  <button type="button" class="btn btn-ghost btn-sm" data-edit-profile="${escapeHtml(p.id)}">Rename</button>
+                  ${
+                    canDelete
+                      ? `<button type="button" class="link-btn profile-delete-btn" data-delete-profile="${escapeHtml(p.id)}">Delete</button>`
+                      : ""
+                  }
+                </div>
+              </div>
+            `;
+          })
+          .join("")}
+      </div>
+
+      <form class="profile-add-form" id="add-profile-form">
+        <h3>Add New Reader</h3>
+        <div class="profile-add-row">
+          <input
+            type="text"
+            class="profile-input"
+            id="new-profile-name"
+            placeholder="Reader's name (e.g., Clara)"
+            maxlength="28"
+            required
+            aria-label="New reader name"
+          >
+          <button type="submit" class="btn btn-amber btn-sm">Add Reader</button>
+        </div>
+        ${renderAvatarPickerHtml(state.modalNewAvatar, "new")}
+      </form>
+    </div>
+  `;
+
+  dialog.querySelector("#close-profile-modal-btn")?.addEventListener("click", () => dialog.close());
+
+  dialog.querySelectorAll("[data-avatar-group]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const group = btn.dataset.avatarGroup;
+      const av = btn.dataset.avatar;
+      if (group === "new") state.modalNewAvatar = av;
+      else state.modalEditAvatar = av;
+      dialog.querySelectorAll(`[data-avatar-group="${group}"]`).forEach((b) => {
+        const selected = b.dataset.avatar === av;
+        b.classList.toggle("is-selected", selected);
+        b.setAttribute("aria-checked", selected ? "true" : "false");
+      });
+    });
+  });
+
+  dialog.querySelectorAll("[data-switch-profile]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.modalError = "";
+      state.modalEditingId = null;
+      switchProfile(state.profileStore, btn.dataset.switchProfile);
+      renderProfileSwitcher();
+      renderCurrentRoute();
+      dialog.close();
+    });
+  });
+
+  dialog.querySelectorAll("[data-edit-profile]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const target = state.profileStore.profiles.find((p) => p.id === btn.dataset.editProfile);
+      if (!target) return;
+      state.modalError = "";
+      state.modalEditingId = target.id;
+      state.modalEditAvatar = target.avatar;
+      renderProfileModal();
+      dialog.querySelector("#edit-profile-name")?.focus();
+    });
+  });
+
+  dialog.querySelector("#cancel-edit-profile-btn")?.addEventListener("click", () => {
+    state.modalError = "";
+    state.modalEditingId = null;
+    renderProfileModal();
+  });
+
+  dialog.querySelector("[data-edit-form]")?.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const id = e.currentTarget.dataset.editForm;
+    const name = dialog.querySelector("#edit-profile-name")?.value || "";
+    try {
+      updateProfile(state.profileStore, id, { name, avatar: state.modalEditAvatar });
+      state.modalError = "";
+      state.modalEditingId = null;
+      renderProfileSwitcher();
+      renderCurrentRoute();
+      renderProfileModal();
+    } catch (err) {
+      state.modalError = err.message;
+      renderProfileModal();
+    }
+  });
+
+  dialog.querySelectorAll("[data-delete-profile]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const target = state.profileStore.profiles.find((p) => p.id === btn.dataset.deleteProfile);
+      if (!target) return;
+      if (!window.confirm(`Delete reader "${target.name}" and all their golden leaves?`)) return;
+      try {
+        deleteProfile(state.profileStore, target.id);
+        state.modalError = "";
+        state.modalEditingId = null;
+        renderProfileSwitcher();
+        renderCurrentRoute();
+        renderProfileModal();
+      } catch (err) {
+        state.modalError = err.message;
+        renderProfileModal();
+      }
+    });
+  });
+
+  dialog.querySelector("#add-profile-form")?.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const name = dialog.querySelector("#new-profile-name")?.value || "";
+    try {
+      createProfile(state.profileStore, { name, avatar: state.modalNewAvatar });
+      state.modalError = "";
+      state.modalEditingId = null;
+      const nextIdx = (PROFILE_AVATARS.indexOf(state.modalNewAvatar) + 1) % PROFILE_AVATARS.length;
+      state.modalNewAvatar = PROFILE_AVATARS[nextIdx];
+      renderProfileSwitcher();
+      renderCurrentRoute();
+      dialog.close();
+    } catch (err) {
+      state.modalError = err.message;
+      renderProfileModal();
+    }
+  });
+}
+
+function openProfileModal() {
+  const dialog = document.getElementById("profile-modal");
+  if (!dialog) return;
+  state.modalError = "";
+  state.modalEditingId = null;
+  renderProfileModal();
+  if (typeof dialog.showModal === "function") {
+    dialog.showModal();
+  } else {
+    dialog.setAttribute("open", "");
+  }
+}
+
+/* ==========================================================================
    Bootstrapping
    ========================================================================== */
 
 async function init() {
   const app = document.getElementById("app");
+  renderProfileSwitcher();
+
+  document.getElementById("profile-switcher-btn")?.addEventListener("click", openProfileModal);
+  document.getElementById("profile-modal")?.addEventListener("click", (e) => {
+    if (e.target === e.currentTarget) e.currentTarget.close();
+  });
 
   document.getElementById("random-fable-btn")?.addEventListener("click", () => {
     if (state.fables.length === 0) return;
@@ -1055,9 +1374,10 @@ async function init() {
   });
 
   document.getElementById("reset-progress-btn")?.addEventListener("click", () => {
-    if (!window.confirm("Reset all golden leaves and Match-Up best score?")) return;
-    state.progress = { completed: {}, matchUpBest: 0 };
-    saveProgress();
+    const name = activeProfile().name;
+    if (!window.confirm(`Reset all golden leaves and Match-Up best score for "${name}"?`)) return;
+    resetActiveProfileProgress(state.profileStore);
+    renderProfileSwitcher();
     renderCurrentRoute();
   });
 
