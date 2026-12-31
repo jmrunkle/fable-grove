@@ -95,36 +95,31 @@ def tensor_to_pil(image_tensor):
     return Image.fromarray(arr)
 
 
-def generate_one(pipe, prompt: str, negative_prompt: str, width: int, height: int, steps: int, guidance: float, seed: int):
-    # OpenVINO GenAI supports different optional kwargs across releases; fall back cleanly if needed.
-    base_kwargs = {
+def generate_one(pipe, prompt: str, negative_prompt: str | None, width: int, height: int, steps: int, guidance: float, seed: int):
+    # OpenVINO GenAI supports different optional kwargs across releases;
+    # LCM models do not accept negative_prompt.
+    kwargs = {
         "width": width,
         "height": height,
         "num_inference_steps": steps,
         "num_images_per_prompt": 1,
+        "guidance_scale": guidance,
+        "rng_seed": seed,
     }
+    if negative_prompt:
+        kwargs["negative_prompt"] = negative_prompt
     try:
-        import openvino_genai as ov_genai  # type: ignore
-        gen_kwargs = {
-            **base_kwargs,
-            "negative_prompt": negative_prompt,
-            "guidance_scale": guidance,
-        }
-        if hasattr(ov_genai, "TorchGenerator"):
-            gen_kwargs["generator"] = ov_genai.TorchGenerator(seed)
-        elif hasattr(ov_genai, "CppStdGenerator"):
-            gen_kwargs["generator"] = ov_genai.CppStdGenerator(seed)
-        return pipe.generate(prompt, **gen_kwargs)
+        return pipe.generate(prompt, **kwargs)
+    except RuntimeError as exc:
+        if "negative_prompt" in str(exc).lower() or "negative prompt" in str(exc).lower():
+            kwargs.pop("negative_prompt", None)
+            return pipe.generate(prompt, **kwargs)
+        raise
     except TypeError:
-        try:
-            return pipe.generate(
-                prompt,
-                **base_kwargs,
-                negative_prompt=negative_prompt,
-                guidance_scale=guidance,
-            )
-        except TypeError:
-            return pipe.generate(prompt, **base_kwargs)
+        kwargs.pop("negative_prompt", None)
+        kwargs.pop("rng_seed", None)
+        kwargs.pop("guidance_scale", None)
+        return pipe.generate(prompt, **kwargs)
 
 
 def main() -> int:
@@ -206,11 +201,12 @@ def main() -> int:
         out_path = args.out_dir / f"{entry['id']}.webp"
         seed = 1000 + int(entry["number"]) * 37
 
+        is_lcm = "lcm" in str(model_dir).lower() or "lcm" in str(args.model_id).lower()
         t0 = time.perf_counter()
         tensor = generate_one(
             pipe,
             prompt=prompt,
-            negative_prompt=NEGATIVE_PROMPT,
+            negative_prompt=None if is_lcm else NEGATIVE_PROMPT,
             width=args.width,
             height=args.height,
             steps=args.steps,
