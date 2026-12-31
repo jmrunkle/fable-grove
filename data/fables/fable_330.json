@@ -2,8 +2,8 @@
   "id": "fable_330",
   "number": 330,
   "title": "The Two Foxes",
-  "theme": "Contentment",
-  "shortMoral": "Reflect on the destructive power of unchecked vices, specifically gluttony and avarice.",
+  "theme": "Self-Control",
+  "shortMoral": "Youth suffers from unchecked pleasure, and old age from stubborn greed; both need moderation.",
   "summary": "\"The Two Foxes\" tells the tale of two cunning predators who successfully infiltrate a hen-roost, slaughtering all the fowl within.",
   "audioFile": "fable_330.mp3",
   "imageFile": "fable_330.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Two Foxes\"?",
       "choices": [
-        "Reflect on the dangers of pride and vanity, advocating instead for humility, fraternal charity, and unity.",
-        "Unequivocally points to the paramount importance of prudence and personal responsibility.",
-        "Reflect on the destructive power of unchecked vices, specifically gluttony and avarice."
+        "Quiet, diligent labor outlasts empty boasting.",
+        "Wealth keeps such questionable company that character matters far more than gold.",
+        "Youth suffers from unchecked pleasure, and old age from stubborn greed; both need moderation."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Two Foxes\" is: “Reflect on the destructive power of unchecked vices, specifically gluttony and avarice.” — The core moral of \"The Two Foxes\" lies in the destructive power of unchecked vices, specifically gluttony and avarice, and the necessity of temperance and prudence in all stages of life."
+      "explanation": "The moral of \"The Two Foxes\" is: “Youth suffers from unchecked pleasure, and old age from stubborn greed; both need moderation.” — The core moral of \"The Two Foxes\" lies in the destructive power of unchecked vices, specifically gluttony and avarice, and the necessity of temperance and prudence in all stages of life."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Two Foxes\"?",
       "choices": [
         "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
       "answerIndex": 1,

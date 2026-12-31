@@ -2,8 +2,8 @@
   "id": "fable_386",
   "number": 386,
   "title": "The Fly in St. Paul’s Cupola",
-  "theme": "Discernment",
-  "shortMoral": "Take heed of humility, prudence, and the dangers of presumptuous judgment.",
+  "theme": "Humility",
+  "shortMoral": "A narrow view magnifies small flaws while missing the grandeur of the whole.",
   "summary": "This fable introduces a small Fly diligently making its way up one of the grand columns of St.",
   "audioFile": "fable_386.mp3",
   "imageFile": "fable_386.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fly in St. Paul’s Cupola\"?",
       "choices": [
-        "Seek the imperative for active, practical charity and assistance, rather than mere verbal expressions of pity or curiosity.",
-        "A liar will not be believed, even when he speaks the truth.",
-        "Take heed of humility, prudence, and the dangers of presumptuous judgment."
+        "A narrow view magnifies small flaws while missing the grandeur of the whole.",
+        "A bird in the hand is worth two in the bush.",
+        "Envying another's gifts and aping their ways can trade your freedom for servitude."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Fly in St. Paul’s Cupola\" is: “Take heed of humility, prudence, and the dangers of presumptuous judgment.” — The moral of \"The Fly in St."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Fly in St. Paul’s Cupola\" is: “A narrow view magnifies small flaws while missing the grandeur of the whole.” — The moral of \"The Fly in St."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fly in St. Paul’s Cupola\"?",
       "choices": [
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
         "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
       "answerIndex": 2,
       "explanation": "This fable introduces a small Fly diligently making its way up one of the grand columns of St. This fable offers invaluable lessons for students navigating the complexities of their world, encouraging humility and prudence in judgment."

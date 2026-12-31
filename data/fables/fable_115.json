@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Shepherd Boy and the Wolf\"?",
       "choices": [
+        "A restless heart that always wishes for another season finds peace in none.",
         "A liar will not be believed, even when he speaks the truth.",
-        "The profound moral of underscores the critical importance of early moral formation, parental responsibility.",
-        "Guard against the virtues of prudence and humility."
+        "It is wise to part with what you prize if doing so saves your life."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "The moral of \"The Shepherd Boy and the Wolf\" is: “A liar will not be believed, even when he speaks the truth.” — The core moral of \"The Shepherd Boy and the Wolf\" is the profound danger of habitual lying and the irreparable loss of trust that results from such deceit."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Shepherd Boy and the Wolf\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
         "Unity & Friendship — working together for the common good.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "\"The Shepherd Boy and the Wolf\" recounts the tale of a mischievous youth tasked with guarding a flock of sheep. In family life: In the home, truthfulness forms the bedrock of trust and security."
     }
   ]

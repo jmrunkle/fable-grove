@@ -2,8 +2,8 @@
   "id": "fable_016",
   "number": 16,
   "title": "The Bald Knight",
-  "theme": "Contentment",
-  "shortMoral": "A small, safe blessing is better than dangerous wealth.",
+  "theme": "Humility",
+  "shortMoral": "Good humor laughs off a small embarrassment and disarms mockery.",
   "summary": "This fable introduces us to a dignified Knight who, in an effort to conceal his baldness, wears a wig.",
   "audioFile": "fable_016.mp3",
   "imageFile": "fable_016.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Bald Knight\"?",
       "choices": [
-        "Reflect on the indispensable need for wisdom, prudence, and proper guidance to direct one's strength, talents.",
-        "A small, safe blessing is better than dangerous wealth.",
-        "Beware of inconstancy, deceit, and the lack of a firm identity."
+        "Bullies are cowards who only torment those too gentle to strike back.",
+        "Good humor laughs off a small embarrassment and disarms mockery.",
+        "Correct small faults early before they grow into great crimes."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Bald Knight\" is: “A small, safe blessing is better than dangerous wealth.” — The moral of \"The Bald Knight\" speaks profoundly to the virtues of humility, truthfulness about oneself, and a magnanimous spirit in the face of public scrutiny or minor misfortunes."
+      "explanation": "The moral of \"The Bald Knight\" is: “Good humor laughs off a small embarrassment and disarms mockery.” — The moral of \"The Bald Knight\" speaks profoundly to the virtues of humility, truthfulness about oneself, and a magnanimous spirit in the face of public scrutiny or minor misfortunes."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Bald Knight\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
       "answerIndex": 1,
       "explanation": "This fable introduces us to a dignified Knight who, in an effort to conceal his baldness, wears a wig. In family life: A student might accidentally make a silly mistake during a family board game, like spilling a drink or giving a comically wrong answer, causing…"

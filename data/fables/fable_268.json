@@ -3,7 +3,7 @@
   "number": 268,
   "title": "The Discontented Ass",
   "theme": "Contentment",
-  "shortMoral": "Vividly illustrates the vice of ingratitude and the lack of contentment.",
+  "shortMoral": "A restless heart that always wishes for another season finds peace in none.",
   "summary": "This fable tells the story of an Ass who is perpetually discontent with his current circumstances.",
   "audioFile": "fable_268.mp3",
   "imageFile": "fable_268.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Discontented Ass\"?",
       "choices": [
-        "Reflect on the importance of prudence, discernment.",
-        "Beware of the abuse of power and the injustice of harming the innocent or vulnerable.",
-        "Vividly illustrates the vice of ingratitude and the lack of contentment."
+        "Every cherished blessing carries a responsibility to care for it faithfully.",
+        "A fine mind is worth far more than a fine coat.",
+        "A restless heart that always wishes for another season finds peace in none."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Discontented Ass\" is: “Vividly illustrates the vice of ingratitude and the lack of contentment.” — The Discontented Ass vividly illustrates the vice of ingratitude and the lack of contentment, failing to find peace or joy in the present moment due to an incessant desire for different, imagined…"
+      "explanation": "The moral of \"The Discontented Ass\" is: “A restless heart that always wishes for another season finds peace in none.” — The Discontented Ass vividly illustrates the vice of ingratitude and the lack of contentment, failing to find peace or joy in the present moment due to an incessant desire for different, imagined…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Discontented Ass\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Prudence — thinking ahead and weighing consequences before acting."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "This fable tells the story of an Ass who is perpetually discontent with his current circumstances. In family life: A student might complain about their regular chores, such as doing the dishes, setting the table, or tidying their room, wishing they could be exempt."
     }
   ]

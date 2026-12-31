@@ -3,7 +3,7 @@
   "number": 137,
   "title": "The Fox and the Boar",
   "theme": "Prudence",
-  "shortMoral": "Seek the cardinal virtue of prudence, emphasizing the necessity of foresight and preparedness in all aspects of life.",
+  "shortMoral": "Prepare for danger in times of peace.",
   "summary": "This fable recounts a brief encounter between a Boar and a Fox.",
   "audioFile": "fable_137.mp3",
   "imageFile": "fable_137.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fox and the Boar\"?",
       "choices": [
-        "Wisdom looks past outward show to what is genuinely good and useful.",
-        "Seek the cardinal virtue of prudence, emphasizing the necessity of foresight and preparedness in all aspects of life.",
-        "Recognize vice of pride and the virtue of humility, emphasizing the interconnectedness of creation and the folly of self-sufficiency."
+        "True dignity does not stoop to answer every petty provocation.",
+        "Prepare for danger in times of peace.",
+        "Know your size before lecturing the mighty as if you were their equal."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Fox and the Boar\" is: “Seek the cardinal virtue of prudence, emphasizing the necessity of foresight and preparedness in all aspects of life.” — The core moral of \"The Fox and the Boar\" is the cardinal virtue of prudence, emphasizing the necessity of foresight and preparedness in all aspects of life."
+      "explanation": "The moral of \"The Fox and the Boar\" is: “Prepare for danger in times of peace.” — The core moral of \"The Fox and the Boar\" is the cardinal virtue of prudence, emphasizing the necessity of foresight and preparedness in all aspects of life."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fox and the Boar\"?",
       "choices": [
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable recounts a brief encounter between a Boar and a Fox. In family life: Students can apply this fable by taking proactive steps in their responsibilities at home."
     }
   ]

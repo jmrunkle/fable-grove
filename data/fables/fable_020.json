@@ -3,7 +3,7 @@
   "number": 20,
   "title": "The Frogs and the Fighting Bulls",
   "theme": "Justice",
-  "shortMoral": "Recognize devastating collateral damage inflicted upon the weak and innocent when the powerful engage in conflict.",
+  "shortMoral": "When the powerful quarrel, the weak and innocent suffer most.",
   "summary": "This fable recounts the observation of a wise Frog from a lake, who sees two large Bulls fighting fiercely in a nearby meadow.",
   "audioFile": "fable_020.mp3",
   "imageFile": "fable_020.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Frogs and the Fighting Bulls\"?",
       "choices": [
-        "Reflect on the virtue of prudence and the danger of ungrateful discontent.",
-        "Recognize critical virtues of prudence and discernment.",
-        "Recognize devastating collateral damage inflicted upon the weak and innocent when the powerful engage in conflict."
+        "Be careful whom you invite into your home, for a rude guest is hard to turn out.",
+        "A modest, steady light outlasts a dazzling glare that soon burns out.",
+        "When the powerful quarrel, the weak and innocent suffer most."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Frogs and the Fighting Bulls\" is: “Recognize devastating collateral damage inflicted upon the weak and innocent when the powerful engage in conflict.” — The moral of \"The Frogs and the Fighting Bulls\" highlights the devastating collateral damage inflicted upon the weak and innocent when the powerful engage in conflict, even if unintentionally."
+      "explanation": "The moral of \"The Frogs and the Fighting Bulls\" is: “When the powerful quarrel, the weak and innocent suffer most.” — The moral of \"The Frogs and the Fighting Bulls\" highlights the devastating collateral damage inflicted upon the weak and innocent when the powerful engage in conflict, even if unintentionally."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Frogs and the Fighting Bulls\"?",

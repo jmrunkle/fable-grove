@@ -3,7 +3,7 @@
   "number": 286,
   "title": "The Lobsters",
   "theme": "Contentment",
-  "shortMoral": "Beware of vanity, covetousness, and the uncritical admiration of superficial appearances.",
+  "shortMoral": "Do not envy dazzling glory without asking what terrible price bought it.",
   "summary": "This fable introduces a young, naive lobster who encounters the discarded shell of a boiled lobster on the seashore.",
   "audioFile": "fable_286.mp3",
   "imageFile": "fable_286.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Lobsters\"?",
       "choices": [
-        "Beware the dangers of a narrow, self-serving perspective that ignores the common good, loyalty, or the potential for greater harm.",
-        "Reflect on the critical importance of responsibility, diligence, and understanding the full scope of one's desires and blessings.",
-        "Beware of vanity, covetousness, and the uncritical admiration of superficial appearances."
+        "Foolish ambition to rise above your nature can end in a hard fall.",
+        "A cruel master who starves and overloads his helper has only himself to blame for the breakdown.",
+        "Do not envy dazzling glory without asking what terrible price bought it."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Lobsters\" is: “Beware of vanity, covetousness, and the uncritical admiration of superficial appearances.” — The moral of \"The Lobsters\" powerfully cautions against vanity, covetousness, and the uncritical admiration of superficial appearances."
+      "explanation": "The moral of \"The Lobsters\" is: “Do not envy dazzling glory without asking what terrible price bought it.” — The moral of \"The Lobsters\" powerfully cautions against vanity, covetousness, and the uncritical admiration of superficial appearances."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Lobsters\"?",

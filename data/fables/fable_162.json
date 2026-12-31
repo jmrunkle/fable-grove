@@ -2,8 +2,8 @@
   "id": "fable_162",
   "number": 162,
   "title": "The Fox in the Well",
-  "theme": "Justice",
-  "shortMoral": "Seek the imperative for active, practical charity and assistance, rather than mere verbal expressions of pity or curiosity.",
+  "theme": "Unity & Friendship",
+  "shortMoral": "A little help is worth a great deal of pity.",
   "summary": "This fable tells the story of an unfortunate Fox who has fallen into a deep well and is struggling to keep himself from drowning.",
   "audioFile": "fable_162.mp3",
   "imageFile": "fable_162.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fox in the Well\"?",
       "choices": [
-        "Seek the imperative for active, practical charity and assistance, rather than mere verbal expressions of pity or curiosity.",
-        "Remember the importance of prudence, truthfulness, and the grave sin of deception.",
-        "About gratitude, justice, and recognizing the diverse and interdependent roles within a community."
+        "Do not wait until disaster strikes to repent of a life of wrongdoing.",
+        "Better a humble meal in peace than a feast lived in fear.",
+        "A little help is worth a great deal of pity."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Fox in the Well\" is: “Seek the imperative for active, practical charity and assistance, rather than mere verbal expressions of pity or curiosity.” — The core moral of \"The Fox in the Well\" is the imperative for active, practical charity and assistance, rather than mere verbal expressions of pity or curiosity."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Fox in the Well\" is: “A little help is worth a great deal of pity.” — The core moral of \"The Fox in the Well\" is the imperative for active, practical charity and assistance, rather than mere verbal expressions of pity or curiosity."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fox in the Well\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Unity & Friendship — working together for the common good."
       ],
       "answerIndex": 2,
       "explanation": "This fable tells the story of an unfortunate Fox who has fallen into a deep well and is struggling to keep himself from drowning.."

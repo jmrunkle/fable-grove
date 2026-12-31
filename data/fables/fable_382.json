@@ -2,8 +2,8 @@
   "id": "fable_382",
   "number": 382,
   "title": "The Toad and the May-Fly",
-  "theme": "Humility",
-  "shortMoral": "Recognize profound truth that true dignity and worth derive from actively living a purposeful and virtuous life.",
+  "theme": "Perseverance",
+  "shortMoral": "One bright hour of purposeful life is worth a thousand years of idle sleep.",
   "summary": "This fable introduces us to a truly ancient creature, a colossal Toad discovered by workmen while they were digging marble deep within a mountain.",
   "audioFile": "fable_382.mp3",
   "imageFile": "fable_382.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Toad and the May-Fly\"?",
       "choices": [
-        "Reflect on the importance of prudence, discernment.",
-        "Recognize profound truth that true dignity and worth derive from actively living a purposeful and virtuous life.",
-        "Take heed of hypocrisy and the critical importance of integrity, where one's actions align with one's words."
+        "One bright hour of purposeful life is worth a thousand years of idle sleep.",
+        "Know your size before lecturing the mighty as if you were their equal.",
+        "Never wrong the weak, for even the humble can find a way to answer back."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Toad and the May-Fly\" is: “Recognize profound truth that true dignity and worth derive from actively living a purposeful and virtuous life.” — The moral of \"The Toad and the May-Fly\" illuminates the profound truth that true dignity and worth derive from actively living a purposeful and virtuous life, rather than from unearned status…"
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Toad and the May-Fly\" is: “One bright hour of purposeful life is worth a thousand years of idle sleep.” — The moral of \"The Toad and the May-Fly\" illuminates the profound truth that true dignity and worth derive from actively living a purposeful and virtuous life, rather than from unearned status…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Toad and the May-Fly\"?",
       "choices": [
         "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable introduces us to a truly ancient creature, a colossal Toad discovered by workmen while they were digging marble deep within a mountain. In family life: A student can apply this fable by understanding that their role and value in the family are not determined by their a"
     }
   ]

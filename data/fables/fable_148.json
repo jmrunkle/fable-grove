@@ -2,8 +2,8 @@
   "id": "fable_148",
   "number": 148,
   "title": "The Hen and the Swallow",
-  "theme": "Discernment",
-  "shortMoral": "Recognize critical virtues of prudence and discernment.",
+  "theme": "Prudence",
+  "shortMoral": "Foolishly nurturing a danger only hatches your own destruction.",
   "summary": "This fable introduces a foolish Hen who, in her ignorance, sits brooding upon a nest of snakes’ eggs, mistaking them for her own or perhaps simply unaware of their deadly nature.",
   "audioFile": "fable_148.mp3",
   "imageFile": "fable_148.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Hen and the Swallow\"?",
       "choices": [
-        "Remember the importance of prudence, the danger of avarice, and the value of a good reputation.",
-        "Recognize critical virtues of prudence and discernment.",
-        "A tyrant can always invent an excuse to harm the innocent."
+        "Friends gain nothing by quarreling over who is the fairest.",
+        "Foolishly nurturing a danger only hatches your own destruction.",
+        "Precious things are wasted on those who cannot see their worth."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Hen and the Swallow\" is: “Recognize critical virtues of prudence and discernment.” — The moral of \"The Hen and the Swallow\" underscores the critical virtues of prudence and discernment, warning against the catastrophic consequences of unwitting folly and the failure to recognize…"
+      "explanation": "The moral of \"The Hen and the Swallow\" is: “Foolishly nurturing a danger only hatches your own destruction.” — The moral of \"The Hen and the Swallow\" underscores the critical virtues of prudence and discernment, warning against the catastrophic consequences of unwitting folly and the failure to recognize…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Hen and the Swallow\"?",
       "choices": [
         "Unity & Friendship — working together for the common good.",
         "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Prudence — thinking ahead and weighing consequences before acting."
       ],
       "answerIndex": 2,
       "explanation": "This fable introduces a foolish Hen who, in her ignorance, sits brooding upon a nest of snakes’ eggs, mistaking them for her own or perhaps simply unaware of their deadly nature. In family life: A student might apply this fable to their choice of friendships or online activities."

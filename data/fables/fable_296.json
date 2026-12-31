@@ -3,7 +3,7 @@
   "number": 296,
   "title": "The Two Lizards",
   "theme": "Contentment",
-  "shortMoral": "Seek the profound wisdom found in contentment with one's lot, humility, and gratitude for Divine Providence.",
+  "shortMoral": "A humble, quiet station often brings safety that lofty rank cannot buy.",
   "summary": "This fable introduces two lizards basking peacefully, a scene of humble contentment.",
   "audioFile": "fable_296.mp3",
   "imageFile": "fable_296.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Two Lizards\"?",
       "choices": [
-        "Take heed of humility, authentic self-worth, and the dangers of vainglory.",
-        "Beware the dangers of two principal vices: intemperate desire, specifically gluttony, and the subsequent sin of vainglory or lying.",
-        "Seek the profound wisdom found in contentment with one's lot, humility, and gratitude for Divine Providence."
+        "Do not meddle with skilled tools you do not understand.",
+        "The fruits of honest work belong to those who can prove their skill by doing it.",
+        "A humble, quiet station often brings safety that lofty rank cannot buy."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Two Lizards\" is: “Seek the profound wisdom found in contentment with one's lot, humility, and gratitude for Divine Providence.” — The core moral of \"The Two Lizards\" is the profound wisdom found in contentment with one's lot, humility, and gratitude for Divine Providence, recognizing that high status often comes with severe…"
+      "explanation": "The moral of \"The Two Lizards\" is: “A humble, quiet station often brings safety that lofty rank cannot buy.” — The core moral of \"The Two Lizards\" is the profound wisdom found in contentment with one's lot, humility, and gratitude for Divine Providence, recognizing that high status often comes with severe…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Two Lizards\"?",
       "choices": [
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable introduces two lizards basking peacefully, a scene of humble contentment. In family life: A student might complain about having an older, seemingly \"cooler\" sibling who gets more freedom or privileges, wishing they were in their shoes."
     }
   ]

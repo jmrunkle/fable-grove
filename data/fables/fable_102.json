@@ -2,8 +2,8 @@
   "id": "fable_102",
   "number": 102,
   "title": "The Porcupine And The Snakes.",
-  "theme": "Justice",
-  "shortMoral": "Take heed of prudence, justice, and the dangers of ingratitude.",
+  "theme": "Prudence",
+  "shortMoral": "Be careful whom you invite into your home, for a rude guest is hard to turn out.",
   "summary": "This fable recounts the tale of a Porcupine seeking refuge from the elements.",
   "audioFile": "fable_102.mp3",
   "imageFile": "fable_102.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Porcupine And The Snakes.\"?",
       "choices": [
-        "Take heed of prudence, justice, and the dangers of ingratitude.",
-        "Resonates deeply with core principles of classical and Christian thought.",
-        "Reflect on the virtue of prudence and the necessity of discernment to guard against deceit and cunning."
+        "Rewarding bad behavior only encourages more of it.",
+        "Be careful whom you invite into your home, for a rude guest is hard to turn out.",
+        "Never neglect old, loyal friends in hopes of winning new ones."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Porcupine And The Snakes.\" is: “Take heed of prudence, justice, and the dangers of ingratitude.” — The moral of \"The Porcupine and the Snakes\" is a profound lesson in prudence, justice, and the dangers of ingratitude."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Porcupine And The Snakes.\" is: “Be careful whom you invite into your home, for a rude guest is hard to turn out.” — The moral of \"The Porcupine and the Snakes\" is a profound lesson in prudence, justice, and the dangers of ingratitude."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Porcupine And The Snakes.\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Prudence — thinking ahead and weighing consequences before acting."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts the tale of a Porcupine seeking refuge from the elements. In in family life: A student might encounter this fable's lesson when deciding whom to invite into their home."
     }
   ]

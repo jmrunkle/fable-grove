@@ -3,7 +3,7 @@
   "number": 231,
   "title": "Jupiter and the Animals",
   "theme": "Humility",
-  "shortMoral": "Recognize vices of pride, vanity, and the uncharitable habit of judging others.",
+  "shortMoral": "Conceit blinds us to our own flaws while making us quick to judge everyone else.",
   "summary": "In this fable, Jupiter, the king of the gods, in a moment of benevolence, invites all the animals to an assembly.",
   "audioFile": "fable_231.mp3",
   "imageFile": "fable_231.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Jupiter and the Animals\"?",
       "choices": [
-        "Challenges our natural human desire for justice, particularly regarding the distribution of earthly goods.",
-        "Recognize vices of pride, vanity, and the uncharitable habit of judging others.",
-        "Reflect on the virtues of intellectual humility, prudence, and charity, and the avoidance of rash judgment and pride."
+        "Heed the warning signs left by others before stepping into a trap.",
+        "Conceit blinds us to our own flaws while making us quick to judge everyone else.",
+        "Please all, and you will please none."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"Jupiter and the Animals\" is: “Recognize vices of pride, vanity, and the uncharitable habit of judging others.” — The core moral of \"Jupiter and the Animals\" profoundly illustrates the vices of pride, vanity, and the uncharitable habit of judging others."
+      "explanation": "The moral of \"Jupiter and the Animals\" is: “Conceit blinds us to our own flaws while making us quick to judge everyone else.” — The core moral of \"Jupiter and the Animals\" profoundly illustrates the vices of pride, vanity, and the uncharitable habit of judging others."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Jupiter and the Animals\"?",
       "choices": [
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "In this fable, Jupiter, the king of the gods, in a moment of benevolence, invites all the animals to an assembly. In family life: In a family, it's common for siblings or family members to notice and comment on each other's habits or appearances."
     }
   ]

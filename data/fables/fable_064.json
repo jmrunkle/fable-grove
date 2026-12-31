@@ -2,8 +2,8 @@
   "id": "fable_064",
   "number": 64,
   "title": "Death and Cupid",
-  "theme": "Prudence",
-  "shortMoral": "Reflect on the mysterious and often paradoxical interplay of life, love, and death.",
+  "theme": "Discernment",
+  "shortMoral": "Life, love, and mortality often follow paths beyond human control.",
   "summary": "This fable recounts an incident involving Cupid, the mischievous god of love, who, overcome by the heat of a summer's day, seeks refuge in a cool grotto.",
   "audioFile": "fable_064.mp3",
   "imageFile": "fable_064.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Death and Cupid\"?",
       "choices": [
-        "Reflect on the mysterious and often paradoxical interplay of life, love, and death.",
-        "Seek the profound wisdom of understanding one's own limitations and vulnerabilities, and exercising prudence in choosing companions.",
-        "Chasing what we do not need often costs us the peace we already have."
+        "Life, love, and mortality often follow paths beyond human control.",
+        "Do not try to imitate graces that do not fit your own nature.",
+        "Never trust a hungry predator who offers to carry you to safety."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"Death and Cupid\" is: “Reflect on the mysterious and often paradoxical interplay of life, love, and death.” — The moral of \"Death and Cupid\" speaks to the mysterious and often paradoxical interplay of life, love, and death, which operate according to a logic beyond human comprehension or control."
+      "explanation": "The moral of \"Death and Cupid\" is: “Life, love, and mortality often follow paths beyond human control.” — The moral of \"Death and Cupid\" speaks to the mysterious and often paradoxical interplay of life, love, and death, which operate according to a logic beyond human comprehension or control."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Death and Cupid\"?",
       "choices": [
-        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
         "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
       "answerIndex": 2,
       "explanation": "This fable recounts an incident involving Cupid, the mischievous god of love, who, overcome by the heat of a summer's day, seeks refuge in a cool grotto. In in family life: This fable encourages a spirit of acceptance and empathy towards the unexpected turns in family members' li"

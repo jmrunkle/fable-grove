@@ -3,7 +3,7 @@
   "number": 95,
   "title": "The Birds, the Beasts, and the Bat",
   "theme": "Unity & Friendship",
-  "shortMoral": "Guard against disloyalty, opportunism, and the attempt to serve two masters.",
+  "shortMoral": "He who has no loyalty to either side will be trusted by neither.",
   "summary": "This fable recounts a fierce war that erupted between the Birds and the Beasts.",
   "audioFile": "fable_095.mp3",
   "imageFile": "fable_095.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Birds, the Beasts, and the Bat\"?",
       "choices": [
-        "Recognize virtue of sincerity and the vice of duplicity, emphasizing the distress caused by inconsistent or unclear intentions.",
-        "Recognize profound barriers to true reconciliation and peace when deep, unatoned harms remain.",
-        "Guard against disloyalty, opportunism, and the attempt to serve two masters."
+        "He who has no loyalty to either side will be trusted by neither.",
+        "Correct small faults early before they grow into great crimes.",
+        "Be clear in your loyalty; mixing bites with kisses leaves no one trusting you."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Birds, the Beasts, and the Bat\" is: “Guard against disloyalty, opportunism, and the attempt to serve two masters.” — The core moral of \"The Birds, the Beasts, and the Bat\" condemns disloyalty, opportunism, and the attempt to serve two masters, revealing that such duplicity ultimately leads to isolation and shame."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Birds, the Beasts, and the Bat\" is: “He who has no loyalty to either side will be trusted by neither.” — The core moral of \"The Birds, the Beasts, and the Bat\" condemns disloyalty, opportunism, and the attempt to serve two masters, revealing that such duplicity ultimately leads to isolation and shame."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Birds, the Beasts, and the Bat\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
         "Unity & Friendship — working together for the common good.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable recounts a fierce war that erupted between the Birds and the Beasts. In family life: A student might try to play their parents against each other, perhaps by telling one parent a slightly different version of an event than the other…"
     }
   ]

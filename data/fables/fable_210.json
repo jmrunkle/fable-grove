@@ -2,8 +2,8 @@
   "id": "fable_210",
   "number": 210,
   "title": "The Ass, the Ape, and the Mole",
-  "theme": "Contentment",
-  "shortMoral": "Seek the virtue of gratitude and contentment, contrasting sharply with the vices of envy and ingratitude.",
+  "theme": "Gratitude",
+  "shortMoral": "Stop grumbling over what you lack when others endure far heavier limits.",
   "summary": "This fable introduces an Ass and an Ape, both discontented with their physical appearance and prone to grumbling.",
   "audioFile": "fable_210.mp3",
   "imageFile": "fable_210.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Ass, the Ape, and the Mole\"?",
       "choices": [
-        "Brilliantly exposes the vice of pride and the folly of contention.",
-        "Dishonesty and flattery break trust; sincerity endures.",
-        "Seek the virtue of gratitude and contentment, contrasting sharply with the vices of envy and ingratitude."
+        "Inner character shapes our happiness far more than outward luck ever can.",
+        "Stop grumbling over what you lack when others endure far heavier limits.",
+        "Be careful whom you invite into your home, for a rude guest is hard to turn out."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Ass, the Ape, and the Mole\" is: “Seek the virtue of gratitude and contentment, contrasting sharply with the vices of envy and ingratitude.” — The core moral of \"The Ass, the Ape, and the Mole\" is the virtue of gratitude and contentment, contrasting sharply with the vices of envy and ingratitude."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Ass, the Ape, and the Mole\" is: “Stop grumbling over what you lack when others endure far heavier limits.” — The core moral of \"The Ass, the Ape, and the Mole\" is the virtue of gratitude and contentment, contrasting sharply with the vices of envy and ingratitude."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Ass, the Ape, and the Mole\"?",
       "choices": [
+        "Humility — knowing our true measure and resisting pride or vanity.",
         "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Contentment — valuing real, present blessings over greed or illusion.",
         "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
       "answerIndex": 1,

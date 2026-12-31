@@ -3,7 +3,7 @@
   "number": 161,
   "title": "The Ape and Her Two Young Ones",
   "theme": "Prudence",
-  "shortMoral": "Reflect on the perils of disordered affection, partiality, and imprudence.",
+  "shortMoral": "Dotage and favoritism can harm the very child they try to pamper.",
   "summary": "This fable tells the story of a mother ape who harbored an immoderate fondness for one of her two young ones, while largely ignoring the other.",
   "audioFile": "fable_161.mp3",
   "imageFile": "fable_161.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Ape and Her Two Young Ones\"?",
       "choices": [
-        "Reflect on the perils of disordered affection, partiality, and imprudence.",
-        "Seek the necessity of prudence and discernment, particularly in evaluating the reliability of sources and authorities.",
-        "Dishonesty and flattery break trust; sincerity endures."
+        "Dotage and favoritism can harm the very child they try to pamper.",
+        "Neglect your faithful helpers in peace, and they will lack strength when trouble returns.",
+        "True character is shown by removing obstacles for others, not stepping past them."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Ape and Her Two Young Ones\" is: “Reflect on the perils of disordered affection, partiality, and imprudence.” — The moral of \"The Ape and Her Two Young Ones\" centers on the perils of disordered affection, partiality, and imprudence."
+      "explanation": "The moral of \"The Ape and Her Two Young Ones\" is: “Dotage and favoritism can harm the very child they try to pamper.” — The moral of \"The Ape and Her Two Young Ones\" centers on the perils of disordered affection, partiality, and imprudence."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Ape and Her Two Young Ones\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
         "Prudence — thinking ahead and weighing consequences before acting.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable tells the story of a mother ape who harbored an immoderate fondness for one of her two young ones, while largely ignoring the other. In family life: In a family, this fable serves as a strong caution against parental favoritism."
     }
   ]

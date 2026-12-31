@@ -2,8 +2,8 @@
   "id": "fable_066",
   "number": 66,
   "title": "The Wood and the Countryman",
-  "theme": "Truth & Honesty",
-  "shortMoral": "False alarms destroy trust when real danger finally arrives.",
+  "theme": "Prudence",
+  "shortMoral": "Never give an enemy the handle to your own ruin.",
   "summary": "This fable recounts the encounter between a Countryman and the Trees of a Wood.",
   "audioFile": "fable_066.mp3",
   "imageFile": "fable_066.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Wood and the Countryman\"?",
       "choices": [
-        "Seek the profound virtue of sacrificial love, particularly parental duty, and the deep joy found in self-giving.",
-        "Reflect on the transformative power of trials and tribulations.",
-        "False alarms destroy trust when real danger finally arrives."
+        "A humble gift offered with a kind heart deserves welcome, not scorn.",
+        "A disguise may fool the eye until careless words give you away.",
+        "Never give an enemy the handle to your own ruin."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Wood and the Countryman\" is: “False alarms destroy trust when real danger finally arrives.” — The moral of this fable underscores the critical importance of prudence, discernment, and foresight, warning against the dangers of naive generosity and enabling those with destructive intentions."
+      "explanation": "The moral of \"The Wood and the Countryman\" is: “Never give an enemy the handle to your own ruin.” — The moral of this fable underscores the critical importance of prudence, discernment, and foresight, warning against the dangers of naive generosity and enabling those with destructive intentions."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Wood and the Countryman\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Perseverance — steady, faithful effort even when progress feels slow."
       ],
       "answerIndex": 1,
       "explanation": "This fable recounts the encounter between a Countryman and the Trees of a Wood. In in family life: A child might constantly ask for small, seemingly innocent allowances – a little more screen time, a slightly later bedtime, or a small favor from a…"

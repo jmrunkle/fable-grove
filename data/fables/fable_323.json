@@ -3,7 +3,7 @@
   "number": 323,
   "title": "Minerva and the Owl",
   "theme": "Discernment",
-  "shortMoral": "Take heed of the virtue of prudent silence and discretion, particularly in a world prone to misunderstanding or depravity.",
+  "shortMoral": "Wise people keep their eyes open and know when to hold their tongue.",
   "summary": "In this fable, Minerva, the Roman goddess of wisdom, confronts her Owl, a creature traditionally associated with sagacity and keen observation.",
   "audioFile": "fable_323.mp3",
   "imageFile": "fable_323.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Minerva and the Owl\"?",
       "choices": [
-        "Take heed of the virtue of prudent silence and discretion, particularly in a world prone to misunderstanding or depravity.",
-        "Recognize stubborn persistence of vice, the overwhelming power of ingrained habit.",
-        "Diligence and patience succeed where overconfidence or laziness fail."
+        "Pretending to talents you do not possess only exposes what you lack.",
+        "When small rivals fight for supremacy, both become easy prey for a larger foe.",
+        "Wise people keep their eyes open and know when to hold their tongue."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"Minerva and the Owl\" is: “Take heed of the virtue of prudent silence and discretion, particularly in a world prone to misunderstanding or depravity.” — The moral of \"Minerva and the Owl\" is a profound lesson in the virtue of prudent silence and discretion, particularly in a world prone to misunderstanding or depravity."
+      "answerIndex": 2,
+      "explanation": "The moral of \"Minerva and the Owl\" is: “Wise people keep their eyes open and know when to hold their tongue.” — The moral of \"Minerva and the Owl\" is a profound lesson in the virtue of prudent silence and discretion, particularly in a world prone to misunderstanding or depravity."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Minerva and the Owl\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "In this fable, Minerva, the Roman goddess of wisdom, confronts her Owl, a creature traditionally associated with sagacity and keen observation. In family life: In a family setting, this fable teaches us the value of prudent silence during moments of tension or disagreement."
     }
   ]

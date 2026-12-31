@@ -3,7 +3,7 @@
   "number": 200,
   "title": "The Goat and the Lion",
   "theme": "Prudence",
-  "shortMoral": "Reflect on the cardinal virtue of prudence.",
+  "shortMoral": "Question inviting advice when the adviser stands to profit from your step.",
   "summary": "This fable recounts the encounter between a powerful Lion and a nimble Goat.",
   "audioFile": "fable_200.mp3",
   "imageFile": "fable_200.webp",
@@ -21,17 +21,17 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Goat and the Lion\"?",
       "choices": [
-        "Reflect on the virtue of universal charity and a just regard for all creation.",
-        "Reflect on the cardinal virtue of prudence.",
-        "Points to the necessity of temperance and the dangers of avarice."
+        "When the powerful quarrel, the weak and innocent suffer most.",
+        "Fine clothes may disguise a fool, yet his true nature will soon show through.",
+        "Question inviting advice when the adviser stands to profit from your step."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Goat and the Lion\" is: “Reflect on the cardinal virtue of prudence.” — The moral of this fable centers on the cardinal virtue of prudence, which enables one to discern the true good in every circumstance and to choose the right means of achieving it."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Goat and the Lion\" is: “Question inviting advice when the adviser stands to profit from your step.” — The moral of this fable centers on the cardinal virtue of prudence, which enables one to discern the true good in every circumstance and to choose the right means of achieving it."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Goat and the Lion\"?",
       "choices": [
-        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
         "Prudence — thinking ahead and weighing consequences before acting.",
         "Perseverance — steady, faithful effort even when progress feels slow."
       ],

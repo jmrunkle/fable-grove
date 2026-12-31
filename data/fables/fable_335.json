@@ -3,7 +3,7 @@
   "number": 335,
   "title": "Minerva’s Olive",
   "theme": "Discernment",
-  "shortMoral": "Champions the virtue of practical wisdom and the inherent value of utility.",
+  "shortMoral": "Nothing is truly valuable unless it is also useful.",
   "summary": "This fable recounts a discussion among the gods regarding their preferred trees.",
   "audioFile": "fable_335.mp3",
   "imageFile": "fable_335.webp",
@@ -21,17 +21,17 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Minerva’s Olive\"?",
       "choices": [
-        "Champions the virtue of practical wisdom and the inherent value of utility.",
-        "Vividly illustrates the vice of ingratitude and the lack of contentment.",
-        "Beware the dangers of a narrow, self-serving perspective that ignores the common good, loyalty, or the potential for greater harm."
+        "Easy, overnight showiness withers fast beside strength grown through patience.",
+        "Nothing is truly valuable unless it is also useful.",
+        "Partners bound together move smoothly only through mutual patience and give-and-take."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"Minerva’s Olive\" is: “Champions the virtue of practical wisdom and the inherent value of utility.” — The moral of \"Minerva's Olive\" champions the virtue of practical wisdom and the inherent value of utility."
+      "answerIndex": 1,
+      "explanation": "The moral of \"Minerva’s Olive\" is: “Nothing is truly valuable unless it is also useful.” — The moral of \"Minerva's Olive\" champions the virtue of practical wisdom and the inherent value of utility."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Minerva’s Olive\"?",
       "choices": [
-        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Humility — knowing our true measure and resisting pride or vanity.",
         "Discernment — judging true worth instead of being fooled by appearances.",
         "Unity & Friendship — working together for the common good."
       ],

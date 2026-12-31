@@ -3,7 +3,7 @@
   "number": 266,
   "title": "The Ant and the Chrysalis",
   "theme": "Humility",
-  "shortMoral": "Recognize vices of pride and rash judgment, contrasting them with the virtues of humility, patience, and hope in transformation.",
+  "shortMoral": "Do not look down on humble beginnings; great beauty may still be unfolding.",
   "summary": "This fable introduces an industrious Ant, bustling about in the sunshine, who comes across a seemingly helpless Chrysalis.",
   "audioFile": "fable_266.mp3",
   "imageFile": "fable_266.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Ant and the Chrysalis\"?",
       "choices": [
-        "Recognize vices of pride and rash judgment, contrasting them with the virtues of humility, patience, and hope in transformation.",
-        "Beware the dangers of two principal vices: intemperate desire, specifically gluttony, and the subsequent sin of vainglory or lying.",
-        "Recognize critical virtues of prudence and discernment."
+        "Do not look down on humble beginnings; great beauty may still be unfolding.",
+        "A life of courage and duty is nobler than one spent only in lazy comfort.",
+        "Choose your companions wisely, for bad company brings trouble upon the innocent too."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Ant and the Chrysalis\" is: “Recognize vices of pride and rash judgment, contrasting them with the virtues of humility, patience, and hope in transformation.” — The moral of \"The Ant and the Chrysalis\" powerfully illuminates the vices of pride and rash judgment, contrasting them with the virtues of humility, patience, and hope in transformation."
+      "explanation": "The moral of \"The Ant and the Chrysalis\" is: “Do not look down on humble beginnings; great beauty may still be unfolding.” — The moral of \"The Ant and the Chrysalis\" powerfully illuminates the vices of pride and rash judgment, contrasting them with the virtues of humility, patience, and hope in transformation."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Ant and the Chrysalis\"?",
       "choices": [
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "This fable introduces an industrious Ant, bustling about in the sunshine, who comes across a seemingly helpless Chrysalis. In family life: A student can apply this fable by developing patience and empathy towards siblings or family members who might be struggling with a particula"
     }
   ]

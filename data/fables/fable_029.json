@@ -2,8 +2,8 @@
   "id": "fable_029",
   "number": 29,
   "title": "The Wanton Calf",
-  "theme": "Humility",
-  "shortMoral": "Serves as a profound meditation on the virtues of diligence, humility, prudence, and the dignity of labor.",
+  "theme": "Perseverance",
+  "shortMoral": "Hard work may look heavy, yet idle pampering often leads to a worse fate.",
   "summary": "This fable introduces a young, carefree Calf who delights in his freedom and thoughtlessly mocks an Ox diligently laboring in the field.",
   "audioFile": "fable_029.mp3",
   "imageFile": "fable_029.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Wanton Calf\"?",
       "choices": [
-        "Recognize virtue of fortitude and the perils of irresolution.",
-        "Reflect on the virtues of intellectual humility, prudence, and charity, and the avoidance of rash judgment and pride.",
-        "Serves as a profound meditation on the virtues of diligence, humility, prudence, and the dignity of labor."
+        "Greed invites embarrassment, and boasting tries in vain to cover it up.",
+        "Hard work may look heavy, yet idle pampering often leads to a worse fate.",
+        "By helping one another, our strengths can cover each other's weaknesses."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Wanton Calf\" is: “Serves as a profound meditation on the virtues of diligence, humility, prudence, and the dignity of labor.” — This fable serves as a profound meditation on the virtues of diligence, humility, prudence, and the dignity of labor, contrasting them with the vices of idleness, pride, and shortsighted…"
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Wanton Calf\" is: “Hard work may look heavy, yet idle pampering often leads to a worse fate.” — This fable serves as a profound meditation on the virtues of diligence, humility, prudence, and the dignity of labor, contrasting them with the vices of idleness, pride, and shortsighted…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Wanton Calf\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Unity & Friendship — working together for the common good.",
         "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable introduces a young, carefree Calf who delights in his freedom and thoughtlessly mocks an Ox diligently laboring in the field. In family life: A student can apply this fable by embracing their responsibilities within the household rather than shirking them."
     }
   ]

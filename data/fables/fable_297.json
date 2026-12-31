@@ -3,7 +3,7 @@
   "number": 297,
   "title": "The Deceived Eagle",
   "theme": "Prudence",
-  "shortMoral": "Remember the importance of prudence and the perils of rash judgment.",
+  "shortMoral": "Look closely before you swoop, lest a rushed mistake bring a fierce surprise.",
   "summary": "This fable tells the story of a powerful Eagle, high in the sky, who spots what it believes to be an easy meal: a fat Hare sleeping below.",
   "audioFile": "fable_297.mp3",
   "imageFile": "fable_297.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Deceived Eagle\"?",
       "choices": [
-        "Remember the importance of prudence and the perils of rash judgment.",
-        "Remember the importance of mutual concession, compromise.",
-        "Recognize immense value and delicate nature of a good name, emphasizing the profound and often irreversible damage caused by its loss."
+        "Look closely before you swoop, lest a rushed mistake bring a fierce surprise.",
+        "Outward ornaments cannot supply the inner virtue that makes a person truly worthy.",
+        "A sacred confidence broken destroys trust beyond repair."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Deceived Eagle\" is: “Remember the importance of prudence and the perils of rash judgment.” — The moral of \"The Deceived Eagle\" profoundly illustrates the necessity of prudence and the perils of rash judgment."
+      "explanation": "The moral of \"The Deceived Eagle\" is: “Look closely before you swoop, lest a rushed mistake bring a fierce surprise.” — The moral of \"The Deceived Eagle\" profoundly illustrates the necessity of prudence and the perils of rash judgment."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Deceived Eagle\"?",
       "choices": [
         "Prudence — thinking ahead and weighing consequences before acting.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others."
       ],
       "answerIndex": 0,
       "explanation": "This fable tells the story of a powerful Eagle, high in the sky, who spots what it believes to be an easy meal: a fat Hare sleeping below. In family life: A student can apply this fable by refraining from making quick judgments about their siblings' or parents' actions."

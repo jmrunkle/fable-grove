@@ -2,8 +2,8 @@
   "id": "fable_092",
   "number": 92,
   "title": "The Cat and the Cock",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Recognize grave sin of hypocrisy, deceit, and the perversion of justice when driven by selfish motives.",
+  "theme": "Justice",
+  "shortMoral": "No honest defense can satisfy a bully who is bent on doing harm.",
   "summary": "This fable introduces a cunning Cat who has captured a Cock and intends to devour him.",
   "audioFile": "fable_092.mp3",
   "imageFile": "fable_092.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Cat and the Cock\"?",
       "choices": [
-        "Recognize grave sin of hypocrisy, deceit, and the perversion of justice when driven by selfish motives.",
-        "Resonates with classical and theological wisdom concerning prudence, pride, and the dangers of flattery.",
-        "Seek the profound wisdom found in contentment with one's lot, humility, and gratitude for Divine Providence."
+        "No honest defense can satisfy a bully who is bent on doing harm.",
+        "Letting anger drive you to seek revenge can cost you your lasting liberty.",
+        "Never trust the advice of a trickster in distress."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Cat and the Cock\" is: “Recognize grave sin of hypocrisy, deceit, and the perversion of justice when driven by selfish motives.” — The moral of \"The Cat and the Cock\" highlights the grave sin of hypocrisy, deceit, and the perversion of justice when driven by selfish motives."
+      "explanation": "The moral of \"The Cat and the Cock\" is: “No honest defense can satisfy a bully who is bent on doing harm.” — The moral of \"The Cat and the Cock\" highlights the grave sin of hypocrisy, deceit, and the perversion of justice when driven by selfish motives."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Cat and the Cock\"?",
       "choices": [
-        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Contentment — valuing real, present blessings over greed or illusion.",
         "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable introduces a cunning Cat who has captured a Cock and intends to devour him. In family life: A child might invent a flimsy excuse for not doing chores, such as claiming to be \"too busy helping someone else,\" when in reality, they simply want…"
     }
   ]

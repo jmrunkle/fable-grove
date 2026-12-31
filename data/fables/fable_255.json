@@ -3,7 +3,7 @@
   "number": 255,
   "title": "The Old Lion",
   "theme": "Justice",
-  "shortMoral": "Probes themes of justice, pride, and the particular suffering that can accompany a fall from power.",
+  "shortMoral": "Cruelty in power stores up enemies who will strike when your strength is gone.",
   "summary": "The fable of \"The Old Lion\" presents a powerful and once-feared monarch of the jungle, now rendered weak and helpless by the inevitable decay of old age.",
   "audioFile": "fable_255.mp3",
   "imageFile": "fable_255.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Old Lion\"?",
       "choices": [
-        "Seek the profound importance of choosing one's companions wisely, for our associations significantly impact our reputation, safety.",
-        "Guard against the vices of cowardice and deceit, contrasting them with the virtues of fortitude and truthfulness.",
-        "Probes themes of justice, pride, and the particular suffering that can accompany a fall from power."
+        "Cruelty in power stores up enemies who will strike when your strength is gone.",
+        "Honest work keeps a tool bright and sharp, while idleness lets it rust away.",
+        "Choose your companions wisely, for bad company brings trouble upon the innocent too."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Old Lion\" is: “Probes themes of justice, pride, and the particular suffering that can accompany a fall from power.” — The moral of \"The Old Lion\" deeply probes themes of justice, pride, and the particular suffering that can accompany a fall from power, especially at the hands of those considered inferior."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Old Lion\" is: “Cruelty in power stores up enemies who will strike when your strength is gone.” — The moral of \"The Old Lion\" deeply probes themes of justice, pride, and the particular suffering that can accompany a fall from power, especially at the hands of those considered inferior."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Old Lion\"?",
       "choices": [
         "Justice — fairness, kindness, and refusing to abuse power over the weak.",
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason."
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
       "answerIndex": 0,
       "explanation": "The fable of \"The Old Lion\" presents a powerful and once-feared monarch of the jungle, now rendered weak and helpless by the inevitable decay of old age. In family life: A student can apply this fable by reflecting on how they treat their siblings, younger family members, or thos"

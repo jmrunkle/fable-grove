@@ -3,7 +3,7 @@
   "number": 212,
   "title": "The Fox and the Lion",
   "theme": "Prudence",
-  "shortMoral": "Beware of undue familiarity, particularly when it leads to a loss of proper reverence, prudent caution.",
+  "shortMoral": "Familiarity breeds contempt.",
   "summary": "This fable recounts the evolving interactions of a Fox with a Lion. Initially, the Fox is overcome with immense fear upon seeing the majestic and dangerous Lion for the first time, nearly dying from fright.",
   "audioFile": "fable_212.mp3",
   "imageFile": "fable_212.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fox and the Lion\"?",
       "choices": [
-        "Seek the imperative for active, practical charity and assistance, rather than mere verbal expressions of pity or curiosity.",
-        "Beware of the vice of gluttony and unrestrained desire, illustrating how such excesses inevitably lead to self-destruction.",
-        "Beware of undue familiarity, particularly when it leads to a loss of proper reverence, prudent caution."
+        "Familiarity breeds contempt.",
+        "True strength resists the greedy bully while showing generosity to the humble.",
+        "Those who fish for compliments often hear a humbling truth."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Fox and the Lion\" is: “Beware of undue familiarity, particularly when it leads to a loss of proper reverence, prudent caution.” — The moral of \"The Fox and the Lion\" cautions against the dangers of undue familiarity, particularly when it leads to a loss of proper reverence, prudent caution, or respect for authority and…"
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Fox and the Lion\" is: “Familiarity breeds contempt.” — The moral of \"The Fox and the Lion\" cautions against the dangers of undue familiarity, particularly when it leads to a loss of proper reverence, prudent caution, or respect for authority and…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fox and the Lion\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Contentment — valuing real, present blessings over greed or illusion.",
         "Prudence — thinking ahead and weighing consequences before acting."
       ],
       "answerIndex": 2,

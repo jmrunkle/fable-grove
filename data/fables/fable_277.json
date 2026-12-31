@@ -2,8 +2,8 @@
   "id": "fable_277",
   "number": 277,
   "title": "Genius, Virtue and Reputation.",
-  "theme": "Justice",
-  "shortMoral": "Recognize immense value and delicate nature of a good name, emphasizing the profound and often irreversible damage caused by its loss.",
+  "theme": "Truth & Honesty",
+  "shortMoral": "Guard your good name closely, for once lost it is rarely won back.",
   "summary": "This fable introduces three allegorical figures: Genius, Virtue, and Reputation, portrayed as close friends preparing for a journey.",
   "audioFile": "fable_277.mp3",
   "imageFile": "fable_277.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Genius, Virtue and Reputation.\"?",
       "choices": [
-        "A liar will not be believed, even when he speaks the truth.",
-        "Recognize immense value and delicate nature of a good name, emphasizing the profound and often irreversible damage caused by its loss.",
-        "Reflect on the virtue of prudence, magnanimity, and self-control when faced with ignoble provocation."
+        "Destroy the seeds of evil while they are small, before they grow into a snare.",
+        "Guard your good name closely, for once lost it is rarely won back.",
+        "Be humble in debate, for two honest witnesses can see different sides of the same truth."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"Genius, Virtue and Reputation.\" is: “Recognize immense value and delicate nature of a good name, emphasizing the profound and often irreversible damage caused by its loss.” — The moral of \"Genius, Virtue and Reputation\" underscores the immense value and delicate nature of a good name, emphasizing the profound and often irreversible damage caused by its loss."
+      "explanation": "The moral of \"Genius, Virtue and Reputation.\" is: “Guard your good name closely, for once lost it is rarely won back.” — The moral of \"Genius, Virtue and Reputation\" underscores the immense value and delicate nature of a good name, emphasizing the profound and often irreversible damage caused by its loss."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Genius, Virtue and Reputation.\"?",
       "choices": [
         "Discernment — judging true worth instead of being fooled by appearances.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
         "Contentment — valuing real, present blessings over greed or illusion."
       ],
       "answerIndex": 1,

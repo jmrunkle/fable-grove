@@ -3,7 +3,7 @@
   "number": 396,
   "title": "The Sportsman and the Spaniel",
   "theme": "Prudence",
-  "shortMoral": "Take heed of prudence, temperance, and the singularity of purpose, warning against the pitfalls of greed and divided attention.",
+  "shortMoral": "Chase two prizes at once and you will miss them both.",
   "summary": "This fable recounts the tale of a Sportsman who, while out hunting with his experienced Spaniel, unexpectedly encountered both a Snipe and a covey of Partridges at nearly the same moment.",
   "audioFile": "fable_396.mp3",
   "imageFile": "fable_396.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Sportsman and the Spaniel\"?",
       "choices": [
-        "Take heed of prudence, temperance, and the singularity of purpose, warning against the pitfalls of greed and divided attention.",
-        "Reflect on the vices of pride and presumption, and the virtue of prudence.",
-        "Seek the profound importance of choosing one's companions wisely, for our associations significantly impact our reputation, safety."
+        "Chase two prizes at once and you will miss them both.",
+        "It is easy to be brave from a safe distance.",
+        "Sweet flattery from someone you have annoyed is often bait for a trap."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Sportsman and the Spaniel\" is: “Take heed of prudence, temperance, and the singularity of purpose, warning against the pitfalls of greed and divided attention.” — The moral of \"The Sportsman and the Spaniel\" is a profound lesson in prudence, temperance, and the singularity of purpose, warning against the pitfalls of greed and divided attention."
+      "explanation": "The moral of \"The Sportsman and the Spaniel\" is: “Chase two prizes at once and you will miss them both.” — The moral of \"The Sportsman and the Spaniel\" is a profound lesson in prudence, temperance, and the singularity of purpose, warning against the pitfalls of greed and divided attention."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Sportsman and the Spaniel\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Humility — knowing our true measure and resisting pride or vanity.",
         "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Prudence — thinking ahead and weighing consequences before acting."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts the tale of a Sportsman who, while out hunting with his experienced Spaniel, unexpectedly encountered both a Snipe and a covey of Partridges at nearly the… In family life: A student might be tempted to apply to several prestigious universities, volunteer for n"
     }
   ]

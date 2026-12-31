@@ -3,7 +3,7 @@
   "number": 398,
   "title": "The Piece of Wood",
   "theme": "Discernment",
-  "shortMoral": "Reflect on the discernment between superficial appearances and intrinsic worth.",
+  "shortMoral": "Distant appearances often promise far more worth than closer inspection reveals.",
   "summary": "This fable introduces us to a seemingly promising object: a piece of wood sighted far out at sea.",
   "audioFile": "fable_398.mp3",
   "imageFile": "fable_398.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Piece of Wood\"?",
       "choices": [
-        "Reflect on the discernment between superficial appearances and intrinsic worth.",
-        "The virtues of humility and patient cooperation, while condemning the vice of pride and isolated self-sufficiency.",
-        "Reflect on the perils of disordered affection, partiality, and imprudence."
+        "Treat others as you wish to be treated, or your own tricks will return upon you.",
+        "The best answer to envious critics is simply to keep shining.",
+        "Distant appearances often promise far more worth than closer inspection reveals."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Piece of Wood\" is: “Reflect on the discernment between superficial appearances and intrinsic worth.” — The core moral of \"The Piece of Wood\" lies in the discernment between superficial appearances and intrinsic worth, cautioning against the folly of judging solely by external show."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Piece of Wood\" is: “Distant appearances often promise far more worth than closer inspection reveals.” — The core moral of \"The Piece of Wood\" lies in the discernment between superficial appearances and intrinsic worth, cautioning against the folly of judging solely by external show."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Piece of Wood\"?",
       "choices": [
+        "Humility — knowing our true measure and resisting pride or vanity.",
         "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Prudence — thinking ahead and weighing consequences before acting.",
         "Discernment — judging true worth instead of being fooled by appearances."
       ],
       "answerIndex": 2,

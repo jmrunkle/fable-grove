@@ -3,7 +3,7 @@
   "number": 147,
   "title": "The Covetous Man",
   "theme": "Contentment",
-  "shortMoral": "Recognize futility and spiritual danger of avarice.",
+  "shortMoral": "Wealth unused might as well not exist.",
   "summary": "This fable tells the story of a Miser who buries his entire fortune at the foot of a tree, not for security to be used later, but simply for the pleasure of visiting it daily and gazing upon his hoard.",
   "audioFile": "fable_147.mp3",
   "imageFile": "fable_147.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Covetous Man\"?",
       "choices": [
-        "Recognize virtues of charity, gratitude, and mutual assistance, resonating deeply with Christian and classical teachings.",
-        "Beware the dangers of deceit and the paramount importance of prudence and discernment.",
-        "Recognize futility and spiritual danger of avarice."
+        "Much ado about nothing; loud promises often produce tiny results.",
+        "A sacred confidence broken destroys trust beyond repair.",
+        "Wealth unused might as well not exist."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Covetous Man\" is: “Recognize futility and spiritual danger of avarice.” — The core moral of \"The Covetous Man\" highlights the futility and spiritual danger of avarice, demonstrating that true value lies not in mere possession but in the proper use of one's goods."
+      "explanation": "The moral of \"The Covetous Man\" is: “Wealth unused might as well not exist.” — The core moral of \"The Covetous Man\" highlights the futility and spiritual danger of avarice, demonstrating that true value lies not in mere possession but in the proper use of one's goods."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Covetous Man\"?",

@@ -3,7 +3,7 @@
   "number": 4,
   "title": "The Stag Looking into the Pool",
   "theme": "Discernment",
-  "shortMoral": "What we value most is often less useful than what we despise.",
+  "shortMoral": "We often despise what is most useful to us and prize what ruins us.",
   "summary": "This fable recounts the tale of a magnificent Stag who comes to drink at a clear pool.",
   "audioFile": "fable_004.mp3",
   "imageFile": "fable_004.webp",
@@ -21,17 +21,17 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Stag Looking into the Pool\"?",
       "choices": [
-        "What we value most is often less useful than what we despise.",
-        "Remember the importance of prudence, the proper exercise of authority, and the dangers of disproportionate or self-serving solutions.",
-        "Unequivocally points to the paramount importance of prudence and personal responsibility."
+        "Pretending to talents you do not possess only exposes what you lack.",
+        "We often despise what is most useful to us and prize what ruins us.",
+        "Boasting of lofty height forgets that the tallest targets draw the axe first."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Stag Looking into the Pool\" is: “What we value most is often less useful than what we despise.” — The core moral of \"The Stag Looking into the Pool\" is a profound caution against vanity, superficial judgment, and the failure to discern true utility from outward appearance."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Stag Looking into the Pool\" is: “We often despise what is most useful to us and prize what ruins us.” — The core moral of \"The Stag Looking into the Pool\" is a profound caution against vanity, superficial judgment, and the failure to discern true utility from outward appearance."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Stag Looking into the Pool\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
         "Contentment — valuing real, present blessings over greed or illusion.",
         "Discernment — judging true worth instead of being fooled by appearances."
       ],

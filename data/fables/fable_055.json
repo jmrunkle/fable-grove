@@ -3,7 +3,7 @@
   "number": 55,
   "title": "The Fox and the Bramble",
   "theme": "Prudence",
-  "shortMoral": "Speaks powerfully to the virtues of prudence, the recognition of natural consequences, and the avoidance of hypocrisy.",
+  "shortMoral": "Do not seek shelter from those whose very nature is to harm.",
   "summary": "This fable recounts the tale of a Fox in a moment of desperate flight. Pursued relentlessly by a pack of Hounds, the Fox spies a hedge as a potential escape route and leaps through it without hesitation.",
   "audioFile": "fable_055.mp3",
   "imageFile": "fable_055.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fox and the Bramble\"?",
       "choices": [
-        "Reflect on the virtues of humility and truthfulness, while warning against the vice of pride and vainglory.",
-        "Speaks powerfully to the virtues of prudence, the recognition of natural consequences, and the avoidance of hypocrisy.",
-        "Beware the dangers of pride and vainglory, contrasting them with the quiet dignity of humble, purposeful labor."
+        "What looks tall and impressive on the outside may be hollow within.",
+        "Do not seek shelter from those whose very nature is to harm.",
+        "Show mercy to the harmless who injure no one and brighten the world."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Fox and the Bramble\" is: “Speaks powerfully to the virtues of prudence, the recognition of natural consequences, and the avoidance of hypocrisy.” — The moral of \"The Fox and the Bramble\" speaks powerfully to the virtues of prudence, the recognition of natural consequences, and the avoidance of hypocrisy."
+      "explanation": "The moral of \"The Fox and the Bramble\" is: “Do not seek shelter from those whose very nature is to harm.” — The moral of \"The Fox and the Bramble\" speaks powerfully to the virtues of prudence, the recognition of natural consequences, and the avoidance of hypocrisy."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fox and the Bramble\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
         "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable recounts the tale of a Fox in a moment of desperate flight. In family life: A student might, in a rush to avoid a chore or an uncomfortable conversation, choose a \"shortcut\" that ends up causing more trouble."
     }
   ]

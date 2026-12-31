@@ -3,7 +3,7 @@
   "number": 325,
   "title": "The Fish and the Fishermen",
   "theme": "Prudence",
-  "shortMoral": "Seek the paramount importance of prudence, foresight.",
+  "shortMoral": "Foresight acts before danger arrives, while delay waits until escape is gone.",
   "summary": "This fable introduces us to three fish of differing wisdom—one prudent, one of little wit, and one a mere fool—dwelling in a clear pond connected to a river by a small channel.",
   "audioFile": "fable_325.mp3",
   "imageFile": "fable_325.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fish and the Fishermen\"?",
       "choices": [
-        "Speaks profoundly to the dangers of pride, the virtue of prudence, and the error of underestimating others.",
-        "Seek the paramount importance of prudence, foresight.",
-        "Dishonesty and flattery break trust; sincerity endures."
+        "Foresight acts before danger arrives, while delay waits until escape is gone.",
+        "Lying and blaming others only double the guilt of a wrong deed.",
+        "Boasting of lofty height forgets that the tallest targets draw the axe first."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Fish and the Fishermen\" is: “Seek the paramount importance of prudence, foresight.” — The core moral of \"The Fish and the Fishermen\" is the paramount importance of prudence, foresight, and decisive action in navigating life's challenges and avoiding dire consequences."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Fish and the Fishermen\" is: “Foresight acts before danger arrives, while delay waits until escape is gone.” — The core moral of \"The Fish and the Fishermen\" is the paramount importance of prudence, foresight, and decisive action in navigating life's challenges and avoiding dire consequences."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fish and the Fishermen\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
         "Prudence — thinking ahead and weighing consequences before acting.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others."
       ],
       "answerIndex": 1,
       "explanation": "This fable introduces us to three fish of differing wisdom—one prudent, one of little wit, and one a mere fool—dwelling in a clear pond connected to a river by a small channel. In in family life: A student might encounter a family rule or a chore that needs to be done."

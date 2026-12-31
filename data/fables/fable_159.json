@@ -2,8 +2,8 @@
   "id": "fable_159",
   "number": 159,
   "title": "The Lion, the Fox, and the Wolf",
-  "theme": "Justice",
-  "shortMoral": "Recognize virtues of prudence and the perils of calumny, while also demonstrating the power of intellect over brute force.",
+  "theme": "Truth & Honesty",
+  "shortMoral": "Malicious slander against another can recoil fatally upon the slanderer.",
   "summary": "This fable recounts a perilous situation faced by the clever Fox. When the Lion, the King of the Forest, falls gravely ill, his temper worsens, prompting the discreet Fox to keep a safe distance from court.",
   "audioFile": "fable_159.mp3",
   "imageFile": "fable_159.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Lion, the Fox, and the Wolf\"?",
       "choices": [
-        "Reflect on the virtues of humility and proper self-estimation, while cautioning against vanity and vainglory.",
-        "Dishonesty and flattery break trust; sincerity endures.",
-        "Recognize virtues of prudence and the perils of calumny, while also demonstrating the power of intellect over brute force."
+        "Cruel revenge often burns the one who lights the match.",
+        "Stay safely out of reach when a sly foe comes bearing sweet compliments.",
+        "Malicious slander against another can recoil fatally upon the slanderer."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Lion, the Fox, and the Wolf\" is: “Recognize virtues of prudence and the perils of calumny, while also demonstrating the power of intellect over brute force.” — The moral of this fable underscores the virtues of prudence and the perils of calumny, while also demonstrating the power of intellect over brute force."
+      "explanation": "The moral of \"The Lion, the Fox, and the Wolf\" is: “Malicious slander against another can recoil fatally upon the slanderer.” — The moral of this fable underscores the virtues of prudence and the perils of calumny, while also demonstrating the power of intellect over brute force."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Lion, the Fox, and the Wolf\"?",
       "choices": [
         "Humility — knowing our true measure and resisting pride or vanity.",
         "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
       "answerIndex": 2,
       "explanation": "This fable recounts a perilous situation faced by the clever Fox. In family life: In a family, a student might encounter sibling rivalry or be unfairly accused of something by a sibling."

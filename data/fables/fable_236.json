@@ -3,7 +3,7 @@
   "number": 236,
   "title": "The Two Travellers and the Oyster.",
   "theme": "Justice",
-  "shortMoral": "Beware the dangers of contentious disputes and the unjust outcomes that can arise from failing to settle matters amicably.",
+  "shortMoral": "Bitter disputes leave the fighters with the shells while the arbitrator keeps the prize.",
   "summary": "This fable recounts the tale of two men walking along the seashore who simultaneously spot an oyster.",
   "audioFile": "fable_236.mp3",
   "imageFile": "fable_236.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Two Travellers and the Oyster.\"?",
       "choices": [
-        "Recognize virtues of humility and self-knowledge, contrasting them with the vices of pride and vanity.",
-        "Beware the dangers of contentious disputes and the unjust outcomes that can arise from failing to settle matters amicably.",
-        "Reflect on the perils of disordered affection, partiality, and imprudence."
+        "Bitter disputes leave the fighters with the shells while the arbitrator keeps the prize.",
+        "Cruel revenge often burns the one who lights the match.",
+        "Never underestimate an opponent or expect trouble from only one direction."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Two Travellers and the Oyster.\" is: “Beware the dangers of contentious disputes and the unjust outcomes that can arise from failing to settle matters amicably.” — The moral of \"The Two Travellers and the Oyster\" highlights the dangers of contentious disputes and the unjust outcomes that can arise from failing to settle matters amicably."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Two Travellers and the Oyster.\" is: “Bitter disputes leave the fighters with the shells while the arbitrator keeps the prize.” — The moral of \"The Two Travellers and the Oyster\" highlights the dangers of contentious disputes and the unjust outcomes that can arise from failing to settle matters amicably."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Two Travellers and the Oyster.\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Unity & Friendship — working together for the common good."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable recounts the tale of two men walking along the seashore who simultaneously spot an oyster. In family life: Imagine two siblings arguing over a single piece of cake or the last cookie."
     }
   ]

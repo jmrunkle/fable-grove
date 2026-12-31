@@ -3,7 +3,7 @@
   "number": 191,
   "title": "The Man and the Gnat",
   "theme": "Self-Control",
-  "shortMoral": "Recognize vice of uncontrolled anger and the virtue of temperance in the face of minor provocations.",
+  "shortMoral": "Losing your temper over a tiny annoyance hurts you far more than it hurts the pest.",
   "summary": "This fable recounts the frustrating experience of a rustic man who is repeatedly stung by a tiny gnat.",
   "audioFile": "fable_191.mp3",
   "imageFile": "fable_191.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Man and the Gnat\"?",
       "choices": [
-        "Guard against deceit, hypocrisy, and the dangers of abandoning one's true identity and community out of envy.",
-        "Recognize vice of uncontrolled anger and the virtue of temperance in the face of minor provocations.",
-        "Recognize cardinal virtue of prudence, the necessity of wise counsel, and the peril of rashness."
+        "Losing your temper over a tiny annoyance hurts you far more than it hurts the pest.",
+        "A double-tongued gossip can turn peaceful neighbors into ruined enemies.",
+        "Misfortune tests the sincerity of friends."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Man and the Gnat\" is: “Recognize vice of uncontrolled anger and the virtue of temperance in the face of minor provocations.” — The moral of \"The Man and the Gnat\" underscores the vice of uncontrolled anger and the virtue of temperance in the face of minor provocations."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Man and the Gnat\" is: “Losing your temper over a tiny annoyance hurts you far more than it hurts the pest.” — The moral of \"The Man and the Gnat\" underscores the vice of uncontrolled anger and the virtue of temperance in the face of minor provocations."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Man and the Gnat\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
         "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
       "answerIndex": 2,

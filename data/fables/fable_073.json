@@ -3,7 +3,7 @@
   "number": 73,
   "title": "The Hunted Beaver",
   "theme": "Prudence",
-  "shortMoral": "Resonates deeply with classical and Christian ethical principles concerning prudence, the preservation of life.",
+  "shortMoral": "It is wise to part with what you prize if doing so saves your life.",
   "summary": "This fable tells the tale of a clever beaver, keenly aware that it is being hunted for its tail, which was once prized for medicinal purposes.",
   "audioFile": "fable_073.mp3",
   "imageFile": "fable_073.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Hunted Beaver\"?",
       "choices": [
-        "Seek the paramount importance of prudence and temperance in avoiding temptation and its destructive consequences.",
-        "Resonates deeply with classical and theological virtues, emphasizing justice, liberality, and the proper disposition of the heart.",
-        "Resonates deeply with classical and Christian ethical principles concerning prudence, the preservation of life."
+        "Spiteful wishes often carry a sting that destroys the wisher too.",
+        "Honest work keeps a tool bright and sharp, while idleness lets it rust away.",
+        "It is wise to part with what you prize if doing so saves your life."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Hunted Beaver\" is: “Resonates deeply with classical and Christian ethical principles concerning prudence, the preservation of life.” — The moral of \"The Hunted Beaver\" resonates deeply with classical and Christian ethical principles concerning prudence, the preservation of life, and the proper ordering of goods."
+      "explanation": "The moral of \"The Hunted Beaver\" is: “It is wise to part with what you prize if doing so saves your life.” — The moral of \"The Hunted Beaver\" resonates deeply with classical and Christian ethical principles concerning prudence, the preservation of life, and the proper ordering of goods."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Hunted Beaver\"?",

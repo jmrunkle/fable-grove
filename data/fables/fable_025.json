@@ -2,8 +2,8 @@
   "id": "fable_025",
   "number": 25,
   "title": "The Brother and Sister",
-  "theme": "Prudence",
-  "shortMoral": "A calm plan succeeds where brute force fails.",
+  "theme": "Humility",
+  "shortMoral": "Let good deeds match good looks, and let sweet manners outshine a plain face.",
   "summary": "This fable introduces a family with two children: a handsome boy and a plain girl.",
   "audioFile": "fable_025.mp3",
   "imageFile": "fable_025.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Brother and Sister\"?",
       "choices": [
-        "Reflect on the virtues of magnanimity, patience, and self-control in the face of petty provocations.",
-        "A calm plan succeeds where brute force fails.",
-        "Take to heart timeless principles of justice, gratitude, and respect for those who have served faithfully, especially in their old age."
+        "In union there is strength.",
+        "Chase two prizes at once and you will miss them both.",
+        "Let good deeds match good looks, and let sweet manners outshine a plain face."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Brother and Sister\" is: “A calm plan succeeds where brute force fails.” — The profound moral of \"The Brother and Sister\" emphasizes the supremacy of inner virtue over outward appearance and the proper use of one's gifts."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Brother and Sister\" is: “Let good deeds match good looks, and let sweet manners outshine a plain face.” — The profound moral of \"The Brother and Sister\" emphasizes the supremacy of inner virtue over outward appearance and the proper use of one's gifts."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Brother and Sister\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Unity & Friendship — working together for the common good."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable introduces a family with two children: a handsome boy and a plain girl. In family life: Students can apply this fable by treating their siblings with kindness and respect, regardless of physical appearance or perceived talents."
     }
   ]

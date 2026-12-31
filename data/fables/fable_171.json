@@ -2,8 +2,8 @@
   "id": "fable_171",
   "number": 171,
   "title": "The Wolves and the Sick Ass",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Recognize vice of hypocrisy and malice, underscoring the virtue of discernment.",
+  "theme": "Discernment",
+  "shortMoral": "Beware of polite inquiries from enemies hoping for your downfall.",
   "summary": "This fable recounts the tale of an Ass who fell gravely ill, prompting rumors throughout the countryside that she was near death.",
   "audioFile": "fable_171.mp3",
   "imageFile": "fable_171.webp",
@@ -21,17 +21,17 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Wolves and the Sick Ass\"?",
       "choices": [
-        "Recognize profound barriers to true reconciliation and peace when deep, unatoned harms remain.",
-        "Beware the dangers of pride, contempt, and the unjust abuse of power, reminding us that humility and respect are crucial.",
-        "Recognize vice of hypocrisy and malice, underscoring the virtue of discernment."
+        "Sending an innocent neighbor into a trap for your own gain is the lowest treachery.",
+        "When small rivals fight for supremacy, both become easy prey for a larger foe.",
+        "Beware of polite inquiries from enemies hoping for your downfall."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Wolves and the Sick Ass\" is: “Recognize vice of hypocrisy and malice, underscoring the virtue of discernment.” — The moral of \"The Wolves and the Sick Ass\" illuminates the vice of hypocrisy and malice, underscoring the virtue of discernment."
+      "explanation": "The moral of \"The Wolves and the Sick Ass\" is: “Beware of polite inquiries from enemies hoping for your downfall.” — The moral of \"The Wolves and the Sick Ass\" illuminates the vice of hypocrisy and malice, underscoring the virtue of discernment."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Wolves and the Sick Ass\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
         "Justice — fairness, kindness, and refusing to abuse power over the weak.",
         "Unity & Friendship — working together for the common good."
       ],

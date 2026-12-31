@@ -3,7 +3,7 @@
   "number": 181,
   "title": "The Kid and the Wolf",
   "theme": "Humility",
-  "shortMoral": "About the dangers of false courage, pride, and speaking ill of others from a position of unearned security.",
+  "shortMoral": "It is easy to be brave from a safe distance.",
   "summary": "This fable introduces a young goat (a Kid) positioned safely atop a high rock, from which vantage point it hurls insults and abuse down at a Wolf standing on the ground below.",
   "audioFile": "fable_181.mp3",
   "imageFile": "fable_181.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Kid and the Wolf\"?",
       "choices": [
-        "About the dangers of false courage, pride, and speaking ill of others from a position of unearned security.",
-        "Guard against disloyalty, opportunism, and the attempt to serve two masters.",
-        "Reflect on the indispensable role of setting a good example, particularly for those entrusted with the care and education of others."
+        "Coarse habits can blind us to the finer goods right within our reach.",
+        "It is easy to be brave from a safe distance.",
+        "What looks tall and impressive on the outside may be hollow within."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Kid and the Wolf\" is: “About the dangers of false courage, pride, and speaking ill of others from a position of unearned security.” — The moral of \"The Kid and the Wolf\" teaches us about the dangers of false courage, pride, and speaking ill of others from a position of unearned security."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Kid and the Wolf\" is: “It is easy to be brave from a safe distance.” — The moral of \"The Kid and the Wolf\" teaches us about the dangers of false courage, pride, and speaking ill of others from a position of unearned security."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Kid and the Wolf\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
       "answerIndex": 1,
       "explanation": "This fable introduces a young goat (a Kid) positioned safely atop a high rock, from which vantage point it hurls insults and abuse down at a Wolf standing on the ground below. In family life: A student might apply this fable by considering interactions with siblings or parents."

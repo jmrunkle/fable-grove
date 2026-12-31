@@ -2,8 +2,8 @@
   "id": "fable_319",
   "number": 319,
   "title": "The Farmer's Wife and the Raven",
-  "theme": "Discernment",
-  "shortMoral": "Wisdom looks past outward show to what is genuinely good and useful.",
+  "theme": "Prudence",
+  "shortMoral": "Do not blame bad omens for mishaps caused by your own carelessness.",
   "summary": "In this fable, the Farmer's Wife represents the human tendency to use superstition to avoid taking responsibility for poor judgment.",
   "audioFile": "fable_319.mp3",
   "imageFile": "fable_319.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Farmer's Wife and the Raven\"?",
       "choices": [
-        "Wisdom looks past outward show to what is genuinely good and useful.",
-        "Take to heart humility, authenticity, and the dangers of pride.",
-        "Take heed of prudence, humility, and the dangers of presumption."
+        "Do not blame bad omens for mishaps caused by your own carelessness.",
+        "Vain badges of rank can become a fatal hindrance in danger.",
+        "Beware lest you lose the substance by grasping at the shadow."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Farmer's Wife and the Raven\" is: “Wisdom looks past outward show to what is genuinely good and useful.” — The moral of this fable is that it is foolish to blame \"bad luck\" or \"omens\" for misfortunes that are actually the result of our own lack of care and poor decision-making."
+      "explanation": "The moral of \"The Farmer's Wife and the Raven\" is: “Do not blame bad omens for mishaps caused by your own carelessness.” — The moral of this fable is that it is foolish to blame \"bad luck\" or \"omens\" for misfortunes that are actually the result of our own lack of care and poor decision-making."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Farmer's Wife and the Raven\"?",
       "choices": [
-        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
         "Unity & Friendship — working together for the common good.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Prudence — thinking ahead and weighing consequences before acting."
       ],
       "answerIndex": 2,
       "explanation": "In this fable, the Farmer's Wife represents the human tendency to use superstition to avoid taking responsibility for poor judgment. As a student, you can use the lesson of the Farmer's Wife and the Raven to stay grounded in truth and responsibility:"

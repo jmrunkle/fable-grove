@@ -3,7 +3,7 @@
   "number": 353,
   "title": "The Miser and the Magpie",
   "theme": "Contentment",
-  "shortMoral": "Reflect on the vice of avarice and the proper use of material wealth.",
+  "shortMoral": "Hoarding treasure you never use is no wiser than hiding a single shiny coin.",
   "summary": "This fable introduces us to a Miser, a man whose sole preoccupation is counting and hoarding his vast sums of gold.",
   "audioFile": "fable_353.mp3",
   "imageFile": "fable_353.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Miser and the Magpie\"?",
       "choices": [
-        "Dishonesty and flattery break trust; sincerity endures.",
-        "Reflect on the human capacity for fortitude and resilience.",
-        "Reflect on the vice of avarice and the proper use of material wealth."
+        "When the powerful judge themselves, the weak are made the scapegoat.",
+        "Trying to outsmart fate through anxious fear can bring about the very harm you dread.",
+        "Hoarding treasure you never use is no wiser than hiding a single shiny coin."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Miser and the Magpie\" is: “Reflect on the vice of avarice and the proper use of material wealth.” — The core moral of \"The Miser and the Magpie\" centers on the vice of avarice and the proper use of material wealth."
+      "explanation": "The moral of \"The Miser and the Magpie\" is: “Hoarding treasure you never use is no wiser than hiding a single shiny coin.” — The core moral of \"The Miser and the Magpie\" centers on the vice of avarice and the proper use of material wealth."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Miser and the Magpie\"?",

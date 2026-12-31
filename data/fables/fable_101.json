@@ -3,7 +3,7 @@
   "number": 101,
   "title": "The Envious Man and the Covetous",
   "theme": "Contentment",
-  "shortMoral": "Recognize destructive power of envy, revealing it to be a vice often more pernicious than covetousness itself.",
+  "shortMoral": "Envy is so bitter it will gladly hurt itself just to bring worse harm on another.",
   "summary": "This fable introduces us to two men, one consumed by covetousness (the excessive desire for material possessions), and the other utterly possessed by envy (the painful awareness of another's good fortune.",
   "audioFile": "fable_101.mp3",
   "imageFile": "fable_101.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Envious Man and the Covetous\"?",
       "choices": [
-        "About the dangers of false courage, pride, and speaking ill of others from a position of unearned security.",
-        "Recognize destructive power of envy, revealing it to be a vice often more pernicious than covetousness itself.",
-        "Dishonesty and flattery break trust; sincerity endures."
+        "Envy is so bitter it will gladly hurt itself just to bring worse harm on another.",
+        "Boasting of lofty height forgets that the tallest targets draw the axe first.",
+        "Industry is itself a treasure."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Envious Man and the Covetous\" is: “Recognize destructive power of envy, revealing it to be a vice often more pernicious than covetousness itself.” — This fable starkly illustrates the destructive power of envy, revealing it to be a vice often more pernicious than covetousness itself."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Envious Man and the Covetous\" is: “Envy is so bitter it will gladly hurt itself just to bring worse harm on another.” — This fable starkly illustrates the destructive power of envy, revealing it to be a vice often more pernicious than covetousness itself."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Envious Man and the Covetous\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable introduces us to two men, one consumed by covetousness (the excessive desire for material possessions), and the other utterly possessed by envy (the painful awareness… In family life: A student might encounter situations of envy or covetousness within their family."
     }
   ]

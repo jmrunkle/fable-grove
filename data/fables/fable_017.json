@@ -3,7 +3,7 @@
   "number": 17,
   "title": "The Man and the Lion",
   "theme": "Truth & Honesty",
-  "shortMoral": "Recognize subjective nature of perception and the biases inherent in self-serving narratives.",
+  "shortMoral": "There are always two sides to a story, depending on who tells it.",
   "summary": "This fable recounts an argument between a Man and a Lion concerning which species holds the greater nobility.",
   "audioFile": "fable_017.mp3",
   "imageFile": "fable_017.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Man and the Lion\"?",
       "choices": [
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
-        "Recognize subjective nature of perception and the biases inherent in self-serving narratives.",
-        "Take heed of unchecked anger and disproportionate vengeance, which often lead to self-inflicted harm and greater suffering."
+        "There are always two sides to a story, depending on who tells it.",
+        "Nothing is more dangerous than a foolish friend.",
+        "Seeing injustice flourish can make innocence ache for a gentler world."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Man and the Lion\" is: “Recognize subjective nature of perception and the biases inherent in self-serving narratives.” — The moral of \"The Man and the Lion\" profoundly underscores the subjective nature of perception and the biases inherent in self-serving narratives."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Man and the Lion\" is: “There are always two sides to a story, depending on who tells it.” — The moral of \"The Man and the Lion\" profoundly underscores the subjective nature of perception and the biases inherent in self-serving narratives."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Man and the Lion\"?",
       "choices": [
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable recounts an argument between a Man and a Lion concerning which species holds the greater nobility. In family life: In a family setting, a student might encounter disagreements where different siblings or parents have differing accounts of an event."
     }
   ]

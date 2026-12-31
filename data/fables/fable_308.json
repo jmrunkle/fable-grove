@@ -2,8 +2,8 @@
   "id": "fable_308",
   "number": 308,
   "title": "Vice and Fortune",
-  "theme": "Contentment",
-  "shortMoral": "The profound moral of is that our internal moral character—our virtues or vices.",
+  "theme": "Self-Control",
+  "shortMoral": "Inner character shapes our happiness far more than outward luck ever can.",
   "summary": "This fable presents a vivid dispute between two powerful entities: Fortune and Vice.",
   "audioFile": "fable_308.mp3",
   "imageFile": "fable_308.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Vice and Fortune\"?",
       "choices": [
-        "Recognize vice of uncontrolled anger and the virtue of temperance in the face of minor provocations.",
-        "Recognize virtue of fortitude and the perils of irresolution.",
-        "The profound moral of is that our internal moral character—our virtues or vices."
+        "A disguise may fool the eye until careless words give you away.",
+        "Face a prickly trouble boldly, for timid hesitation only makes it sting worse.",
+        "Inner character shapes our happiness far more than outward luck ever can."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"Vice and Fortune\" is: “The profound moral of is that our internal moral character—our virtues or vices.” — The profound moral of \"Vice and Fortune\" is that our internal moral character—our virtues or vices—holds far greater sway over our true happiness or misery than any external circumstances."
+      "explanation": "The moral of \"Vice and Fortune\" is: “Inner character shapes our happiness far more than outward luck ever can.” — The profound moral of \"Vice and Fortune\" is that our internal moral character—our virtues or vices—holds far greater sway over our true happiness or misery than any external circumstances."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Vice and Fortune\"?",
       "choices": [
-        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
         "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason."
+        "Unity & Friendship — working together for the common good."
       ],
       "answerIndex": 0,
       "explanation": "This fable presents a vivid dispute between two powerful entities: Fortune and Vice. In family life: A student might be tempted to compare their family's possessions, vacation plans, or social status to those of peers, leading to discontent if their…"

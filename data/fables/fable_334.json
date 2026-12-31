@@ -2,8 +2,8 @@
   "id": "fable_334",
   "number": 334,
   "title": "The Boy and the Filberts",
-  "theme": "Contentment",
-  "shortMoral": "Points to the necessity of temperance and the dangers of avarice.",
+  "theme": "Self-Control",
+  "shortMoral": "Do not grasp at too much at once, or greed will trap your own hand.",
   "summary": "This fable recounts the simple tale of a young boy who, upon discovering a pitcher filled with figs and filberts, greedily thrusts his hand inside.",
   "audioFile": "fable_334.mp3",
   "imageFile": "fable_334.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Boy and the Filberts\"?",
       "choices": [
-        "Be grateful for your own gifts instead of envying what others have.",
-        "Points to the necessity of temperance and the dangers of avarice.",
-        "A calm plan succeeds where brute force fails."
+        "A wise choice may look heavy at first, yet grow lighter with every mile.",
+        "Test more than a password before opening the door to danger.",
+        "Do not grasp at too much at once, or greed will trap your own hand."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Boy and the Filberts\" is: “Points to the necessity of temperance and the dangers of avarice.” — The moral of \"The Boy and the Filberts\" clearly points to the necessity of temperance and the dangers of avarice."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Boy and the Filberts\" is: “Do not grasp at too much at once, or greed will trap your own hand.” — The moral of \"The Boy and the Filberts\" clearly points to the necessity of temperance and the dangers of avarice."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Boy and the Filberts\"?",
       "choices": [
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
         "Prudence — thinking ahead and weighing consequences before acting.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Unity & Friendship — working together for the common good.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
       "answerIndex": 2,
       "explanation": "This fable recounts the simple tale of a young boy who, upon discovering a pitcher filled with figs and filberts, greedily thrusts his hand inside. In in family life: A student can apply this fable by practicing moderation in sharing resources at home."

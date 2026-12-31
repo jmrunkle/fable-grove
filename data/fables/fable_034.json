@@ -2,8 +2,8 @@
   "id": "fable_034",
   "number": 34,
   "title": "The Wolf and the Crane",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Flattery is sweet to hear, yet costly to believe.",
+  "theme": "Gratitude",
+  "shortMoral": "Expect no reward when you serve the wicked.",
   "summary": "This fable recounts the tale of a ravenous Wolf who, in his haste to devour his meal, gets a bone lodged painfully in his throat.",
   "audioFile": "fable_034.mp3",
   "imageFile": "fable_034.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Wolf and the Crane\"?",
       "choices": [
-        "Beware the dangers of pride and the eventual vulnerability of those who boast of their earthly advantages.",
-        "Seek the profound wisdom found in contentment with one's lot, humility, and gratitude for Divine Providence.",
-        "Flattery is sweet to hear, yet costly to believe."
+        "Expect no reward when you serve the wicked.",
+        "Cowards invent clever excuses to hide when their courage fails.",
+        "Strife grows larger the more you strike it; leave it alone and it shrinks away."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Wolf and the Crane\" is: “Flattery is sweet to hear, yet costly to believe.” — The core moral of \"The Wolf and the Crane\" centers on the vices of ingratitude and injustice, and the perilous nature of associating with those who lack virtue."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Wolf and the Crane\" is: “Expect no reward when you serve the wicked.” — The core moral of \"The Wolf and the Crane\" centers on the vices of ingratitude and injustice, and the perilous nature of associating with those who lack virtue."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Wolf and the Crane\"?",
       "choices": [
         "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Unity & Friendship — working together for the common good.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Prudence — thinking ahead and weighing consequences before acting."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "This fable recounts the tale of a ravenous Wolf who, in his haste to devour his meal, gets a bone lodged painfully in his throat. In family life: A student might apply this fable by discerning who to trust within the family."
     }
   ]

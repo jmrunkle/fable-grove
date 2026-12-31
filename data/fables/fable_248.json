@@ -2,8 +2,8 @@
   "id": "fable_248",
   "number": 248,
   "title": "The Crow and the Mussel",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Concerns the dangers of naivety and the sinfulness of deceit and covetousness.",
+  "theme": "Discernment",
+  "shortMoral": "Watch out for helpful advice that drops your prize straight into the adviser's lap.",
   "summary": "This fable recounts the encounter between two crows on a seashore. The first crow, having found a mussel, is laboriously trying to break its shell by pecking it against a stone.",
   "audioFile": "fable_248.mp3",
   "imageFile": "fable_248.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Crow and the Mussel\"?",
       "choices": [
-        "Recognize virtue of prudence in choosing one's associates.",
-        "Concerns the dangers of naivety and the sinfulness of deceit and covetousness.",
-        "Recognize supreme value of prudence, temperance, and patience over mere physical strength or impulsive action."
+        "A double-tongued gossip can turn peaceful neighbors into ruined enemies.",
+        "Watch out for helpful advice that drops your prize straight into the adviser's lap.",
+        "Many people crow loudly yet scratch very poorly when it is time to work."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Crow and the Mussel\" is: “Concerns the dangers of naivety and the sinfulness of deceit and covetousness.” — The moral of \"The Crow and the Mussel\" primarily concerns the dangers of naivety and the sinfulness of deceit and covetousness."
+      "explanation": "The moral of \"The Crow and the Mussel\" is: “Watch out for helpful advice that drops your prize straight into the adviser's lap.” — The moral of \"The Crow and the Mussel\" primarily concerns the dangers of naivety and the sinfulness of deceit and covetousness."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Crow and the Mussel\"?",
       "choices": [
         "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
         "Unity & Friendship — working together for the common good."
       ],
       "answerIndex": 1,

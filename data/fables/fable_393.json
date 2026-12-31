@@ -3,7 +3,7 @@
   "number": 393,
   "title": "The Cuckoo, the Hedge-Sparrow, and the Owl",
   "theme": "Gratitude",
-  "shortMoral": "Reflect on the virtues of responsibility, gratitude, and justice, contrasting them sharply with the vices of idleness, ingratitude.",
+  "shortMoral": "Before demanding gratitude from others, make sure you have practiced it yourself.",
   "summary": "This fable introduces us to a contrast in diligence and responsibility.",
   "audioFile": "fable_393.mp3",
   "imageFile": "fable_393.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Cuckoo, the Hedge-Sparrow, and the Owl\"?",
       "choices": [
-        "Take to heart timeless warnings against the destructive power of pride, contention, and the folly of escalating trivial disputes.",
-        "Beware of superficial solutions, misplaced priorities, and imprudent planning that can, ironically, exacerbate existing problems.",
-        "Reflect on the virtues of responsibility, gratitude, and justice, contrasting them sharply with the vices of idleness, ingratitude."
+        "Do not risk a steady livelihood chasing glittering dreams on calm seas.",
+        "Never neglect old, loyal friends in hopes of winning new ones.",
+        "Before demanding gratitude from others, make sure you have practiced it yourself."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Cuckoo, the Hedge-Sparrow, and the Owl\" is: “Reflect on the virtues of responsibility, gratitude, and justice, contrasting them sharply with the vices of idleness, ingratitude.” — The moral of this fable centers on the virtues of responsibility, gratitude, and justice, contrasting them sharply with the vices of idleness, ingratitude, and hypocrisy."
+      "explanation": "The moral of \"The Cuckoo, the Hedge-Sparrow, and the Owl\" is: “Before demanding gratitude from others, make sure you have practiced it yourself.” — The moral of this fable centers on the virtues of responsibility, gratitude, and justice, contrasting them sharply with the vices of idleness, ingratitude, and hypocrisy."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Cuckoo, the Hedge-Sparrow, and the Owl\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable introduces us to a contrast in diligence and responsibility. In in family life: A student can apply this fable by embracing responsibility and showing gratitude at home."
     }
   ]

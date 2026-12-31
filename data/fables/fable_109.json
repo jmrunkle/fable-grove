@@ -3,7 +3,7 @@
   "number": 109,
   "title": "The Swallow And Other Birds",
   "theme": "Prudence",
-  "shortMoral": "Recognize virtues of prudence, foresight, and docility to wise counsel.",
+  "shortMoral": "Destroy the seeds of evil while they are small, before they grow into a snare.",
   "summary": "This fable tells the story of a wise Swallow who observed a farmer sowing flax seeds in his field.",
   "audioFile": "fable_109.mp3",
   "imageFile": "fable_109.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Swallow And Other Birds\"?",
       "choices": [
-        "Recognize virtues of prudence, foresight, and docility to wise counsel.",
-        "Guard against both the sin of greed and the perils of deception, even when directed at a deceiver.",
-        "Brilliantly exposes the vice of pride and the folly of contention."
+        "Better a humble meal in peace than a feast lived in fear.",
+        "Destroy the seeds of evil while they are small, before they grow into a snare.",
+        "He who has many friends has no true friend."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Swallow And Other Birds\" is: “Recognize virtues of prudence, foresight, and docility to wise counsel.” — The central moral of \"The Swallow And Other Birds\" underscores the virtues of prudence, foresight, and docility to wise counsel, warning against the perils of thoughtless self-indulgence and a…"
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Swallow And Other Birds\" is: “Destroy the seeds of evil while they are small, before they grow into a snare.” — The central moral of \"The Swallow And Other Birds\" underscores the virtues of prudence, foresight, and docility to wise counsel, warning against the perils of thoughtless self-indulgence and a…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Swallow And Other Birds\"?",
       "choices": [
         "Prudence — thinking ahead and weighing consequences before acting.",
         "Discernment — judging true worth instead of being fooled by appearances.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
       "answerIndex": 0,
       "explanation": "This fable tells the story of a wise Swallow who observed a farmer sowing flax seeds in his field. In family life: In family settings, students often receive warnings or advice from parents or older siblings regarding their choices and behaviors."

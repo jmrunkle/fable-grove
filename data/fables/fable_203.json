@@ -2,8 +2,8 @@
   "id": "fable_203",
   "number": 203,
   "title": "The Wolf, the She-Goat, and the Kid",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Seek the indispensable virtue of prudence and discernment, particularly in guarding against deception and malice.",
+  "theme": "Prudence",
+  "shortMoral": "Test more than a password before opening the door to danger.",
   "summary": "This fable recounts the tale of a She-Goat who, before leaving her home to forage for food, instructs her young Kid on a security measure.",
   "audioFile": "fable_203.mp3",
   "imageFile": "fable_203.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Wolf, the She-Goat, and the Kid\"?",
       "choices": [
-        "Seek the indispensable virtue of prudence and discernment, particularly in guarding against deception and malice.",
-        "Seek the virtue of gratitude and contentment, contrasting sharply with the vices of envy and ingratitude.",
-        "The deeper moral of touches upon the grave sin of idolatry, the nature of true prayer."
+        "Test more than a password before opening the door to danger.",
+        "Slow and steady wins the race.",
+        "Treachery driven by envy brings the same doom down on the traitor."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Wolf, the She-Goat, and the Kid\" is: “Seek the indispensable virtue of prudence and discernment, particularly in guarding against deception and malice.” — The core moral of this fable is the indispensable virtue of prudence and discernment, particularly in guarding against deception and malice."
+      "explanation": "The moral of \"The Wolf, the She-Goat, and the Kid\" is: “Test more than a password before opening the door to danger.” — The core moral of this fable is the indispensable virtue of prudence and discernment, particularly in guarding against deception and malice."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Wolf, the She-Goat, and the Kid\"?",
       "choices": [
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Perseverance — steady, faithful effort even when progress feels slow."
       ],
       "answerIndex": 1,
       "explanation": "This fable recounts the tale of a She-Goat who, before leaving her home to forage for food, instructs her young Kid on a security measure. In family life: Parents often establish safety rules for their children, such as not opening the door to strangers or not sharing personal in"

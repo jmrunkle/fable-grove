@@ -3,7 +3,7 @@
   "number": 259,
   "title": "The Hare and the Dog",
   "theme": "Truth & Honesty",
-  "shortMoral": "Recognize virtue of sincerity and the vice of duplicity, emphasizing the distress caused by inconsistent or unclear intentions.",
+  "shortMoral": "Be clear in your loyalty; mixing bites with kisses leaves no one trusting you.",
   "summary": "This fable recounts the perplexing encounter between a nimble Hare and a Dog.",
   "audioFile": "fable_259.mp3",
   "imageFile": "fable_259.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Hare and the Dog\"?",
       "choices": [
-        "Wisdom looks past outward show to what is genuinely good and useful.",
-        "Recognize virtue of sincerity and the vice of duplicity, emphasizing the distress caused by inconsistent or unclear intentions.",
-        "Beware the dangers of imprudence, prodigality, and the refusal to take personal responsibility."
+        "Do not begrudge others what you cannot enjoy yourself.",
+        "Much wants more and loses all; greed destroys the source of its blessings.",
+        "Be clear in your loyalty; mixing bites with kisses leaves no one trusting you."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Hare and the Dog\" is: “Recognize virtue of sincerity and the vice of duplicity, emphasizing the distress caused by inconsistent or unclear intentions.” — The moral of \"The Hare and the Dog\" underscores the virtue of sincerity and the vice of duplicity, emphasizing the distress caused by inconsistent or unclear intentions."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Hare and the Dog\" is: “Be clear in your loyalty; mixing bites with kisses leaves no one trusting you.” — The moral of \"The Hare and the Dog\" underscores the virtue of sincerity and the vice of duplicity, emphasizing the distress caused by inconsistent or unclear intentions."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Hare and the Dog\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts the perplexing encounter between a nimble Hare and a Dog.."
     }
   ]

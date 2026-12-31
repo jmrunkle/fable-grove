@@ -3,7 +3,7 @@
   "number": 135,
   "title": "The Ass Laden with Salt and Sponge",
   "theme": "Discernment",
-  "shortMoral": "Reflect on the importance of prudence, discernment.",
+  "shortMoral": "The same trick will not work in every circumstance.",
   "summary": "This fable tells of an ass whose master loads him with salt. While crossing a stream, the ass accidentally stumbles, causing the salt to dissolve in the water.",
   "audioFile": "fable_135.mp3",
   "imageFile": "fable_135.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Ass Laden with Salt and Sponge\"?",
       "choices": [
-        "Beware the dangers of pride, contempt, and the unjust abuse of power, reminding us that humility and respect are crucial.",
-        "Beware of partnerships with the powerful who twist every rule to their own gain.",
-        "Reflect on the importance of prudence, discernment."
+        "Pride in fine dress is hollow when it scorns the humble hands that made it.",
+        "A little help is worth a great deal of pity.",
+        "The same trick will not work in every circumstance."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Ass Laden with Salt and Sponge\" is: “Reflect on the importance of prudence, discernment.” — The moral of \"The Ass Laden with Salt and Sponge\" centers on the importance of prudence, discernment, and the danger of attempting to manipulate circumstances through deceit or shallow reasoning."
+      "explanation": "The moral of \"The Ass Laden with Salt and Sponge\" is: “The same trick will not work in every circumstance.” — The moral of \"The Ass Laden with Salt and Sponge\" centers on the importance of prudence, discernment, and the danger of attempting to manipulate circumstances through deceit or shallow reasoning."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Ass Laden with Salt and Sponge\"?",
       "choices": [
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
         "Discernment — judging true worth instead of being fooled by appearances.",
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Unity & Friendship — working together for the common good."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable tells of an ass whose master loads him with salt. In family life: A student might observe a sibling getting out of a chore by genuinely falling ill (like the salt dissolving)."
     }
   ]

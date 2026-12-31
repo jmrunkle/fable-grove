@@ -3,7 +3,7 @@
   "number": 100,
   "title": "The Boar and the Ass",
   "theme": "Self-Control",
-  "shortMoral": "Remember the importance of temperance, prudence, and magnanimity.",
+  "shortMoral": "True dignity does not stoop to answer every petty provocation.",
   "summary": "The fable of \"The Boar and the Ass\" recounts a forest encounter where a disrespectful Ass rudely accosts a powerful Boar.",
   "audioFile": "fable_100.mp3",
   "imageFile": "fable_100.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Boar and the Ass\"?",
       "choices": [
-        "Practicing foresight and wise deliberation helps us avoid careless traps.",
-        "Seek the profound virtue of sacrificial love, particularly parental duty, and the deep joy found in self-giving.",
-        "Remember the importance of temperance, prudence, and magnanimity."
+        "True dignity does not stoop to answer every petty provocation.",
+        "Crowds often cheer a clever imitation while booing the genuine thing.",
+        "Honesty is the best policy."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Boar and the Ass\" is: “Remember the importance of temperance, prudence, and magnanimity.” — The moral of this fable underscores the importance of temperance, prudence, and magnanimity, particularly in managing one's anger and choosing not to descend to the level of those who provoke with…"
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Boar and the Ass\" is: “True dignity does not stoop to answer every petty provocation.” — The moral of this fable underscores the importance of temperance, prudence, and magnanimity, particularly in managing one's anger and choosing not to descend to the level of those who provoke with…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Boar and the Ass\"?",
       "choices": [
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "The fable of \"The Boar and the Ass\" recounts a forest encounter where a disrespectful Ass rudely accosts a powerful Boar. In family life: In a family context, this fable encourages self-control and discernment when dealing with provocations from siblings or other family members…"
     }
   ]

@@ -3,7 +3,7 @@
   "number": 133,
   "title": "The Fowler and the Blackbird",
   "theme": "Truth & Honesty",
-  "shortMoral": "Remember the importance of prudence, truthfulness, and the grave sin of deception.",
+  "shortMoral": "Beware of sweet promises that lure you into a trap.",
   "summary": "This fable recounts the tale of a wily Fowler and a curious Blackbird. The Fowler, preparing his nets, is approached by a Blackbird who politely inquires about his activity.",
   "audioFile": "fable_133.mp3",
   "imageFile": "fable_133.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fowler and the Blackbird\"?",
       "choices": [
-        "Resonates deeply with classical and Christian virtues.",
-        "Do not trade a certain good in hand for an uncertain promise.",
-        "Remember the importance of prudence, truthfulness, and the grave sin of deception."
+        "Beware of sweet promises that lure you into a trap.",
+        "A restless heart that always wishes for another season finds peace in none.",
+        "Precious things are wasted on those who cannot see their worth."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Fowler and the Blackbird\" is: “Remember the importance of prudence, truthfulness, and the grave sin of deception.” — The moral of \"The Fowler and the Blackbird\" underscores the importance of prudence, truthfulness, and the grave sin of deception."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Fowler and the Blackbird\" is: “Beware of sweet promises that lure you into a trap.” — The moral of \"The Fowler and the Blackbird\" underscores the importance of prudence, truthfulness, and the grave sin of deception."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fowler and the Blackbird\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Unity & Friendship — working together for the common good."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable recounts the tale of a wily Fowler and a curious Blackbird. In in family life: Students can apply this fable by exercising caution when siblings or other family members make overly generous or unusual offers, especially if they…"
     }
   ]

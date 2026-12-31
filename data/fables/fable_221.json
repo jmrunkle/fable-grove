@@ -3,7 +3,7 @@
   "number": 221,
   "title": "The Cat and the Fox",
   "theme": "Discernment",
-  "shortMoral": "Resonates deeply with classical and Christian virtues.",
+  "shortMoral": "One reliable skill is worth a hundred clever tricks.",
   "summary": "This fable introduces us to two creatures, a Cat and a Fox, engaged in a conversation about their respective survival strategies in the wild.",
   "audioFile": "fable_221.mp3",
   "imageFile": "fable_221.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Cat and the Fox\"?",
       "choices": [
-        "Resonates deeply with classical and Christian virtues.",
-        "Beware of avarice, injustice, and especially uncontrolled wrath, which often lead to self-inflicted harm.",
-        "Dishonesty and flattery break trust; sincerity endures."
+        "One reliable skill is worth a hundred clever tricks.",
+        "Self-help is the best help; if you want a job done well, do it yourself.",
+        "Treachery driven by envy brings the same doom down on the traitor."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Cat and the Fox\" is: “Resonates deeply with classical and Christian virtues.” — The core moral of \"The Cat and the Fox\" resonates deeply with classical and Christian virtues, emphasizing the value of prudence, simplicity, and focused effectiveness over boastful, complex, but…"
+      "explanation": "The moral of \"The Cat and the Fox\" is: “One reliable skill is worth a hundred clever tricks.” — The core moral of \"The Cat and the Fox\" resonates deeply with classical and Christian virtues, emphasizing the value of prudence, simplicity, and focused effectiveness over boastful, complex, but…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Cat and the Fox\"?",

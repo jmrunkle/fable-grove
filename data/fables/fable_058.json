@@ -3,7 +3,7 @@
   "number": 58,
   "title": "The Peacock And The Crane",
   "theme": "Humility",
-  "shortMoral": "Recognize profound difference between vainglory and true worth, contrasting the vice of pride with the virtue of humility.",
+  "shortMoral": "Useful ability outshines vain display.",
   "summary": "This fable recounts an encounter between a vain Peacock and a humble Crane.",
   "audioFile": "fable_058.mp3",
   "imageFile": "fable_058.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Peacock And The Crane\"?",
       "choices": [
-        "Recognize profound difference between vainglory and true worth, contrasting the vice of pride with the virtue of humility.",
-        "Champions the virtue of truthfulness and condemns the vice of dishonesty and greed.",
-        "Remember the importance of prudence, temperance, and the wise stewardship of one's resources."
+        "Outside show is a poor substitute for inner worth.",
+        "Useful ability outshines vain display.",
+        "Do not begrudge others what you cannot enjoy yourself."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Peacock And The Crane\" is: “Recognize profound difference between vainglory and true worth, contrasting the vice of pride with the virtue of humility.” — This fable powerfully illustrates the profound difference between vainglory and true worth, contrasting the vice of pride with the virtue of humility."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Peacock And The Crane\" is: “Useful ability outshines vain display.” — This fable powerfully illustrates the profound difference between vainglory and true worth, contrasting the vice of pride with the virtue of humility."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Peacock And The Crane\"?",
       "choices": [
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason."
+        "Unity & Friendship — working together for the common good.",
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
       "answerIndex": 0,
       "explanation": "This fable recounts an encounter between a vain Peacock and a humble Crane. In family life: A student can apply this fable by recognizing that true value in family relationships comes from acts of service, kindness, and genuine effort…"

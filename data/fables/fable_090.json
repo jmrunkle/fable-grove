@@ -3,7 +3,7 @@
   "number": 90,
   "title": "The Old Woman and Her Maids",
   "theme": "Prudence",
-  "shortMoral": "Beware the dangers of short-sighted solutions, the futility of trying to escape responsibility through illicit means.",
+  "shortMoral": "Shortcuts taken to dodge duty often bring a harder burden than before.",
   "summary": "This fable tells the story of an old woman who employed several maids, whose daily work began promptly at the crowing of the cock each morning.",
   "audioFile": "fable_090.mp3",
   "imageFile": "fable_090.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Old Woman and Her Maids\"?",
       "choices": [
-        "Probes themes of justice, pride, and the particular suffering that can accompany a fall from power.",
-        "Beware the dangers of short-sighted solutions, the futility of trying to escape responsibility through illicit means.",
-        "Reflect on the virtues of humility and proper self-estimation, while cautioning against vanity and vainglory."
+        "Shortcuts taken to dodge duty often bring a harder burden than before.",
+        "Borrowed feathers do not make fine birds.",
+        "Those who fish for compliments often hear a humbling truth."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Old Woman and Her Maids\" is: “Beware the dangers of short-sighted solutions, the futility of trying to escape responsibility through illicit means.” — The moral of \"The Old Woman and Her Maids\" vividly illustrates the perils of short-sighted solutions, the futility of trying to escape responsibility through illicit means, and the inevitable…"
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Old Woman and Her Maids\" is: “Shortcuts taken to dodge duty often bring a harder burden than before.” — The moral of \"The Old Woman and Her Maids\" vividly illustrates the perils of short-sighted solutions, the futility of trying to escape responsibility through illicit means, and the inevitable…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Old Woman and Her Maids\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Prudence — thinking ahead and weighing consequences before acting."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable tells the story of an old woman who employed several maids, whose daily work began promptly at the crowing of the cock each morning. In in family life: A student might be assigned a daily chore, like taking out the trash, which they find inconvenient."
     }
   ]

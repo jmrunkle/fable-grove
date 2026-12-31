@@ -2,8 +2,8 @@
   "id": "fable_263",
   "number": 263,
   "title": "The Nurse and the Wolf",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Reflect on the virtues of truthfulness and prudence, and the vices of lying and rash judgment.",
+  "theme": "Discernment",
+  "shortMoral": "Believe not every idle threat spoken in haste.",
   "summary": "This fable tells the story of a hungry Wolf who overhears a Nurse trying to quiet a crying child.",
   "audioFile": "fable_263.mp3",
   "imageFile": "fable_263.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Nurse and the Wolf\"?",
       "choices": [
-        "Reflect on the virtues of prudence, the dangers of uncontrolled anger and vengeance.",
-        "Resonates deeply with core principles of classical and Christian thought.",
-        "Reflect on the virtues of truthfulness and prudence, and the vices of lying and rash judgment."
+        "Do not begrudge others what you cannot enjoy yourself.",
+        "Believe not every idle threat spoken in haste.",
+        "Losing your temper over a tiny annoyance hurts you far more than it hurts the pest."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Nurse and the Wolf\" is: “Reflect on the virtues of truthfulness and prudence, and the vices of lying and rash judgment.” — The moral of \"The Nurse and the Wolf\" delves into the virtues of truthfulness and prudence, and the vices of lying and rash judgment."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Nurse and the Wolf\" is: “Believe not every idle threat spoken in haste.” — The moral of \"The Nurse and the Wolf\" delves into the virtues of truthfulness and prudence, and the vices of lying and rash judgment."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Nurse and the Wolf\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Unity & Friendship — working together for the common good.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable tells the story of a hungry Wolf who overhears a Nurse trying to quiet a crying child. In family life: A student can apply this fable by practicing honesty and integrity in their communication within the family."
     }
   ]

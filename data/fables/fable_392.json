@@ -3,7 +3,7 @@
   "number": 392,
   "title": "The Emigrant Mice",
   "theme": "Prudence",
-  "shortMoral": "Practicing foresight and wise deliberation helps us avoid careless traps.",
+  "shortMoral": "Do not abandon familiar challenges rashly for unknown places that hold new dangers of their own.",
   "summary": "This fable tells the story of a young Mouse who grows weary of the constant threat of cats and traps in her current home.",
   "audioFile": "fable_392.mp3",
   "imageFile": "fable_392.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Emigrant Mice\"?",
       "choices": [
-        "Reflect on the profound contemplation of mortality and the preparation for our inevitable end.",
-        "Recognize destructive nature of irrational fear and anxiety, and the lack of prudence and fortitude in the face of perceived.",
-        "Practicing foresight and wise deliberation helps us avoid careless traps."
+        "People readily condemn in others the very things they excuse in themselves.",
+        "Do not abandon familiar challenges rashly for unknown places that hold new dangers of their own.",
+        "Boasting of your strength will not save you from a skillful foe."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Emigrant Mice\" is: “Practicing foresight and wise deliberation helps us avoid careless traps.” — The core moral of \"The Emigrant Mice\" is a cautionary tale against rashly abandoning known difficulties for unknown alternatives, as the perceived solution may introduce greater and more intractable…"
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Emigrant Mice\" is: “Do not abandon familiar challenges rashly for unknown places that hold new dangers of their own.” — The core moral of \"The Emigrant Mice\" is a cautionary tale against rashly abandoning known difficulties for unknown alternatives, as the perceived solution may introduce greater and more intractable…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Emigrant Mice\"?",
       "choices": [
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
         "Prudence — thinking ahead and weighing consequences before acting.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable tells the story of a young Mouse who grows weary of the constant threat of cats and traps in her current home. In family life: A student might feel frustrated with their family's rules, chores, or perceived lack of freedom, dreaming of a life entirely independent or wi"
     }
   ]

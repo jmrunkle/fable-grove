@@ -3,7 +3,7 @@
   "number": 361,
   "title": "Plutus",
   "theme": "Contentment",
-  "shortMoral": "Challenges our natural human desire for justice, particularly regarding the distribution of earthly goods.",
+  "shortMoral": "Earthly riches do not follow virtue, so never measure goodness by wealth.",
   "summary": "This fable introduces Plutus, the Greek god of wealth, who is confronted by a man complaining that wealth seldom finds its way to individuals of integrity and virtue.",
   "audioFile": "fable_361.mp3",
   "imageFile": "fable_361.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Plutus\"?",
       "choices": [
-        "Beware of seeking immediate, ill-considered comfort or solutions, which can lead to unforeseen losses and entrapment.",
-        "Take heed of prudence, temperance, and the singularity of purpose, warning against the pitfalls of greed and divided attention.",
-        "Challenges our natural human desire for justice, particularly regarding the distribution of earthly goods."
+        "Hard work may look heavy, yet idle pampering often leads to a worse fate.",
+        "Earthly riches do not follow virtue, so never measure goodness by wealth.",
+        "True greatness stays calm and ignores the yapping of petty critics."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"Plutus\" is: “Challenges our natural human desire for justice, particularly regarding the distribution of earthly goods.” — The moral of \"Plutus\" challenges our natural human desire for justice, particularly regarding the distribution of earthly goods, and reminds us that material wealth is often disconnected from virtue."
+      "answerIndex": 1,
+      "explanation": "The moral of \"Plutus\" is: “Earthly riches do not follow virtue, so never measure goodness by wealth.” — The moral of \"Plutus\" challenges our natural human desire for justice, particularly regarding the distribution of earthly goods, and reminds us that material wealth is often disconnected from virtue."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Plutus\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
         "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable introduces Plutus, the Greek god of wealth, who is confronted by a man complaining that wealth seldom finds its way to individuals of integrity and virtue. In family life: In family life, this fable teaches us to cultivate a healthy detachment from material possessions"
     }
   ]

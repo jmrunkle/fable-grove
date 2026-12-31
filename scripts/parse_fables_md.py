@@ -87,35 +87,22 @@ THEME_KEYWORDS: dict[str, list[str]] = {
     ],
 }
 
-CLASSIC_MORALS: dict[int, tuple[str, str]] = {
-    1: ("Prudence", "Look before you leap."),
-    2: ("Gratitude", "Be grateful for your own gifts instead of envying what others have."),
-    3: ("Justice", "Beware of partnerships with the powerful who twist every rule to their own gain."),
-    4: ("Discernment", "What we value most is often less useful than what we despise."),
-    5: ("Discernment", "What is precious to one may hold no real value to another."),
-    6: ("Justice", "A tyrant can always invent an excuse to harm the innocent."),
-    7: ("Gratitude", "Do not envy others’ gifts while ignoring your own unique blessings."),
-    8: ("Prudence", "Once deceived, do not trust a danger merely because it wears a new disguise."),
-    9: ("Contentment", "Grasp at a shadow and you may lose what you already hold."),
-    10: ("Humility", "Quiet, diligent labor outlasts empty boasting."),
-    11: ("Discernment", "Nothing escapes the watchful eye of one who truly cares."),
-    12: ("Humility", "Pride and foolish ambition to seem greater than we are end in ruin."),
-    13: ("Prudence", "Do not trade a certain good in hand for an uncertain promise."),
-    14: ("Unity & Friendship", "Every member of a community depends on the others for the common good."),
-    15: ("Prudence", "Choose protectors carefully, lest you invite a worse tyrant than the one you feared."),
-    16: ("Contentment", "A small, safe blessing is better than dangerous wealth."),
-    25: ("Prudence", "A calm plan succeeds where brute force fails."),
-    31: ("Self-Control", "Gentle persuasion wins where harsh force only hardens resistance."),
-    32: ("Justice", "No kindness, however small, is ever truly wasted."),
-    34: ("Truth & Honesty", "Flattery is sweet to hear, yet costly to believe."),
-    39: ("Perseverance", "Little by little, steady effort accomplishes what seems impossible."),
-    51: ("Humility", "Aiming higher than your nature fits can lead to a hard fall."),
-    66: ("Truth & Honesty", "False alarms destroy trust when real danger finally arrives."),
-    115: ("Truth & Honesty", "A liar will not be believed, even when he speaks the truth."),
-    117: ("Contentment", "Better a humble meal in peace than a feast lived in fear."),
-    120: ("Humility", "It is easy to despise what you cannot get."),
-    136: ("Perseverance", "Slow and steady wins the race."),
-}
+CANONICAL_MORALS_PATH = Path(__file__).resolve().parent.parent / "data" / "canonical_morals.json"
+
+
+def load_canonical_morals(path: Path | None = None) -> dict[int, tuple[str, str]]:
+    """Load the curated canonical (theme, shortMoral) map from data/canonical_morals.json."""
+    target = path or CANONICAL_MORALS_PATH
+    if not target.exists():
+        return {}
+    raw = json.loads(target.read_text(encoding="utf-8"))
+    morals: dict[int, tuple[str, str]] = {}
+    for key, value in raw.items():
+        morals[int(key)] = (str(value["theme"]).strip(), str(value["shortMoral"]).strip())
+    return morals
+
+
+CLASSIC_MORALS: dict[int, tuple[str, str]] = load_canonical_morals()
 
 SHOWCASE_QUIZZES: dict[int, list[dict[str, Any]]] = {
     1: [
@@ -544,15 +531,15 @@ def classify_theme(number: int, moral_text: str, understanding_text: str) -> str
 
 
 def distill_short_moral(number: int, title: str, theme: str, explicit_short_moral: str, moral_text: str) -> str:
-    # Priority 1: Explicit short `## The Moral` section
+    # Priority 1: Curated canonical proverb map (data/canonical_morals.json)
+    if number in CLASSIC_MORALS:
+        return CLASSIC_MORALS[number][1]
+
+    # Priority 2: Explicit short `## The Moral` section
     if explicit_short_moral:
         candidate = clean_short_sentence(explicit_short_moral.split("\n\n")[0], max_len=135)
         if candidate and not title_in_text(title, candidate):
             return candidate
-
-    # Priority 2: Curated classic proverb map
-    if number in CLASSIC_MORALS:
-        return CLASSIC_MORALS[number][1]
 
     # Priority 3: Cleanly distilled 1-sentence maxim from `## The Moral of this Fable`
     if moral_text:
@@ -880,14 +867,39 @@ def parse_fable_file(path: Path, seq: int, audio_numbers: set[int]) -> dict[str,
     return shard
 
 
+BROKEN_MORAL_PREFIX_RE = re.compile(
+    r"^(?:The\s+(?:enduring|profound|deeper|central|core)\s+moral\s+of"
+    r"|Resonates\s+deeply"
+    r"|Serves\s+as\s+a"
+    r"|About\s+the\s+"
+    r"|About\s+gratitude"
+    r"|Guard\s+against\s+the\s+virtues"
+    r"|Particularly\s+with\s+)",
+    re.IGNORECASE,
+)
+
+
 def validate_shard(shard: dict[str, Any]) -> list[str]:
     issues: list[str] = []
     fid = shard.get("id", "?")
     for field in ("title", "theme", "shortMoral", "story", "exposition", "imageFile"):
         if not str(shard.get(field, "")).strip():
             issues.append(f"{fid}: missing {field}")
-    if title_in_text(shard.get("title", ""), shard.get("shortMoral", "")):
-        issues.append(f"{fid}: shortMoral leaks title '{shard['title']}' -> '{shard['shortMoral']}'")
+    theme = str(shard.get("theme", "")).strip()
+    if theme and theme not in THEME_KEYWORDS:
+        issues.append(f"{fid}: invalid theme '{theme}'")
+    short_moral = str(shard.get("shortMoral", "")).strip()
+    if short_moral:
+        if not (15 <= len(short_moral) <= 145):
+            issues.append(f"{fid}: shortMoral length {len(short_moral)} out of range [15, 145]: '{short_moral}'")
+        if not short_moral.endswith((".", "!", "?")):
+            issues.append(f"{fid}: shortMoral missing terminal punctuation: '{short_moral}'")
+        if BROKEN_MORAL_PREFIX_RE.search(short_moral):
+            issues.append(f"{fid}: shortMoral has broken fragment prefix: '{short_moral}'")
+        if "…" in short_moral or "..." in short_moral:
+            issues.append(f"{fid}: shortMoral contains ellipsis/truncation: '{short_moral}'")
+    if title_in_text(shard.get("title", ""), short_moral):
+        issues.append(f"{fid}: shortMoral leaks title '{shard['title']}' -> '{short_moral}'")
     quiz = shard.get("quiz", [])
     if not isinstance(quiz, list) or len(quiz) < 2:
         issues.append(f"{fid}: expected >=2 quiz questions, got {len(quiz)}")
@@ -895,8 +907,11 @@ def validate_shard(shard: dict[str, Any]) -> list[str]:
         q0 = quiz[0]
         if q0.get("isMoralQuestion") is not True:
             issues.append(f"{fid}: Q1 missing isMoralQuestion=True")
-        elif q0.get("choices", [None])[q0.get("answerIndex", 0)] != shard.get("shortMoral"):
+        elif q0.get("choices", [None])[q0.get("answerIndex", 0)] != short_moral:
             issues.append(f"{fid}: Q1 correct choice does not match canonical shortMoral")
+        q0_choices = q0.get("choices", [])
+        if len({normalize_moral_key(c) for c in q0_choices}) != len(q0_choices):
+            issues.append(f"{fid}: Q1 has duplicate normalized choices")
         for i, q in enumerate(quiz):
             choices = q.get("choices", [])
             ans = q.get("answerIndex")
@@ -910,6 +925,53 @@ def validate_shard(shard: dict[str, Any]) -> list[str]:
     return issues
 
 
+def validate_corpus(shards: list[dict[str, Any]]) -> list[str]:
+    issues: list[str] = []
+    seen: dict[str, tuple[str, str]] = {}
+    items: list[tuple[str, str, str]] = []
+    for shard in shards:
+        fid = str(shard.get("id", "?"))
+        moral = str(shard.get("shortMoral", "")).strip()
+        norm = normalize_moral_key(moral)
+        if not norm:
+            continue
+        if norm in seen:
+            prev_id, prev_moral = seen[norm]
+            issues.append(f"duplicate shortMoral between {prev_id} ('{prev_moral}') and {fid} ('{moral}')")
+        else:
+            seen[norm] = (fid, moral)
+            items.append((fid, norm, moral))
+
+    for i in range(len(items)):
+        fid_a, norm_a, moral_a = items[i]
+        for j in range(i + 1, len(items)):
+            fid_b, norm_b, moral_b = items[j]
+            if norm_a in norm_b or norm_b in norm_a:
+                issues.append(
+                    f"substring collision between {fid_a} ('{moral_a}') and {fid_b} ('{moral_b}')"
+                )
+    return issues
+
+
+def load_existing_shards(output_dir: Path, limit: int | None = None) -> list[dict[str, Any]]:
+    shard_files = sorted(
+        (p for p in output_dir.glob("fable_*.json") if re.match(r"^fable_\d+\.json$", p.name)),
+        key=lambda p: parse_filename_number(p, 999999),
+    )
+    if limit is not None:
+        shard_files = shard_files[:limit]
+    shards: list[dict[str, Any]] = []
+    for path in shard_files:
+        shard = json.loads(path.read_text(encoding="utf-8"))
+        number = int(shard["number"])
+        if number in CLASSIC_MORALS:
+            theme, short_moral = CLASSIC_MORALS[number]
+            shard["theme"] = theme
+            shard["shortMoral"] = short_moral
+        shards.append(shard)
+    return shards
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Parse Aesop's Fables Markdown expositions into JSON shards.")
     parser.add_argument("--input", type=Path, default=Path(r"C:\Users\jmrun\Downloads\Expositions"), help="Folder of Markdown files")
@@ -917,28 +979,41 @@ def main() -> int:
     parser.add_argument("--audio-dir", type=Path, default=None, help="Optional folder of compressed MP3s to mark hasAudio")
     parser.add_argument("--limit", type=int, default=None, help="Optional limit on number of files to import")
     parser.add_argument("--preserve-quizzes", action="store_true", help="Preserve existing quiz arrays when regenerating shards")
+    parser.add_argument("--update-shards", action="store_true", help="Refresh existing JSON shards in --output using data/canonical_morals.json without reading --input")
     args = parser.parse_args()
 
-    if not args.input.exists():
-        print(f"ERROR: Input directory not found: {args.input}", file=sys.stderr)
-        return 1
+    audio_numbers: set[int] = set()
+    if args.update_shards:
+        if not args.output.exists():
+            print(f"ERROR: Output directory not found: {args.output}", file=sys.stderr)
+            return 1
+        shards = load_existing_shards(args.output, args.limit)
+        if not shards:
+            print(f"ERROR: No fable_*.json shards found in {args.output}", file=sys.stderr)
+            return 1
+        action_label = "Updated"
+    else:
+        if not args.input.exists():
+            print(f"ERROR: Input directory not found: {args.input}", file=sys.stderr)
+            return 1
 
-    md_files = sorted(args.input.glob("*.md"), key=lambda p: (parse_filename_number(p, 999999), p.name.lower()))
-    if args.limit is not None:
-        md_files = md_files[: args.limit]
+        md_files = sorted(args.input.glob("*.md"), key=lambda p: (parse_filename_number(p, 999999), p.name.lower()))
+        if args.limit is not None:
+            md_files = md_files[: args.limit]
 
-    if not md_files:
-        print(f"ERROR: No .md files found in {args.input}", file=sys.stderr)
-        return 1
+        if not md_files:
+            print(f"ERROR: No .md files found in {args.input}", file=sys.stderr)
+            return 1
 
-    args.output.mkdir(parents=True, exist_ok=True)
-    audio_numbers = find_audio_numbers(args.audio_dir)
+        args.output.mkdir(parents=True, exist_ok=True)
+        audio_numbers = find_audio_numbers(args.audio_dir)
 
-    # Pass 1: parse all Markdown files so Pass 2 can sample real distractor morals across the corpus
-    shards: list[dict[str, Any]] = [
-        parse_fable_file(md_path, seq, audio_numbers)
-        for seq, md_path in enumerate(md_files, start=1)
-    ]
+        # Pass 1: parse all Markdown files so Pass 2 can sample real distractor morals across the corpus
+        shards = [
+            parse_fable_file(md_path, seq, audio_numbers)
+            for seq, md_path in enumerate(md_files, start=1)
+        ]
+        action_label = "Imported"
 
     index_entries: list[dict[str, Any]] = []
     all_issues: list[str] = []
@@ -980,10 +1055,12 @@ def main() -> int:
             "file": f"data/fables/{shard['id']}.json",
         })
 
+    all_issues.extend(validate_corpus(shards))
+
     index_path = args.output / "index.json"
     index_path.write_text(json.dumps(index_entries, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    print(f"Imported {len(index_entries)} fables -> {args.output}")
+    print(f"{action_label} {len(index_entries)} fables -> {args.output}")
     if audio_numbers:
         with_audio = sum(1 for e in index_entries if e["hasAudio"])
         print(f"Audio matched: {with_audio} / {len(index_entries)} fables (from {len(audio_numbers)} MP3 files)")

@@ -2,8 +2,8 @@
   "id": "fable_244",
   "number": 244,
   "title": "The Hare Afraid of His Ears",
-  "theme": "Perseverance",
-  "shortMoral": "Recognize destructive nature of irrational fear and anxiety, and the lack of prudence and fortitude in the face of perceived.",
+  "theme": "Self-Control",
+  "shortMoral": "Anxious fear turns even harmless shadows into reasons to panic.",
   "summary": "This fable recounts the story of a Lion, who, after being injured by a Goat's horns, makes a furious decree to banish all horned animals from his kingdom on pain of death.",
   "audioFile": "fable_244.mp3",
   "imageFile": "fable_244.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Hare Afraid of His Ears\"?",
       "choices": [
-        "Recognize virtues of prudence, foresight, and the wisdom of embracing a temporary, diminishing burden for long-term benefit.",
-        "The Herdsman's actions in offer a rich opportunity for moral reflection through the lenses of Catholic theology and philosophy:.",
-        "Recognize destructive nature of irrational fear and anxiety, and the lack of prudence and fortitude in the face of perceived."
+        "Anxious fear turns even harmless shadows into reasons to panic.",
+        "People readily condemn in others the very things they excuse in themselves.",
+        "Honesty is the best policy."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Hare Afraid of His Ears\" is: “Recognize destructive nature of irrational fear and anxiety, and the lack of prudence and fortitude in the face of perceived.” — The moral of \"The Hare Afraid of His Ears\" powerfully illustrates the destructive nature of irrational fear and anxiety, and the lack of prudence and fortitude in the face of perceived, rather than…"
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Hare Afraid of His Ears\" is: “Anxious fear turns even harmless shadows into reasons to panic.” — The moral of \"The Hare Afraid of His Ears\" powerfully illustrates the destructive nature of irrational fear and anxiety, and the lack of prudence and fortitude in the face of perceived, rather than…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Hare Afraid of His Ears\"?",
       "choices": [
+        "Discernment — judging true worth instead of being fooled by appearances.",
         "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Perseverance — steady, faithful effort even when progress feels slow.",
         "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable recounts the story of a Lion, who, after being injured by a Goat's horns, makes a furious decree to banish all horned animals from his kingdom on pain of death. In family life: A student might apply this fable if they make a small mistake (e.g., accidentally spill some"
     }
   ]

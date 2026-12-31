@@ -3,7 +3,7 @@
   "number": 180,
   "title": "The Ass Carrying an Idol",
   "theme": "Humility",
-  "shortMoral": "Reflect on the dangers of pride and vainglory, urging us towards humility and an honest assessment of our own worth and role.",
+  "shortMoral": "Do not take credit for honors meant for the office or burden you carry.",
   "summary": "This fable tells the story of an Ass tasked with carrying a newly sculpted Idol from its maker to the temple.",
   "audioFile": "fable_180.mp3",
   "imageFile": "fable_180.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Ass Carrying an Idol\"?",
       "choices": [
-        "Dishonesty and flattery break trust; sincerity endures.",
-        "Reflect on the dangers of pride and vainglory, urging us towards humility and an honest assessment of our own worth and role.",
-        "About gratitude, justice, and recognizing the diverse and interdependent roles within a community."
+        "Do not take credit for honors meant for the office or burden you carry.",
+        "Coarse habits can blind us to the finer goods right within our reach.",
+        "Distrust self-serving advice from those who want you to share their misfortune."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Ass Carrying an Idol\" is: “Reflect on the dangers of pride and vainglory, urging us towards humility and an honest assessment of our own worth and role.” — The moral of \"The Ass Carrying an Idol\" profoundly speaks to the dangers of pride and vainglory, urging us towards humility and an honest assessment of our own worth and role."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Ass Carrying an Idol\" is: “Do not take credit for honors meant for the office or burden you carry.” — The moral of \"The Ass Carrying an Idol\" profoundly speaks to the dangers of pride and vainglory, urging us towards humility and an honest assessment of our own worth and role."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Ass Carrying an Idol\"?",
       "choices": [
         "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable tells the story of an Ass tasked with carrying a newly sculpted Idol from its maker to the temple. In family life: A student might be tasked with helping a younger sibling with a school project, which then receives high praise from parents or teachers."
     }
   ]

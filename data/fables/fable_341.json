@@ -2,8 +2,8 @@
   "id": "fable_341",
   "number": 341,
   "title": "The Spider and the Silkworm",
-  "theme": "Humility",
-  "shortMoral": "Beware the dangers of pride and vainglory, contrasting them with the quiet dignity of humble, purposeful labor.",
+  "theme": "Perseverance",
+  "shortMoral": "Vain work built for boastful fame vanishes, while humble, useful labor endures.",
   "summary": "This fable introduces us to two creatures, a busy Spider and an industrious Silkworm, each engaged in their unique form of labor.",
   "audioFile": "fable_341.mp3",
   "imageFile": "fable_341.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Spider and the Silkworm\"?",
       "choices": [
-        "Beware the dangers of pride and vainglory, contrasting them with the quiet dignity of humble, purposeful labor.",
-        "Resonates deeply with classical and Christian virtues.",
-        "True strength protects what is right instead of twisting excuses for gain."
+        "Hypocrites preach sacrifice to everyone while hiding their own secret hoard.",
+        "Quality matters more than quantity.",
+        "Vain work built for boastful fame vanishes, while humble, useful labor endures."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Spider and the Silkworm\" is: “Beware the dangers of pride and vainglory, contrasting them with the quiet dignity of humble, purposeful labor.” — The moral of \"The Spider and the Silkworm\" underscores the dangers of pride and vainglory, contrasting them with the quiet dignity of humble, purposeful labor."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Spider and the Silkworm\" is: “Vain work built for boastful fame vanishes, while humble, useful labor endures.” — The moral of \"The Spider and the Silkworm\" underscores the dangers of pride and vainglory, contrasting them with the quiet dignity of humble, purposeful labor."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Spider and the Silkworm\"?",
       "choices": [
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable introduces us to two creatures, a busy Spider and an industrious Silkworm, each engaged in their unique form of labor. In family life: A student can apply this fable by reflecting on how they contribute to household chores or family harmony."
     }
   ]

@@ -2,7 +2,7 @@
   "id": "fable_010",
   "number": 10,
   "title": "The Ant And The Fly",
-  "theme": "Humility",
+  "theme": "Perseverance",
   "shortMoral": "Quiet, diligent labor outlasts empty boasting.",
   "summary": "This fable recounts a dispute between an Ant and a Fly, each boasting of its own merits.",
   "audioFile": "fable_010.mp3",
@@ -22,8 +22,8 @@
       "question": "What is the main moral of \"The Ant And The Fly\"?",
       "choices": [
         "Quiet, diligent labor outlasts empty boasting.",
-        "Reflect on the profound contemplation of mortality and the preparation for our inevitable end.",
-        "Guard against hypocrisy and highlights the nature of true virtue."
+        "Know your size before lecturing the mighty as if you were their equal.",
+        "Clever loopholes cannot excuse breaking a solemn promise."
       ],
       "answerIndex": 0,
       "explanation": "The moral of \"The Ant And The Fly\" is: “Quiet, diligent labor outlasts empty boasting.” — The core moral of \"The Ant and the Fly\" emphasizes the virtues of humility, diligence, and prudence over the vices of pride, sloth, and imprudence."
@@ -31,11 +31,11 @@
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Ant And The Fly\"?",
       "choices": [
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Unity & Friendship — working together for the common good.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Perseverance — steady, faithful effort even when progress feels slow."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts a dispute between an Ant and a Fly, each boasting of its own merits. In family life: A student can apply this fable by embracing a spirit of diligent contribution rather than seeking superficial praise."
     }
   ]

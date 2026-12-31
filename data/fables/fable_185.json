@@ -3,7 +3,7 @@
   "number": 185,
   "title": "The Deer and the Lion",
   "theme": "Prudence",
-  "shortMoral": "Beware the dangers of making hasty decisions driven by fear.",
+  "shortMoral": "Out of the frying pan into the fire; fleeing one danger rashly can land you in a worse one.",
   "summary": "This fable recounts the tragic tale of a Deer desperately fleeing from the pursuit of hounds and men.",
   "audioFile": "fable_185.mp3",
   "imageFile": "fable_185.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Deer and the Lion\"?",
       "choices": [
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
-        "Beware the dangers of making hasty decisions driven by fear.",
-        "Recognize interconnectedness of actions and consequences, particularly concerning justice, charity."
+        "Out of the frying pan into the fire; fleeing one danger rashly can land you in a worse one.",
+        "Choose leaders for wisdom and strength, not for fine plumage.",
+        "Solemn silence can look like wisdom until empty speech gives it away."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Deer and the Lion\" is: “Beware the dangers of making hasty decisions driven by fear.” — The moral of \"The Deer and the Lion\" powerfully illustrates the dangers of making hasty decisions driven by fear, which can lead one from a perceived lesser evil into a much greater and more…"
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Deer and the Lion\" is: “Out of the frying pan into the fire; fleeing one danger rashly can land you in a worse one.” — The moral of \"The Deer and the Lion\" powerfully illustrates the dangers of making hasty decisions driven by fear, which can lead one from a perceived lesser evil into a much greater and more…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Deer and the Lion\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
         "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "This fable recounts the tragic tale of a Deer desperately fleeing from the pursuit of hounds and men. In family life: Imagine a student who accidentally breaks a family heirloom."
     }
   ]

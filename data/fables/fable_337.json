@@ -2,8 +2,8 @@
   "id": "fable_337",
   "number": 337,
   "title": "The Dog and the Crocodile",
-  "theme": "Discernment",
-  "shortMoral": "Wisdom looks past outward show to what is genuinely good and useful.",
+  "theme": "Prudence",
+  "shortMoral": "Never linger to chat with dangerous company.",
   "summary": "This fable recounts the tale of a dog running along the treacherous banks of the Nile River.",
   "audioFile": "fable_337.mp3",
   "imageFile": "fable_337.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Dog and the Crocodile\"?",
       "choices": [
-        "Beware the dangers of two principal vices: intemperate desire, specifically gluttony, and the subsequent sin of vainglory or lying.",
-        "Reflect on the nature of true companionship versus superficial relationships.",
-        "Wisdom looks past outward show to what is genuinely good and useful."
+        "Greed can trap you where moderation would have kept you free.",
+        "Do not envy a guardian's reward without counting the protection they provide.",
+        "Never linger to chat with dangerous company."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Dog and the Crocodile\" is: “Wisdom looks past outward show to what is genuinely good and useful.” — The core moral of \"The Dog and the Crocodile\" is the profound importance of prudence and discernment in choosing our companions and safeguarding ourselves from corrupting influences."
+      "explanation": "The moral of \"The Dog and the Crocodile\" is: “Never linger to chat with dangerous company.” — The core moral of \"The Dog and the Crocodile\" is the profound importance of prudence and discernment in choosing our companions and safeguarding ourselves from corrupting influences."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Dog and the Crocodile\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Perseverance — steady, faithful effort even when progress feels slow."
       ],
       "answerIndex": 0,
       "explanation": "This fable recounts the tale of a dog running along the treacherous banks of the Nile River. In family life: A student can apply this fable by carefully choosing their friends and associates."

@@ -3,7 +3,7 @@
   "number": 122,
   "title": "The Thrush and the Swallow",
   "theme": "Unity & Friendship",
-  "shortMoral": "Recognize virtue of prudence and the need for discernment in choosing one's companions.",
+  "shortMoral": "Beware of fair-weather friends who vanish when hard seasons come.",
   "summary": "This fable introduces a young Thrush who forms a quick friendship with a Swallow in a pleasant orchard environment.",
   "audioFile": "fable_122.mp3",
   "imageFile": "fable_122.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Thrush and the Swallow\"?",
       "choices": [
-        "Recognize virtue of prudence and the need for discernment in choosing one's companions.",
-        "Particularly with a goose characterized as \"affected, empty, vain,\" strongly condemns pride, pretense, and the lack of humility.",
-        "Recognize destructive nature of irrational fear and anxiety, and the lack of prudence and fortitude in the face of perceived."
+        "In shared wrongdoing, the slow and weak often pay while the nimble escape.",
+        "Never trust a hungry predator who offers to carry you to safety.",
+        "Beware of fair-weather friends who vanish when hard seasons come."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Thrush and the Swallow\" is: “Recognize virtue of prudence and the need for discernment in choosing one's companions.” — The moral of \"The Thrush and the Swallow\" underscores the virtue of prudence and the need for discernment in choosing one's companions, warning against the illusion of fair-weather friendships."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Thrush and the Swallow\" is: “Beware of fair-weather friends who vanish when hard seasons come.” — The moral of \"The Thrush and the Swallow\" underscores the virtue of prudence and the need for discernment in choosing one's companions, warning against the illusion of fair-weather friendships."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Thrush and the Swallow\"?",
       "choices": [
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Unity & Friendship — working together for the common good."
+        "Unity & Friendship — working together for the common good.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "This fable introduces a young Thrush who forms a quick friendship with a Swallow in a pleasant orchard environment. In family life: A student can apply this fable by discerning friendships among peers."
     }
   ]

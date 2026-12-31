@@ -3,7 +3,7 @@
   "number": 62,
   "title": "The Ass, the Lion, and the Cock",
   "theme": "Humility",
-  "shortMoral": "Recognize several profound moral and theological truths.",
+  "shortMoral": "False confidence born of mistaking another's strength for your own leads to ruin.",
   "summary": "This fable tells the story of an Ass and a Cock, peacefully grazing in a meadow, when they are suddenly confronted by a fierce Lion.",
   "audioFile": "fable_062.mp3",
   "imageFile": "fable_062.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Ass, the Lion, and the Cock\"?",
       "choices": [
-        "Recognize several profound moral and theological truths.",
-        "Recognize virtues of industry and justice, while condemning sloth and theft.",
-        "Remember the importance of industry, prudence, and responsibility in securing one's well-being and contributing to the common good."
+        "False confidence born of mistaking another's strength for your own leads to ruin.",
+        "Never trust someone who blows hot and cold with the same breath.",
+        "A wise choice may look heavy at first, yet grow lighter with every mile."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Ass, the Lion, and the Cock\" is: “Recognize several profound moral and theological truths.” — This fable powerfully illustrates several profound moral and theological truths, warning against the dangers of pride and ignorance while advocating for humility and prudence."
+      "explanation": "The moral of \"The Ass, the Lion, and the Cock\" is: “False confidence born of mistaking another's strength for your own leads to ruin.” — This fable powerfully illustrates several profound moral and theological truths, warning against the dangers of pride and ignorance while advocating for humility and prudence."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Ass, the Lion, and the Cock\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
       "answerIndex": 1,
       "explanation": "This fable tells the story of an Ass and a Cock, peacefully grazing in a meadow, when they are suddenly confronted by a fierce Lion. In family life: A student might observe an older sibling getting out of a chore because a parent intervened or handled it themselves due to time co"

@@ -3,7 +3,7 @@
   "number": 208,
   "title": "The Raven and the Serpent",
   "theme": "Justice",
-  "shortMoral": "True strength protects what is right instead of twisting excuses for gain.",
+  "shortMoral": "Preying carelessly on another can turn the hunter into the victim.",
   "summary": "This fable recounts the encounter between a hungry Raven and a Snake basking in the sun.",
   "audioFile": "fable_208.mp3",
   "imageFile": "fable_208.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Raven and the Serpent\"?",
       "choices": [
-        "True strength protects what is right instead of twisting excuses for gain.",
-        "The virtues of humility and interdependence.",
-        "Diligence and patience succeed where overconfidence or laziness fail."
+        "Preying carelessly on another can turn the hunter into the victim.",
+        "Even the mighty have small weaknesses; knowing we share human frailty brings peace.",
+        "Lying and blaming others only double the guilt of a wrong deed."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Raven and the Serpent\" is: “True strength protects what is right instead of twisting excuses for gain.” — The moral of \"The Raven and the Serpent\" profoundly underscores the principle that satisfying one's desires at the expense of another's welfare is a grave injustice that often leads to severe and…"
+      "explanation": "The moral of \"The Raven and the Serpent\" is: “Preying carelessly on another can turn the hunter into the victim.” — The moral of \"The Raven and the Serpent\" profoundly underscores the principle that satisfying one's desires at the expense of another's welfare is a grave injustice that often leads to severe and…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Raven and the Serpent\"?",
       "choices": [
         "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
       "answerIndex": 0,
       "explanation": "This fable recounts the encounter between a hungry Raven and a Snake basking in the sun. In in family life: A student might apply this fable by considering the common resources and needs within their household."

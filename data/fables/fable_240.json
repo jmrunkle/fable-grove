@@ -2,8 +2,8 @@
   "id": "fable_240",
   "number": 240,
   "title": "The Thief and the Dog",
-  "theme": "Prudence",
-  "shortMoral": "Take heed of integrity, vigilance, and the steadfast adherence to duty, even in the face of temptation.",
+  "theme": "Truth & Honesty",
+  "shortMoral": "A sudden bribe from a stranger is proof enough to double your guard.",
   "summary": "\"The Thief and the Dog\" tells the story of a cunning thief attempting to rob a house, only to be thwarted by a vigilant dog guarding the premises.",
   "audioFile": "fable_240.mp3",
   "imageFile": "fable_240.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Thief and the Dog\"?",
       "choices": [
-        "Seek the profound importance of choosing one's companions wisely, for our associations significantly impact our reputation, safety.",
-        "Take heed of integrity, vigilance, and the steadfast adherence to duty, even in the face of temptation.",
-        "True strength protects what is right instead of twisting excuses for gain."
+        "Conceit blinds us to our own flaws while making us quick to judge everyone else.",
+        "Those who are mistreated see little reason to fight for the master who oppresses them.",
+        "A sudden bribe from a stranger is proof enough to double your guard."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Thief and the Dog\" is: “Take heed of integrity, vigilance, and the steadfast adherence to duty, even in the face of temptation.” — The moral of \"The Thief and the Dog\" is a profound lesson in integrity, vigilance, and the steadfast adherence to duty, even in the face of temptation."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Thief and the Dog\" is: “A sudden bribe from a stranger is proof enough to double your guard.” — The moral of \"The Thief and the Dog\" is a profound lesson in integrity, vigilance, and the steadfast adherence to duty, even in the face of temptation."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Thief and the Dog\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Unity & Friendship — working together for the common good."
       ],
       "answerIndex": 0,
       "explanation": "\"The Thief and the Dog\" tells the story of a cunning thief attempting to rob a house, only to be thwarted by a vigilant dog guarding the premises. In in family life: Imagine a sibling asking you to cover for them after they've broken a family rule, perhaps by offering you a favor"

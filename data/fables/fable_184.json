@@ -2,8 +2,8 @@
   "id": "fable_184",
   "number": 184,
   "title": "The Ass’s Shadow",
-  "theme": "Justice",
-  "shortMoral": "Guard against the Driver's avarice and lack of charity.",
+  "theme": "Contentment",
+  "shortMoral": "Foolish quarrels over a shadow often cost you the substance.",
   "summary": "This fable recounts a simple but pointed incident on a hot, sunny day. A man, enduring the oppressive heat, hires an Ass and its Driver to transport merchandise across a sandy plain.",
   "audioFile": "fable_184.mp3",
   "imageFile": "fable_184.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Ass’s Shadow\"?",
       "choices": [
-        "Guard against the Driver's avarice and lack of charity.",
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
-        "Recognize virtues of prudence, humility, and the respect for the labor and property of others."
+        "Foolish quarrels over a shadow often cost you the substance.",
+        "Prejudice trying to scrub away nature only causes needless harm.",
+        "True brilliance endures the light of day, while false show shines only in the dark."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Ass’s Shadow\" is: “Guard against the Driver's avarice and lack of charity.” — The moral of \"The Ass’s Shadow\" strongly condemns the Driver's avarice and lack of charity, illustrating the injustice of exploiting incidental circumstances for personal gain."
+      "explanation": "The moral of \"The Ass’s Shadow\" is: “Foolish quarrels over a shadow often cost you the substance.” — The moral of \"The Ass’s Shadow\" strongly condemns the Driver's avarice and lack of charity, illustrating the injustice of exploiting incidental circumstances for personal gain."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Ass’s Shadow\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Unity & Friendship — working together for the common good.",
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable recounts a simple but pointed incident on a hot, sunny day. In family life: A student can apply this fable by practicing generosity with shared family resources."
     }
   ]

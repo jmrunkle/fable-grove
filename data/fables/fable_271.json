@@ -2,8 +2,8 @@
   "id": "fable_271",
   "number": 271,
   "title": "The Mocking Bird",
-  "theme": "Justice",
-  "shortMoral": "Remember the importance of cultivating one's unique talents and making genuine, original contributions.",
+  "theme": "Humility",
+  "shortMoral": "It is easy to mimic and mock others; true worth creates something of its own.",
   "summary": "This fable introduces us to a unique American bird, the Mocking Bird, known for its extraordinary ability to perfectly imitate the songs of all other birds.",
   "audioFile": "fable_271.mp3",
   "imageFile": "fable_271.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Mocking Bird\"?",
       "choices": [
-        "Wisdom looks past outward show to what is genuinely good and useful.",
-        "Remember the importance of cultivating one's unique talents and making genuine, original contributions.",
-        "Recognize destructive nature of deceit and the profound sin of exploiting others for selfish ends."
+        "Quiet, diligent labor outlasts empty boasting.",
+        "It is easy to mimic and mock others; true worth creates something of its own.",
+        "Look for what has come between you before blaming a faithful light for fading."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Mocking Bird\" is: “Remember the importance of cultivating one's unique talents and making genuine, original contributions.” — The moral of \"The Mocking Bird\" underscores the importance of cultivating one's unique talents and making genuine, original contributions, rather than settling for mere imitation or using one's…"
+      "explanation": "The moral of \"The Mocking Bird\" is: “It is easy to mimic and mock others; true worth creates something of its own.” — The moral of \"The Mocking Bird\" underscores the importance of cultivating one's unique talents and making genuine, original contributions, rather than settling for mere imitation or using one's…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Mocking Bird\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable introduces us to a unique American bird, the Mocking Bird, known for its extraordinary ability to perfectly imitate the songs of all other birds. In family life: A child might constantly imitate or make fun of a sibling's hobbies, drawings, or even their way of speakin"
     }
   ]

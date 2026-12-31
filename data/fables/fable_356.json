@@ -3,7 +3,7 @@
   "number": 356,
   "title": "The Hunter, the Fox, and the Tiger",
   "theme": "Prudence",
-  "shortMoral": "Recognize virtues of prudence and caution, while condemning the vices of avarice, presumption, and recklessness.",
+  "shortMoral": "Reckless greed that leaps without looking can fall straight into deadly peril.",
   "summary": "This fable tells the story of a Hunter who, captivated by the beautiful skin of a Fox, devises a cunning trap to capture it alive.",
   "audioFile": "fable_356.mp3",
   "imageFile": "fable_356.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Hunter, the Fox, and the Tiger\"?",
       "choices": [
-        "Recognize virtues of prudence and caution, while condemning the vices of avarice, presumption, and recklessness.",
-        "Reflect on the virtues of justice, solidarity, and the consequences of selfishness.",
-        "Beware of partnerships with the powerful who twist every rule to their own gain."
+        "Reckless greed that leaps without looking can fall straight into deadly peril.",
+        "Self-help is the best help; if you want a job done well, do it yourself.",
+        "Foolish wagers made in excess take sharp wit to untangle in the light of day."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Hunter, the Fox, and the Tiger\" is: “Recognize virtues of prudence and caution, while condemning the vices of avarice, presumption, and recklessness.” — The moral of \"The Hunter, the Fox, and the Tiger\" powerfully underscores the virtues of prudence and caution, while condemning the vices of avarice, presumption, and recklessness."
+      "explanation": "The moral of \"The Hunter, the Fox, and the Tiger\" is: “Reckless greed that leaps without looking can fall straight into deadly peril.” — The moral of \"The Hunter, the Fox, and the Tiger\" powerfully underscores the virtues of prudence and caution, while condemning the vices of avarice, presumption, and recklessness."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Hunter, the Fox, and the Tiger\"?",
       "choices": [
-        "Humility — knowing our true measure and resisting pride or vanity.",
         "Prudence — thinking ahead and weighing consequences before acting.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable tells the story of a Hunter who, captivated by the beautiful skin of a Fox, devises a cunning trap to capture it alive. In family life: A student might apply this fable by considering their interactions with siblings or parents."
     }
   ]

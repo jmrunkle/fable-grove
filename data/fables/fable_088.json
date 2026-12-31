@@ -3,7 +3,7 @@
   "number": 88,
   "title": "The Mouse and the Weasel",
   "theme": "Self-Control",
-  "shortMoral": "Reflect on the virtues of temperance and moderation, warning against the dangers of gluttony and excessive attachment to worldly goods.",
+  "shortMoral": "Greed can trap you where moderation would have kept you free.",
   "summary": "This fable tells the story of a scrawny, famished Mouse who, with some difficulty, managed to squeeze through a small hole into a cornhutch.",
   "audioFile": "fable_088.mp3",
   "imageFile": "fable_088.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Mouse and the Weasel\"?",
       "choices": [
-        "Beware of pride, vanity, and a lack of self-knowledge, advocating instead for humility and prudence.",
-        "Chasing what we do not need often costs us the peace we already have.",
-        "Reflect on the virtues of temperance and moderation, warning against the dangers of gluttony and excessive attachment to worldly goods."
+        "Do not envy dazzling glory without asking what terrible price bought it.",
+        "Greed can trap you where moderation would have kept you free.",
+        "Boasting of your strength will not save you from a skillful foe."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Mouse and the Weasel\" is: “Reflect on the virtues of temperance and moderation, warning against the dangers of gluttony and excessive attachment to worldly goods.” — The moral of \"The Mouse and the Weasel\" profoundly speaks to the virtues of temperance and moderation, warning against the dangers of gluttony and excessive attachment to worldly goods."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Mouse and the Weasel\" is: “Greed can trap you where moderation would have kept you free.” — The moral of \"The Mouse and the Weasel\" profoundly speaks to the virtues of temperance and moderation, warning against the dangers of gluttony and excessive attachment to worldly goods."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Mouse and the Weasel\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
         "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable tells the story of a scrawny, famished Mouse who, with some difficulty, managed to squeeze through a small hole into a cornhutch.."
     }
   ]

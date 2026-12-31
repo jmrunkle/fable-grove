@@ -3,7 +3,7 @@
   "number": 355,
   "title": "The Redbreast and the Sparrow",
   "theme": "Humility",
-  "shortMoral": "Reflect on the virtues of humility, purity of intention, and charity.",
+  "shortMoral": "A humble gift offered with a kind heart deserves welcome, not scorn.",
   "summary": "This fable introduces us to a Redbreast singing its autumnal song from a tree beside a rural cottage.",
   "audioFile": "fable_355.mp3",
   "imageFile": "fable_355.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Redbreast and the Sparrow\"?",
       "choices": [
-        "Reflect on the virtues of humility, purity of intention, and charity.",
-        "Recognize principle of complicity in sin and the far-reaching nature of moral responsibility.",
-        "Recognize paramount importance of unity, concord, and fraternal charity."
+        "A humble gift offered with a kind heart deserves welcome, not scorn.",
+        "Kindness will not change a wicked nature.",
+        "Beware of sweet promises that lure you into a trap."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Redbreast and the Sparrow\" is: “Reflect on the virtues of humility, purity of intention, and charity.” — The core moral of \"The Redbreast and the Sparrow\" speaks to the virtues of humility, purity of intention, and charity, while cautioning against pride, detraction, and uncharitable judgment."
+      "explanation": "The moral of \"The Redbreast and the Sparrow\" is: “A humble gift offered with a kind heart deserves welcome, not scorn.” — The core moral of \"The Redbreast and the Sparrow\" speaks to the virtues of humility, purity of intention, and charity, while cautioning against pride, detraction, and uncharitable judgment."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Redbreast and the Sparrow\"?",

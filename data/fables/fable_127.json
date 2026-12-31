@@ -3,7 +3,7 @@
   "number": 127,
   "title": "The Young Man And His Cat",
   "theme": "Discernment",
-  "shortMoral": "Recognize enduring power of inherent nature and deeply formed character.",
+  "shortMoral": "What is bred in the bone will out; outward change cannot alter inner nature.",
   "summary": "This fable tells the story of a young man deeply smitten with his pet Cat, so much so that he wished she were a woman whom he could marry.",
   "audioFile": "fable_127.mp3",
   "imageFile": "fable_127.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Young Man And His Cat\"?",
       "choices": [
-        "Beware the dangers of making hasty decisions driven by fear.",
-        "Recognize enduring power of inherent nature and deeply formed character.",
-        "Aiming higher than your nature fits can lead to a hard fall."
+        "Foolish quarrels over a shadow often cost you the substance.",
+        "What is bred in the bone will out; outward change cannot alter inner nature.",
+        "Vain work built for boastful fame vanishes, while humble, useful labor endures."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Young Man And His Cat\" is: “Recognize enduring power of inherent nature and deeply formed character.” — The moral of \"The Young Man And His Cat\" underscores the enduring power of inherent nature and deeply formed character, suggesting that superficial changes cannot alter one's true essence."
+      "explanation": "The moral of \"The Young Man And His Cat\" is: “What is bred in the bone will out; outward change cannot alter inner nature.” — The moral of \"The Young Man And His Cat\" underscores the enduring power of inherent nature and deeply formed character, suggesting that superficial changes cannot alter one's true essence."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Young Man And His Cat\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Unity & Friendship — working together for the common good."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Unity & Friendship — working together for the common good.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable tells the story of a young man deeply smitten with his pet Cat, so much so that he wished she were a woman whom he could marry. In in family life: Students can apply this fable to their relationships, especially in discerning true character."
     }
   ]

@@ -2,8 +2,8 @@
   "id": "fable_183",
   "number": 183,
   "title": "The Wolf and the Sheep",
-  "theme": "Discernment",
-  "shortMoral": "Take heed of prudence, discernment, and the unchanging nature of certain evils, even when they masquerade as vulnerability or need.",
+  "theme": "Prudence",
+  "shortMoral": "Do not let a predator's pitiful plea lure you within reach of his jaws.",
   "summary": "This fable introduces a scene where a wolf, gravely injured by dogs and left for dead, lies by a stream, desperate for water.",
   "audioFile": "fable_183.mp3",
   "imageFile": "fable_183.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Wolf and the Sheep\"?",
       "choices": [
-        "Take heed of prudence, discernment, and the unchanging nature of certain evils, even when they masquerade as vulnerability or need.",
-        "Reflect on profound truths about justice, character, and the consequences of one's reputation.",
-        "A calm plan succeeds where brute force fails."
+        "Do not let a predator's pitiful plea lure you within reach of his jaws.",
+        "Treachery driven by envy brings the same doom down on the traitor.",
+        "Hoarding treasure you never use is no wiser than hiding a single shiny coin."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Wolf and the Sheep\" is: “Take heed of prudence, discernment, and the unchanging nature of certain evils, even when they masquerade as vulnerability or need.” — The moral of \"The Wolf and the Sheep\" is a profound lesson in prudence, discernment, and the unchanging nature of certain evils, even when they masquerade as vulnerability or need."
+      "explanation": "The moral of \"The Wolf and the Sheep\" is: “Do not let a predator's pitiful plea lure you within reach of his jaws.” — The moral of \"The Wolf and the Sheep\" is a profound lesson in prudence, discernment, and the unchanging nature of certain evils, even when they masquerade as vulnerability or need."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Wolf and the Sheep\"?",
       "choices": [
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Perseverance — steady, faithful effort even when progress feels slow."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable introduces a scene where a wolf, gravely injured by dogs and left for dead, lies by a stream, desperate for water. In in family life: A student might encounter this fable's lesson when dealing with siblings or even friends within the family circle."
     }
   ]

@@ -2,8 +2,8 @@
   "id": "fable_031",
   "number": 31,
   "title": "The Hares and the Frogs",
-  "theme": "Self-Control",
-  "shortMoral": "Gentle persuasion wins where harsh force only hardens resistance.",
+  "theme": "Contentment",
+  "shortMoral": "There is always someone worse off than yourself.",
   "summary": "This fable recounts the desperate plight of a group of Hares, perpetually living in fear of every shadow and rustling leaf.",
   "audioFile": "fable_031.mp3",
   "imageFile": "fable_031.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Hares and the Frogs\"?",
       "choices": [
-        "Gentle persuasion wins where harsh force only hardens resistance.",
-        "Beware the dangers of both deception and uncritical credulity, highlighting how human pride can inadvertently perpetuate injustice.",
-        "Take heed of the intrinsic value of life, even amidst suffering."
+        "We are often far less important to others than we imagine ourselves to be.",
+        "There is always someone worse off than yourself.",
+        "Never underestimate an opponent or expect trouble from only one direction."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Hares and the Frogs\" is: “Gentle persuasion wins where harsh force only hardens resistance.” — The core moral of \"The Hares and the Frogs\" is that our own troubles often seem less daunting when viewed in the context of others' greater sufferings."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Hares and the Frogs\" is: “There is always someone worse off than yourself.” — The core moral of \"The Hares and the Frogs\" is that our own troubles often seem less daunting when viewed in the context of others' greater sufferings."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Hares and the Frogs\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
         "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable recounts the desperate plight of a group of Hares, perpetually living in fear of every shadow and rustling leaf. In in family life: A student might feel overwhelmed by household chores, sibling squabbles, or parental rules, leading to resentment and complaints."
     }
   ]

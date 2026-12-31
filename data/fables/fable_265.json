@@ -3,7 +3,7 @@
   "number": 265,
   "title": "Hercules and Plutus",
   "theme": "Contentment",
-  "shortMoral": "Remember the importance of prudence, the danger of avarice, and the value of a good reputation.",
+  "shortMoral": "Wealth keeps such questionable company that character matters far more than gold.",
   "summary": "This fable recounts an incident involving Hercules after he ascended to Olympus and was granted the status of a god.",
   "audioFile": "fable_265.mp3",
   "imageFile": "fable_265.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Hercules and Plutus\"?",
       "choices": [
-        "Reflect on the virtue of prudence and the danger of ungrateful discontent.",
-        "Recognize virtue of prudence and the necessity of finding a mean between extremes.",
-        "Remember the importance of prudence, the danger of avarice, and the value of a good reputation."
+        "Wealth keeps such questionable company that character matters far more than gold.",
+        "Never give an enemy the handle to your own ruin.",
+        "People often tune out plain truth yet lean in eagerly for a good story."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"Hercules and Plutus\" is: “Remember the importance of prudence, the danger of avarice, and the value of a good reputation.” — The moral of \"Hercules and Plutus\" underscores the importance of prudence, the danger of avarice, and the value of a good reputation, all viewed through a classical and Christian lens."
+      "answerIndex": 0,
+      "explanation": "The moral of \"Hercules and Plutus\" is: “Wealth keeps such questionable company that character matters far more than gold.” — The moral of \"Hercules and Plutus\" underscores the importance of prudence, the danger of avarice, and the value of a good reputation, all viewed through a classical and Christian lens."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Hercules and Plutus\"?",

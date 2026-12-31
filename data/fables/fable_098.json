@@ -2,8 +2,8 @@
   "id": "fable_098",
   "number": 98,
   "title": "The Two Rabbits",
-  "theme": "Justice",
-  "shortMoral": "Reflect on themes of justice, prudence, and the dangers of unbridled generosity when faced with ill-will.",
+  "theme": "Prudence",
+  "shortMoral": "Check the character of those you welcome in before giving up control of your home.",
   "summary": "This fable recounts the tale of two rabbits and a hutch. One rabbit, heavy with young, requests to borrow the hutch of another, promising to return it once she has recovered.",
   "audioFile": "fable_098.mp3",
   "imageFile": "fable_098.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Two Rabbits\"?",
       "choices": [
-        "Reflect on themes of justice, prudence, and the dangers of unbridled generosity when faced with ill-will.",
-        "Seek the profound wisdom of understanding one's own limitations and vulnerabilities, and exercising prudence in choosing companions.",
-        "Speaks powerfully to the virtues of prudence, the recognition of natural consequences, and the avoidance of hypocrisy."
+        "Check the character of those you welcome in before giving up control of your home.",
+        "Heaven helps those who help themselves.",
+        "Outside show is a poor substitute for inner worth."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Two Rabbits\" is: “Reflect on themes of justice, prudence, and the dangers of unbridled generosity when faced with ill-will.” — The moral of \"The Two Rabbits\" profoundly speaks to themes of justice, prudence, and the dangers of unbridled generosity when faced with ill-will."
+      "explanation": "The moral of \"The Two Rabbits\" is: “Check the character of those you welcome in before giving up control of your home.” — The moral of \"The Two Rabbits\" profoundly speaks to themes of justice, prudence, and the dangers of unbridled generosity when faced with ill-will."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Two Rabbits\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Unity & Friendship — working together for the common good."
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Prudence — thinking ahead and weighing consequences before acting."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts the tale of two rabbits and a hutch. In family life: A student might apply this fable by considering the sharing of personal belongings or responsibilities among siblings."
     }
   ]

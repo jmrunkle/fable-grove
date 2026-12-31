@@ -3,7 +3,7 @@
   "number": 15,
   "title": "The Kite and the Pigeons",
   "theme": "Prudence",
-  "shortMoral": "Choose protectors carefully, lest you invite a worse tyrant than the one you feared.",
+  "shortMoral": "Beware of choosing a tyrant as your protector.",
   "summary": "This fable recounts the tale of a hungry Kite, a bird of prey, who had been unsuccessfully circling a pigeon's nest (dove-cote) for many days.",
   "audioFile": "fable_015.mp3",
   "imageFile": "fable_015.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Kite and the Pigeons\"?",
       "choices": [
-        "Slow and steady wins the race.",
-        "Recognize virtue of fortitude and the perils of irresolution.",
-        "Choose protectors carefully, lest you invite a worse tyrant than the one you feared."
+        "Beware of choosing a tyrant as your protector.",
+        "Wisdom keeps a healthy balance instead of swinging from one extreme to the other.",
+        "Do not trust flatterers."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Kite and the Pigeons\" is: “Choose protectors carefully, lest you invite a worse tyrant than the one you feared.” — The core moral of \"The Kite and the Pigeons\" lies in the critical importance of prudence, discernment, and vigilance against those who offer false protection or benevolent leadership to mask their…"
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Kite and the Pigeons\" is: “Beware of choosing a tyrant as your protector.” — The core moral of \"The Kite and the Pigeons\" lies in the critical importance of prudence, discernment, and vigilance against those who offer false protection or benevolent leadership to mask their…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Kite and the Pigeons\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Prudence — thinking ahead and weighing consequences before acting."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts the tale of a hungry Kite, a bird of prey, who had been unsuccessfully circling a pigeon's nest (dove-cote) for many days. In family life: A student might encounter a new friend who, initially charming and flattering, encourages them to disregard family rules"
     }
   ]

@@ -3,7 +3,7 @@
   "number": 41,
   "title": "The Generous Lion",
   "theme": "Justice",
-  "shortMoral": "Resonates deeply with classical and theological virtues, emphasizing justice, liberality, and the proper disposition of the heart.",
+  "shortMoral": "True strength resists the greedy bully while showing generosity to the humble.",
   "summary": "This fable recounts the tale of a powerful Lion who, having successfully hunted a Bullock, stands over his prize.",
   "audioFile": "fable_041.mp3",
   "imageFile": "fable_041.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Generous Lion\"?",
       "choices": [
-        "Recognize virtues of prudence, foresight, and the wisdom of embracing a temporary, diminishing burden for long-term benefit.",
-        "Resonates deeply with classical and theological virtues, emphasizing justice, liberality, and the proper disposition of the heart.",
-        "Reflect on the virtue of prudence and the danger of ungrateful discontent."
+        "True strength resists the greedy bully while showing generosity to the humble.",
+        "Insatiable greed traps those who are never satisfied with enough.",
+        "Precious things are wasted on those who cannot see their worth."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Generous Lion\" is: “Resonates deeply with classical and theological virtues, emphasizing justice, liberality, and the proper disposition of the heart.” — The moral of \"The Generous Lion\" resonates deeply with classical and theological virtues, emphasizing justice, liberality, and the proper disposition of the heart."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Generous Lion\" is: “True strength resists the greedy bully while showing generosity to the humble.” — The moral of \"The Generous Lion\" resonates deeply with classical and theological virtues, emphasizing justice, liberality, and the proper disposition of the heart."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Generous Lion\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Unity & Friendship — working together for the common good.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable recounts the tale of a powerful Lion who, having successfully hunted a Bullock, stands over his prize. In in family life: A student can apply this fable by practicing discerning generosity and respect within their household."
     }
   ]

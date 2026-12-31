@@ -3,7 +3,7 @@
   "number": 287,
   "title": "The Paper Kite",
   "theme": "Humility",
-  "shortMoral": "Recognize vice of pride and the virtue of humility, emphasizing the interconnectedness of creation and the folly of self-sufficiency.",
+  "shortMoral": "Never scorn the humble tether that keeps you flying high.",
   "summary": "This fable recounts the story of a Paper Kite that, soaring high in the sky, boasts of its lofty achievements.",
   "audioFile": "fable_287.mp3",
   "imageFile": "fable_287.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Paper Kite\"?",
       "choices": [
-        "Recognize virtues of prudence, foresight, and the wisdom of embracing a temporary, diminishing burden for long-term benefit.",
-        "The enduring moral of centers on the profound value of freedom and the potential hidden costs of material comfort and security.",
-        "Recognize vice of pride and the virtue of humility, emphasizing the interconnectedness of creation and the folly of self-sufficiency."
+        "Better a humble meal in peace than a feast lived in fear.",
+        "Never scorn the humble tether that keeps you flying high.",
+        "Look for what has come between you before blaming a faithful light for fading."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Paper Kite\" is: “Recognize vice of pride and the virtue of humility, emphasizing the interconnectedness of creation and the folly of self-sufficiency.” — The moral of \"The Paper Kite\" powerfully illustrates the vice of pride and the virtue of humility, emphasizing the interconnectedness of creation and the folly of self-sufficiency."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Paper Kite\" is: “Never scorn the humble tether that keeps you flying high.” — The moral of \"The Paper Kite\" powerfully illustrates the vice of pride and the virtue of humility, emphasizing the interconnectedness of creation and the folly of self-sufficiency."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Paper Kite\"?",
       "choices": [
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts the story of a Paper Kite that, soaring high in the sky, boasts of its lofty achievements. In in family life: A student can apply this fable by recognizing and appreciating the \"strings\" that support them within their family."
     }
   ]

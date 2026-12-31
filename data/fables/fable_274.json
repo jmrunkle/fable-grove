@@ -3,7 +3,7 @@
   "number": 274,
   "title": "The Clock and the Dial",
   "theme": "Humility",
-  "shortMoral": "The virtues of humility and interdependence.",
+  "shortMoral": "No one is truly self-sufficient; we all depend on steadier guides than ourselves.",
   "summary": "This fable introduces a conversation between a mechanical Clock, proud of its ability to tell time independently, and a Sundial, which relies entirely on the sun.",
   "audioFile": "fable_274.mp3",
   "imageFile": "fable_274.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Clock and the Dial\"?",
       "choices": [
-        "Remember the importance of industry, prudence, and responsibility in securing one's well-being and contributing to the common good.",
-        "The virtues of humility and interdependence.",
-        "Take heed of prudence, discernment, and the unchanging nature of certain evils, even when they masquerade as vulnerability or need."
+        "One swallow does not make a summer.",
+        "Do not begrudge others what you cannot enjoy yourself.",
+        "No one is truly self-sufficient; we all depend on steadier guides than ourselves."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Clock and the Dial\" is: “The virtues of humility and interdependence.” — The moral of \"The Clock and the Dial\" profoundly teaches the virtues of humility and interdependence, while cautioning against pride, vainglory, and the illusion of absolute self-sufficiency that…"
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Clock and the Dial\" is: “No one is truly self-sufficient; we all depend on steadier guides than ourselves.” — The moral of \"The Clock and the Dial\" profoundly teaches the virtues of humility and interdependence, while cautioning against pride, vainglory, and the illusion of absolute self-sufficiency that…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Clock and the Dial\"?",
       "choices": [
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others."
       ],
       "answerIndex": 0,
       "explanation": "This fable introduces a conversation between a mechanical Clock, proud of its ability to tell time independently, and a Sundial, which relies entirely on the sun. In family life: A student can apply this fable by recognizing the wisdom and experience of parents and elders."

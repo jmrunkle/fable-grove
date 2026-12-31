@@ -3,7 +3,7 @@
   "number": 322,
   "title": "The Spanish Cavalier",
   "theme": "Truth & Honesty",
-  "shortMoral": "Reflect on the dangers of vanity, hypocrisy, and prioritizing superficial appearances over truth and substance.",
+  "shortMoral": "Empty show cannot hide poverty of substance when the truth is laid bare.",
   "summary": "This fable recounts a dramatic and ultimately ironic tale of a duel between a Spanish Cavalier and a Dutchman over a lady.",
   "audioFile": "fable_322.mp3",
   "imageFile": "fable_322.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Spanish Cavalier\"?",
       "choices": [
-        "Take to heart timeless truths concerning the nature of sin, justice.",
-        "Reflect on the dangers of vanity, hypocrisy, and prioritizing superficial appearances over truth and substance.",
-        "Reflect on the virtues of humility, purity of intention, and charity."
+        "Empty show cannot hide poverty of substance when the truth is laid bare.",
+        "Necessity is the mother of invention; little by little does the trick.",
+        "A sacred confidence broken destroys trust beyond repair."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Spanish Cavalier\" is: “Reflect on the dangers of vanity, hypocrisy, and prioritizing superficial appearances over truth and substance.” — The moral of \"The Spanish Cavalier\" lies in the dangers of vanity, hypocrisy, and prioritizing superficial appearances over truth and substance."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Spanish Cavalier\" is: “Empty show cannot hide poverty of substance when the truth is laid bare.” — The moral of \"The Spanish Cavalier\" lies in the dangers of vanity, hypocrisy, and prioritizing superficial appearances over truth and substance."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Spanish Cavalier\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Unity & Friendship — working together for the common good.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts a dramatic and ultimately ironic tale of a duel between a Spanish Cavalier and a Dutchman over a lady. In family life: A student can apply this fable by practicing honesty and humility within the family."
     }
   ]

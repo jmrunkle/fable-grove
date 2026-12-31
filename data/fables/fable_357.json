@@ -3,7 +3,7 @@
   "number": 357,
   "title": "The Diamond and the Glowworm",
   "theme": "Humility",
-  "shortMoral": "Take heed of humility, authentic self-worth, and the dangers of vainglory.",
+  "shortMoral": "True brilliance endures the light of day, while false show shines only in the dark.",
   "summary": "This fable introduces us to a magnificent Diamond, which, by happenstance, falls from a lady's setting into a garden.",
   "audioFile": "fable_357.mp3",
   "imageFile": "fable_357.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Diamond and the Glowworm\"?",
       "choices": [
-        "Take heed of humility, authentic self-worth, and the dangers of vainglory.",
-        "Remember the importance of active virtue, responsibility, and concern for the common good over passive existence.",
-        "Seek the critical importance of inner substance, wisdom, and virtue over mere outward appearance or superficial grandeur."
+        "Face a prickly trouble boldly, for timid hesitation only makes it sting worse.",
+        "True brilliance endures the light of day, while false show shines only in the dark.",
+        "Even in deep sorrow, patient resilience helps us mend what is broken and carry on."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Diamond and the Glowworm\" is: “Take heed of humility, authentic self-worth, and the dangers of vainglory.” — The core moral of \"The Diamond and the Glowworm\" is a profound lesson in humility, authentic self-worth, and the dangers of vainglory."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Diamond and the Glowworm\" is: “True brilliance endures the light of day, while false show shines only in the dark.” — The core moral of \"The Diamond and the Glowworm\" is a profound lesson in humility, authentic self-worth, and the dangers of vainglory."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Diamond and the Glowworm\"?",
       "choices": [
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable introduces us to a magnificent Diamond, which, by happenstance, falls from a lady's setting into a garden. In in family life: A student can apply this fable by focusing on quiet competence rather than loud boasts."
     }
   ]

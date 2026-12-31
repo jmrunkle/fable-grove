@@ -3,7 +3,7 @@
   "number": 52,
   "title": "The Two Crabs",
   "theme": "Truth & Honesty",
-  "shortMoral": "Reflect on the indispensable role of setting a good example, particularly for those entrusted with the care and education of others.",
+  "shortMoral": "Example is the best teacher; practice what you preach.",
   "summary": "This fable recounts a simple exchange between an old Crab and her daughter.",
   "audioFile": "fable_052.mp3",
   "imageFile": "fable_052.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Two Crabs\"?",
       "choices": [
-        "Remember the importance of prudence and wisdom.",
-        "Reflect on the indispensable role of setting a good example, particularly for those entrusted with the care and education of others.",
-        "Resonates deeply with principles taught in classical philosophy and Christian theology."
+        "Example is the best teacher; practice what you preach.",
+        "Do not count your chickens before they are hatched.",
+        "Comfort without effort leaves you helpless when real danger strikes."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Two Crabs\" is: “Reflect on the indispensable role of setting a good example, particularly for those entrusted with the care and education of others.” — The moral of \"The Two Crabs\" centers on the indispensable role of setting a good example, particularly for those entrusted with the care and education of others, and the vice of hypocrisy."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Two Crabs\" is: “Example is the best teacher; practice what you preach.” — The moral of \"The Two Crabs\" centers on the indispensable role of setting a good example, particularly for those entrusted with the care and education of others, and the vice of hypocrisy."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Two Crabs\"?",
       "choices": [
+        "Discernment — judging true worth instead of being fooled by appearances.",
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable recounts a simple exchange between an old Crab and her daughter. In family life: Parents can apply this fable by consistently modeling the virtues they wish to see in their children."
     }
   ]

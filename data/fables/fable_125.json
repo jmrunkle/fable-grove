@@ -2,8 +2,8 @@
   "id": "fable_125",
   "number": 125,
   "title": "The Sensible Ass",
-  "theme": "Unity & Friendship",
-  "shortMoral": "Beware the dangers of a narrow, self-serving perspective that ignores the common good, loyalty, or the potential for greater harm.",
+  "theme": "Justice",
+  "shortMoral": "Those who are mistreated see little reason to fight for the master who oppresses them.",
   "summary": "This fable recounts the tale of an old man and his Ass during wartime. As an enemy army approaches, the old man, understandably alarmed, desperately tries to make his Ass flee to safety.",
   "audioFile": "fable_125.mp3",
   "imageFile": "fable_125.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Sensible Ass\"?",
       "choices": [
-        "Dishonesty and flattery break trust; sincerity endures.",
-        "Recognize virtues of prudence, foresight, and the wisdom of embracing a temporary, diminishing burden for long-term benefit.",
-        "Beware the dangers of a narrow, self-serving perspective that ignores the common good, loyalty, or the potential for greater harm."
+        "Those who are mistreated see little reason to fight for the master who oppresses them.",
+        "Do not risk a steady livelihood chasing glittering dreams on calm seas.",
+        "Dotage and favoritism can harm the very child they try to pamper."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Sensible Ass\" is: “Beware the dangers of a narrow, self-serving perspective that ignores the common good, loyalty, or the potential for greater harm.” — The moral of \"The Sensible Ass\" reveals the dangers of a narrow, self-serving perspective that ignores the common good, loyalty, or the potential for greater harm."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Sensible Ass\" is: “Those who are mistreated see little reason to fight for the master who oppresses them.” — The moral of \"The Sensible Ass\" reveals the dangers of a narrow, self-serving perspective that ignores the common good, loyalty, or the potential for greater harm."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Sensible Ass\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
         "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Unity & Friendship — working together for the common good."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "This fable recounts the tale of an old man and his Ass during wartime. In family life: A student can apply this fable by reconsidering their attitude towards household chores or family responsibilities."
     }
   ]

@@ -2,8 +2,8 @@
   "id": "fable_338",
   "number": 338,
   "title": "The Rats and the Cheese",
-  "theme": "Contentment",
-  "shortMoral": "Reflect on the destructive nature of greed and the necessity of justice, particularly distributive justice.",
+  "theme": "Unity & Friendship",
+  "shortMoral": "Greedy bickering over a shared bounty can lose the prize for everyone.",
   "summary": "This fable tells the tale of several hungry rats who discover a large wheel of cheese, a bounty ample enough for all of them.",
   "audioFile": "fable_338.mp3",
   "imageFile": "fable_338.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Rats and the Cheese\"?",
       "choices": [
-        "Look before you leap.",
-        "Guard against the virtues of prudence and humility.",
-        "Reflect on the destructive nature of greed and the necessity of justice, particularly distributive justice."
+        "Greedy bickering over a shared bounty can lose the prize for everyone.",
+        "Necessity is the mother of invention; little by little does the trick.",
+        "Great strength without wisdom to guide it loses its way."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Rats and the Cheese\" is: “Reflect on the destructive nature of greed and the necessity of justice, particularly distributive justice.” — The moral of \"The Rats and the Cheese\" centers on the destructive nature of greed and the necessity of justice, particularly distributive justice, to maintain harmony and ensure shared prosperity."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Rats and the Cheese\" is: “Greedy bickering over a shared bounty can lose the prize for everyone.” — The moral of \"The Rats and the Cheese\" centers on the destructive nature of greed and the necessity of justice, particularly distributive justice, to maintain harmony and ensure shared prosperity."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Rats and the Cheese\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Unity & Friendship — working together for the common good."
       ],
       "answerIndex": 2,
       "explanation": "This fable tells the tale of several hungry rats who discover a large wheel of cheese, a bounty ample enough for all of them. In family life: A student can apply this fable by practicing sharing and cooperation at home."

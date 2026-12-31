@@ -3,7 +3,7 @@
   "number": 188,
   "title": "The Wolf and the Kid",
   "theme": "Prudence",
-  "shortMoral": "Practicing foresight and wise deliberation helps us avoid careless traps.",
+  "shortMoral": "Stick to your proper business and do not let flattery distract you from your task.",
   "summary": "This fable recounts the perilous encounter between a hungry Wolf and a cunning Kid.",
   "audioFile": "fable_188.mp3",
   "imageFile": "fable_188.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Wolf and the Kid\"?",
       "choices": [
-        "Reflect on the virtue of prudence and the necessity of discernment to guard against deceit and cunning.",
-        "Practicing foresight and wise deliberation helps us avoid careless traps.",
-        "Recognize cardinal virtue of prudence, especially in discerning and prioritizing dangers."
+        "Earthly riches do not follow virtue, so never measure goodness by wealth.",
+        "True nobility lies in the virtue of the mind, not in title or birth.",
+        "Stick to your proper business and do not let flattery distract you from your task."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Wolf and the Kid\" is: “Practicing foresight and wise deliberation helps us avoid careless traps.” — The primary moral of this fable, as articulated by the Wolf himself, underscores the importance of sticking to one's proper duty or profession and avoiding distractions that lead to negligence or…"
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Wolf and the Kid\" is: “Stick to your proper business and do not let flattery distract you from your task.” — The primary moral of this fable, as articulated by the Wolf himself, underscores the importance of sticking to one's proper duty or profession and avoiding distractions that lead to negligence or…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Wolf and the Kid\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Perseverance — steady, faithful effort even when progress feels slow."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable recounts the perilous encounter between a hungry Wolf and a cunning Kid. In family life: A student can apply this fable by understanding the importance of prioritizing responsibilities over distractions."
     }
   ]

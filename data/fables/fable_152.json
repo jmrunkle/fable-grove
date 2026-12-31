@@ -2,8 +2,8 @@
   "id": "fable_152",
   "number": 152,
   "title": "The Angler and the Little Fish",
-  "theme": "Discernment",
-  "shortMoral": "Recognize virtue of prudence and the folly of sacrificing a tangible, present good for the sake of an uncertain, potentially larger.",
+  "theme": "Prudence",
+  "shortMoral": "A small certainty in hand is better than a grand promise later.",
   "summary": "This fable recounts the brief encounter between a fisherman and a very small fish he has just caught.",
   "audioFile": "fable_152.mp3",
   "imageFile": "fable_152.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Angler and the Little Fish\"?",
       "choices": [
-        "About gratitude, justice, and recognizing the diverse and interdependent roles within a community.",
-        "Recognize virtue of prudence and the folly of sacrificing a tangible, present good for the sake of an uncertain, potentially larger.",
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth."
+        "Never scorn the humble tether that keeps you flying high.",
+        "A small certainty in hand is better than a grand promise later.",
+        "Treachery driven by envy brings the same doom down on the traitor."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Angler and the Little Fish\" is: “Recognize virtue of prudence and the folly of sacrificing a tangible, present good for the sake of an uncertain, potentially larger.” — The moral of \"The Angler and the Little Fish\" underscores the virtue of prudence and the folly of sacrificing a tangible, present good for the sake of an uncertain, potentially larger, future benefit."
+      "explanation": "The moral of \"The Angler and the Little Fish\" is: “A small certainty in hand is better than a grand promise later.” — The moral of \"The Angler and the Little Fish\" underscores the virtue of prudence and the folly of sacrificing a tangible, present good for the sake of an uncertain, potentially larger, future benefit."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Angler and the Little Fish\"?",
       "choices": [
         "Prudence — thinking ahead and weighing consequences before acting.",
         "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Unity & Friendship — working together for the common good."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "This fable recounts the brief encounter between a fisherman and a very small fish he has just caught. In family life: A student might be asked by a parent to perform a small, immediate chore, such as tidying their desk, before playing."
     }
   ]

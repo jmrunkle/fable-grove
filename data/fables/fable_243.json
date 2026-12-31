@@ -3,7 +3,7 @@
   "number": 243,
   "title": "The Falcon and the Capon",
   "theme": "Discernment",
-  "shortMoral": "About the dangers of rash judgment, the importance of empathy, and the profound influence of consequences on behavior.",
+  "shortMoral": "Before judging another's caution, ask what danger they face that you do not.",
   "summary": "This fable introduces a Capon, a rooster fattened for consumption, who, having witnessed the grim fate of his companions in the kitchen, lives in constant dread of being called by the farm servants.",
   "audioFile": "fable_243.mp3",
   "imageFile": "fable_243.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Falcon and the Capon\"?",
       "choices": [
-        "Beware the dangers of pride and vainglory, contrasting them with the quiet dignity of humble, purposeful labor.",
-        "Beware of inconstancy, deceit, and the lack of a firm identity.",
-        "About the dangers of rash judgment, the importance of empathy, and the profound influence of consequences on behavior."
+        "You are judged by the company you keep.",
+        "We easily see our neighbors' faults while remaining blind to our own.",
+        "Before judging another's caution, ask what danger they face that you do not."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Falcon and the Capon\" is: “About the dangers of rash judgment, the importance of empathy, and the profound influence of consequences on behavior.” — The moral of \"The Falcon and the Capon\" primarily teaches us about the dangers of rash judgment, the importance of empathy, and the profound influence of consequences on behavior."
+      "explanation": "The moral of \"The Falcon and the Capon\" is: “Before judging another's caution, ask what danger they face that you do not.” — The moral of \"The Falcon and the Capon\" primarily teaches us about the dangers of rash judgment, the importance of empathy, and the profound influence of consequences on behavior."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Falcon and the Capon\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "This fable introduces a Capon, a rooster fattened for consumption, who, having witnessed the grim fate of his companions in the kitchen, lives in constant dread of being called… In family life: A younger sibling consistently avoids helping with a particular chore, like doing the"
     }
   ]

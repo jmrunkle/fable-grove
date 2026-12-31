@@ -3,7 +3,7 @@
   "number": 99,
   "title": "The Husbandman and His Sons",
   "theme": "Perseverance",
-  "shortMoral": "The enduring moral of centers on the profound value of diligent labor, wisdom.",
+  "shortMoral": "Industry is itself a treasure.",
   "summary": "This fable recounts the story of an old Husbandman, a farmer, who, on his deathbed, gathered his sons to impart a final, cryptic piece of advice.",
   "audioFile": "fable_099.mp3",
   "imageFile": "fable_099.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Husbandman and His Sons\"?",
       "choices": [
-        "Reflect on the cardinal virtue of prudence.",
-        "Practicing foresight and wise deliberation helps us avoid careless traps.",
-        "The enduring moral of centers on the profound value of diligent labor, wisdom."
+        "Do not let a trapped deceiver talk you out of telling the truth.",
+        "Honest deeds must match honest words.",
+        "Industry is itself a treasure."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Husbandman and His Sons\" is: “The enduring moral of centers on the profound value of diligent labor, wisdom.” — The enduring moral of \"The Husbandman and His Sons\" centers on the profound value of diligent labor, wisdom, and the understanding that true wealth often stems from sustained effort rather than easy…"
+      "explanation": "The moral of \"The Husbandman and His Sons\" is: “Industry is itself a treasure.” — The enduring moral of \"The Husbandman and His Sons\" centers on the profound value of diligent labor, wisdom, and the understanding that true wealth often stems from sustained effort rather than easy…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Husbandman and His Sons\"?",

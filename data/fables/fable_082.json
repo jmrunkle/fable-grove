@@ -2,8 +2,8 @@
   "id": "fable_082",
   "number": 82,
   "title": "The Power of Fables",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Remember the importance of effective communication and the human inclination towards engaging narratives.",
+  "theme": "Discernment",
+  "shortMoral": "People often tune out plain truth yet lean in eagerly for a good story.",
   "summary": "This fable recounts an incident involving Demades, a renowned Athenian orator, who faced the challenge of captivating an inattentive assembly during a speech on a matter of great importance.",
   "audioFile": "fable_082.mp3",
   "imageFile": "fable_082.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Power of Fables\"?",
       "choices": [
-        "Remember the importance of effective communication and the human inclination towards engaging narratives.",
-        "Reflect on the dangers of pride, the importance of self-knowledge, and the sobering effect of adversity on our perception of ourselves.",
-        "Quiet, diligent labor outlasts empty boasting."
+        "Persuasion is better than force.",
+        "Be careful what you wish for; getting your wish may bring a danger you did not expect.",
+        "People often tune out plain truth yet lean in eagerly for a good story."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Power of Fables\" is: “Remember the importance of effective communication and the human inclination towards engaging narratives.” — The central moral of this fable underscores the profound importance of effective communication and the human inclination towards engaging narratives, even for the reception of profound truths."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Power of Fables\" is: “People often tune out plain truth yet lean in eagerly for a good story.” — The central moral of this fable underscores the profound importance of effective communication and the human inclination towards engaging narratives, even for the reception of profound truths."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Power of Fables\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Unity & Friendship — working together for the common good.",
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts an incident involving Demades, a renowned Athenian orator, who faced the challenge of captivating an inattentive assembly during a speech on a matter of great… In in family life: When a student is trying to convey an important message to a younger sibling, or"
     }
   ]

@@ -3,7 +3,7 @@
   "number": 222,
   "title": "The Fox, the Wolf, and the Horse",
   "theme": "Humility",
-  "shortMoral": "Reflect on the dangers of pride and the necessity of prudence, discernment, and humility.",
+  "shortMoral": "Boastful pride gets kicked hardest when it walks blindly into a known hazard.",
   "summary": "This fable introduces a cunning Fox who, upon discovering a powerful Horse, quickly enlists a vain and susceptible Wolf to help him assess whether the creature might be suitable prey.",
   "audioFile": "fable_222.mp3",
   "imageFile": "fable_222.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fox, the Wolf, and the Horse\"?",
       "choices": [
-        "Reflect on the dangers of pride and the necessity of prudence, discernment, and humility.",
-        "Recognize grave sin of hypocrisy, deceit, and the perversion of justice when driven by selfish motives.",
-        "What we value most is often less useful than what we despise."
+        "Insatiable greed traps those who are never satisfied with enough.",
+        "Boastful pride gets kicked hardest when it walks blindly into a known hazard.",
+        "Resist tempting bait when the doorway looks too much like a trap."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Fox, the Wolf, and the Horse\" is: “Reflect on the dangers of pride and the necessity of prudence, discernment, and humility.” — The primary moral of this fable lies in the dangers of pride and the necessity of prudence, discernment, and humility."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Fox, the Wolf, and the Horse\" is: “Boastful pride gets kicked hardest when it walks blindly into a known hazard.” — The primary moral of this fable lies in the dangers of pride and the necessity of prudence, discernment, and humility."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fox, the Wolf, and the Horse\"?",
       "choices": [
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable introduces a cunning Fox who, upon discovering a powerful Horse, quickly enlists a vain and susceptible Wolf to help him assess whether the creature might be suitable… In family life: A student might be flattered by a sibling into taking on an unfair share of household"
     }
   ]

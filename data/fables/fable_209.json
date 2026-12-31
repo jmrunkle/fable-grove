@@ -2,8 +2,8 @@
   "id": "fable_209",
   "number": 209,
   "title": "The Fox And The Crow",
-  "theme": "Humility",
-  "shortMoral": "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
+  "theme": "Discernment",
+  "shortMoral": "Do not trust flatterers.",
   "summary": "This fable recounts the tale of a conceited Crow who has stolen a tempting piece of cheese.",
   "audioFile": "fable_209.mp3",
   "imageFile": "fable_209.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fox And The Crow\"?",
       "choices": [
-        "Seek the tremendous power inherent in human speech, which can be wielded for either great benefit or destructive harm.",
-        "Remember the importance of cultivating one's unique talents and making genuine, original contributions.",
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth."
+        "Never wrong the weak, for even the humble can find a way to answer back.",
+        "Do not trust flatterers.",
+        "A little help is worth a great deal of pity."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Fox And The Crow\" is: “Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.” — The central moral of \"The Fox and the Crow\" is a potent warning against the perils of flattery and vanity."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Fox And The Crow\" is: “Do not trust flatterers.” — The central moral of \"The Fox and the Crow\" is a potent warning against the perils of flattery and vanity."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fox And The Crow\"?",
       "choices": [
-        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
         "Discernment — judging true worth instead of being fooled by appearances.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable recounts the tale of a conceited Crow who has stolen a tempting piece of cheese.."
     }
   ]

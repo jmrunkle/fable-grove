@@ -3,7 +3,7 @@
   "number": 172,
   "title": "The Lion and the Gnat",
   "theme": "Humility",
-  "shortMoral": "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
+  "shortMoral": "After a great triumph, careless pride can undo you in the smallest trap.",
   "summary": "This fable recounts the audacious encounter between a tiny Gnat and a mighty Lion.",
   "audioFile": "fable_172.mp3",
   "imageFile": "fable_172.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Lion and the Gnat\"?",
       "choices": [
-        "Reflect on the dire consequences of imprudence, gullibility, and the failure to discern true character.",
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
-        "Champions the virtue of truthfulness and condemns the vice of dishonesty and greed."
+        "Vain work built for boastful fame vanishes, while humble, useful labor endures.",
+        "After a great triumph, careless pride can undo you in the smallest trap.",
+        "Yield to every conflicting demand, and you will be left with nothing."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Lion and the Gnat\" is: “Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.” — The primary moral of \"The Lion and the Gnat\" is a powerful admonition against pride, particularly vainglory, and a profound lesson in humility, reminding us that no victory is absolute, and even the…"
+      "explanation": "The moral of \"The Lion and the Gnat\" is: “After a great triumph, careless pride can undo you in the smallest trap.” — The primary moral of \"The Lion and the Gnat\" is a powerful admonition against pride, particularly vainglory, and a profound lesson in humility, reminding us that no victory is absolute, and even the…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Lion and the Gnat\"?",
       "choices": [
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
       "answerIndex": 0,
       "explanation": "This fable recounts the audacious encounter between a tiny Gnat and a mighty Lion. In in family life: A student might apply this fable by recognizing that persistent nagging or small acts of disobedience (the Gnat) can greatly irritate and frustrate…"

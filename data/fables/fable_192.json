@@ -2,8 +2,8 @@
   "id": "fable_192",
   "number": 192,
   "title": "The Old Hound",
-  "theme": "Justice",
-  "shortMoral": "Take to heart timeless principles of justice, gratitude, and respect for those who have served faithfully, especially in their old age.",
+  "theme": "Gratitude",
+  "shortMoral": "Honor faithful service in old age instead of punishing the weakness earned in your care.",
   "summary": "This fable recounts the tale of an Old Hound, a faithful hunting dog who, in his youth, was a formidable pursuer of game.",
   "audioFile": "fable_192.mp3",
   "imageFile": "fable_192.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Old Hound\"?",
       "choices": [
-        "Choose protectors carefully, lest you invite a worse tyrant than the one you feared.",
-        "Take to heart timeless principles of justice, gratitude, and respect for those who have served faithfully, especially in their old age.",
-        "Dishonesty and flattery break trust; sincerity endures."
+        "Honor faithful service in old age instead of punishing the weakness earned in your care.",
+        "When hardship is unavoidable, beware of trading a skilled hand for a clumsy one.",
+        "Easier said than done; a bold plan means little if no one dares carry it out."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Old Hound\" is: “Take to heart timeless principles of justice, gratitude, and respect for those who have served faithfully, especially in their old age.” — The moral of \"The Old Hound\" resounds with timeless principles of justice, gratitude, and respect for those who have served faithfully, especially in their old age."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Old Hound\" is: “Honor faithful service in old age instead of punishing the weakness earned in your care.” — The moral of \"The Old Hound\" resounds with timeless principles of justice, gratitude, and respect for those who have served faithfully, especially in their old age."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Old Hound\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Unity & Friendship — working together for the common good.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
       "answerIndex": 0,
       "explanation": "This fable recounts the tale of an Old Hound, a faithful hunting dog who, in his youth, was a formidable pursuer of game. In family life: A student can apply this fable by recognizing and appreciating the efforts of older family members."

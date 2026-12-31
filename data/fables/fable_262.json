@@ -3,7 +3,7 @@
   "number": 262,
   "title": "The Eagle and the Arrow",
   "theme": "Discernment",
-  "shortMoral": "Reflect on the often-bitter irony of contributing, even unknowingly, to one's own downfall or the means of one's suffering.",
+  "shortMoral": "It is doubly bitter to be undone by something of our own making.",
   "summary": "This fable recounts the ironic and tragic demise of a powerful eagle. An archer, finding a feather shed from an eagle's wing, ingeniously uses it to fletch one of his arrows.",
   "audioFile": "fable_262.mp3",
   "imageFile": "fable_262.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Eagle and the Arrow\"?",
       "choices": [
-        "Guard against the vices of cowardice, bullying, and injustice, particularly when directed at the vulnerable.",
-        "Beware the dangers of pride, contempt, and the unjust abuse of power, reminding us that humility and respect are crucial.",
-        "Reflect on the often-bitter irony of contributing, even unknowingly, to one's own downfall or the means of one's suffering."
+        "Better to starve free than to be a fat slave.",
+        "Boasting of lofty height forgets that the tallest targets draw the axe first.",
+        "It is doubly bitter to be undone by something of our own making."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Eagle and the Arrow\" is: “Reflect on the often-bitter irony of contributing, even unknowingly, to one's own downfall or the means of one's suffering.” — The moral of \"The Eagle and the Arrow\" speaks to the often-bitter irony of contributing, even unknowingly, to one's own downfall or the means of one's suffering."
+      "explanation": "The moral of \"The Eagle and the Arrow\" is: “It is doubly bitter to be undone by something of our own making.” — The moral of \"The Eagle and the Arrow\" speaks to the often-bitter irony of contributing, even unknowingly, to one's own downfall or the means of one's suffering."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Eagle and the Arrow\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts the ironic and tragic demise of a powerful eagle.."
     }
   ]

@@ -2,8 +2,8 @@
   "id": "fable_359",
   "number": 359,
   "title": "The Fighting Cocks and the Turkey",
-  "theme": "Humility",
-  "shortMoral": "Take to heart timeless warnings against the destructive power of pride, contention, and the folly of escalating trivial disputes.",
+  "theme": "Self-Control",
+  "shortMoral": "Pride that turns a tiny slight into a bitter feud ruins everyone involved.",
   "summary": "This fable introduces two proud cocks, described as \"genuine game breed,\" who meet at the boundaries of their respective territories.",
   "audioFile": "fable_359.mp3",
   "imageFile": "fable_359.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fighting Cocks and the Turkey\"?",
       "choices": [
-        "Remember the importance of cultivating virtues, diligence, and self-reliance.",
-        "Recognize virtues of diligence, prudence, and self-reliance.",
-        "Take to heart timeless warnings against the destructive power of pride, contention, and the folly of escalating trivial disputes."
+        "Pride that turns a tiny slight into a bitter feud ruins everyone involved.",
+        "Do not pity another's humble gifts, for what looks small may keep them safe.",
+        "Stop debating whether to begin, or procrastination will steal the best of your days."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Fighting Cocks and the Turkey\" is: “Take to heart timeless warnings against the destructive power of pride, contention, and the folly of escalating trivial disputes.” — The moral of \"The Fighting Cocks and the Turkey\" resounds with timeless warnings against the destructive power of pride, contention, and the folly of escalating trivial disputes."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Fighting Cocks and the Turkey\" is: “Pride that turns a tiny slight into a bitter feud ruins everyone involved.” — The moral of \"The Fighting Cocks and the Turkey\" resounds with timeless warnings against the destructive power of pride, contention, and the folly of escalating trivial disputes."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fighting Cocks and the Turkey\"?",
       "choices": [
         "Discernment — judging true worth instead of being fooled by appearances.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Prudence — thinking ahead and weighing consequences before acting."
       ],
       "answerIndex": 1,
       "explanation": "This fable introduces two proud cocks, described as \"genuine game breed,\" who meet at the boundaries of their respective territories. In family life: Within the family, disputes can often arise over seemingly insignificant matters—a shared toy, who gets the last cookie, or contro"

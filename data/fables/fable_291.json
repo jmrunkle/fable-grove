@@ -3,7 +3,7 @@
   "number": 291,
   "title": "The Drop of Rain",
   "theme": "Unity & Friendship",
-  "shortMoral": "Remember the importance of humility, the intrinsic value of small contributions, and the immense power found in unity and cooperation.",
+  "shortMoral": "Even the tiniest contribution matters when joined with others for a noble purpose.",
   "summary": "This fable tells the story of a single, tiny drop of rain that experiences feelings of insignificance upon falling from its cloud.",
   "audioFile": "fable_291.mp3",
   "imageFile": "fable_291.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Drop of Rain\"?",
       "choices": [
-        "Remember the importance of humility, the intrinsic value of small contributions, and the immense power found in unity and cooperation.",
-        "Reflect on the virtues of diligence, prudence, and responsibility, while cautioning against the vice of sloth, often termed acedia.",
-        "Wisdom looks past outward show to what is genuinely good and useful."
+        "Even the tiniest contribution matters when joined with others for a noble purpose.",
+        "No act of kindness, no matter how small, is ever wasted.",
+        "Example is the best teacher; practice what you preach."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Drop of Rain\" is: “Remember the importance of humility, the intrinsic value of small contributions, and the immense power found in unity and cooperation.” — The moral of \"The Drop of Rain\" highlights the importance of humility, the intrinsic value of small contributions, and the immense power found in unity and cooperation."
+      "explanation": "The moral of \"The Drop of Rain\" is: “Even the tiniest contribution matters when joined with others for a noble purpose.” — The moral of \"The Drop of Rain\" highlights the importance of humility, the intrinsic value of small contributions, and the immense power found in unity and cooperation."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Drop of Rain\"?",
       "choices": [
+        "Unity & Friendship — working together for the common good.",
         "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Unity & Friendship — working together for the common good."
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "This fable tells the story of a single, tiny drop of rain that experiences feelings of insignificance upon falling from its cloud. In family life: A student might occasionally feel that their contribution to the family is minimal, perhaps only doing small chores or having limited"
     }
   ]

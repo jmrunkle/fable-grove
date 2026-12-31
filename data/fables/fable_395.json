@@ -2,8 +2,8 @@
   "id": "fable_395",
   "number": 395,
   "title": "The Hermit and the Bear",
-  "theme": "Discernment",
-  "shortMoral": "Take to heart the critical importance of prudence.",
+  "theme": "Prudence",
+  "shortMoral": "Nothing is more dangerous than a foolish friend.",
   "summary": "This fable recounts the story of a solitary Hermit who once performed a kind deed for a Bear.",
   "audioFile": "fable_395.mp3",
   "imageFile": "fable_395.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Hermit and the Bear\"?",
       "choices": [
-        "Serves as a profound meditation on the virtues of diligence, humility, prudence, and the dignity of labor.",
-        "Reflect on the dangers of pride and the wisdom of humility.",
-        "Take to heart the critical importance of prudence."
+        "Nothing is more dangerous than a foolish friend.",
+        "Harm hatch, harm catch; treachery binds the plotter to the same ruin.",
+        "Please all, and you will please none."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Hermit and the Bear\" is: “Take to heart the critical importance of prudence.” — The moral of \"The Hermit and the Bear\" resounds with the critical importance of prudence, emphasizing that good intentions, though admirable, are insufficient without wise judgment and appropriate…"
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Hermit and the Bear\" is: “Nothing is more dangerous than a foolish friend.” — The moral of \"The Hermit and the Bear\" resounds with the critical importance of prudence, emphasizing that good intentions, though admirable, are insufficient without wise judgment and appropriate…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Hermit and the Bear\"?",
       "choices": [
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable recounts the story of a solitary Hermit who once performed a kind deed for a Bear. In family life: A student might, with the best intentions, try to \"help\" a younger sibling with a school project."
     }
   ]

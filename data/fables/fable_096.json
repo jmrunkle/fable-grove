@@ -3,7 +3,7 @@
   "number": 96,
   "title": "The Geese and the Cranes",
   "theme": "Justice",
-  "shortMoral": "True strength protects what is right instead of twisting excuses for gain.",
+  "shortMoral": "In shared wrongdoing, the slow and weak often pay while the nimble escape.",
   "summary": "This fable recounts the tale of two distinct groups of birds, Geese and Cranes, who are both caught in the act of consuming a farmer's newly sprouted corn.",
   "audioFile": "fable_096.mp3",
   "imageFile": "fable_096.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Geese and the Cranes\"?",
       "choices": [
-        "True strength protects what is right instead of twisting excuses for gain.",
-        "Recognize lasting impression and enduring value of goodness, even when only its remnants remain.",
-        "Wisdom looks past outward show to what is genuinely good and useful."
+        "Foolish passion can disarm even the strongest.",
+        "One reliable skill is worth a hundred clever tricks.",
+        "In shared wrongdoing, the slow and weak often pay while the nimble escape."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Geese and the Cranes\" is: “True strength protects what is right instead of twisting excuses for gain.” — This fable illuminates the often-unjust reality that the weight of consequences for shared misdeeds frequently falls disproportionately upon the less agile or more vulnerable, while the more cunning…"
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Geese and the Cranes\" is: “In shared wrongdoing, the slow and weak often pay while the nimble escape.” — This fable illuminates the often-unjust reality that the weight of consequences for shared misdeeds frequently falls disproportionately upon the less agile or more vulnerable, while the more cunning…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Geese and the Cranes\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable recounts the tale of two distinct groups of birds, Geese and Cranes, who are both caught in the act of consuming a farmer's newly sprouted corn. In family life: Imagine a scenario where two siblings conspire to break a household rule, such as raiding the cookie jar bef"
     }
   ]

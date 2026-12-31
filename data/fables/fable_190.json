@@ -2,8 +2,8 @@
   "id": "fable_190",
   "number": 190,
   "title": "The Hen and the Fox",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Remember the importance of prudence, discernment.",
+  "theme": "Prudence",
+  "shortMoral": "Stay safely out of reach when a sly foe comes bearing sweet compliments.",
   "summary": "This fable recounts the encounter between a cunning Fox and a prudent Hen. The Fox, having found himself in an outhouse with nothing to eat, spies a Hen perched safely out of his reach.",
   "audioFile": "fable_190.mp3",
   "imageFile": "fable_190.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Hen and the Fox\"?",
       "choices": [
-        "Remember the importance of prudence, discernment.",
-        "Remember the importance of prudence, the proper exercise of authority, and the dangers of disproportionate or self-serving solutions.",
-        "Recognize preeminence of true human connection and spiritual wealth over material possessions and superficial judgments."
+        "Stay safely out of reach when a sly foe comes bearing sweet compliments.",
+        "Busy flattery and self-serving show cannot buy genuine favor.",
+        "Easy times puff us up with pride, while hardship reminds us who we really are."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Hen and the Fox\" is: “Remember the importance of prudence, discernment.” — The moral of \"The Hen and the Fox\" powerfully illustrates the importance of prudence, discernment, and wariness against those who use flattery and deception to conceal malicious intentions."
+      "explanation": "The moral of \"The Hen and the Fox\" is: “Stay safely out of reach when a sly foe comes bearing sweet compliments.” — The moral of \"The Hen and the Fox\" powerfully illustrates the importance of prudence, discernment, and wariness against those who use flattery and deception to conceal malicious intentions."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Hen and the Fox\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Unity & Friendship — working together for the common good.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason."
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
       "answerIndex": 0,
       "explanation": "This fable recounts the encounter between a cunning Fox and a prudent Hen. In family life: A student might encounter this fable's lesson when a sibling or cousin tries to coax them into doing something they know is wrong or against their…"

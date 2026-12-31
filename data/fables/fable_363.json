@@ -2,8 +2,8 @@
   "id": "fable_363",
   "number": 363,
   "title": "The Lion and the Echo",
-  "theme": "Perseverance",
-  "shortMoral": "Diligence and patience succeed where overconfidence or laziness fail.",
+  "theme": "Self-Control",
+  "shortMoral": "We are often frightened more by the echo of our own fears than by any real enemy.",
   "summary": "In this fable, the Lion represents power and authority, but also the insecurity that often accompanies them.",
   "audioFile": "fable_363.mp3",
   "imageFile": "fable_363.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Lion and the Echo\"?",
       "choices": [
-        "Seek the profound wisdom found in contentment with one's lot, humility, and gratitude for Divine Providence.",
-        "Diligence and patience succeed where overconfidence or laziness fail.",
-        "The Herdsman's actions in offer a rich opportunity for moral reflection through the lenses of Catholic theology and philosophy:."
+        "A liar will not be believed, even when he speaks the truth.",
+        "True strength resists the greedy bully while showing generosity to the humble.",
+        "We are often frightened more by the echo of our own fears than by any real enemy."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Lion and the Echo\" is: “Diligence and patience succeed where overconfidence or laziness fail.” — The moral of this fable is that we are often frightened more by our own shadows and the reflections of our own fears than by any real enemy."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Lion and the Echo\" is: “We are often frightened more by the echo of our own fears than by any real enemy.” — The moral of this fable is that we are often frightened more by our own shadows and the reflections of our own fears than by any real enemy."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Lion and the Echo\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Unity & Friendship — working together for the common good.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "In this fable, the Lion represents power and authority, but also the insecurity that often accompanies them. As a student, you can use the lesson of the Lion and the Echo to maintain your focus and peace:"
     }
   ]

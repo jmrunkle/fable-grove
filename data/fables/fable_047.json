@@ -3,7 +3,7 @@
   "number": 47,
   "title": "The Fox And The Sick Lion",
   "theme": "Discernment",
-  "shortMoral": "Recognize virtues of prudence and discernment, contrasting them with the vices of malice and deceit.",
+  "shortMoral": "Heed the warning signs left by others before stepping into a trap.",
   "summary": "This fable recounts the tale of a Lion who feigned illness and confined himself to his den, inviting his subjects to pay homage, feigning a desire for their respect and charity.",
   "audioFile": "fable_047.mp3",
   "imageFile": "fable_047.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fox And The Sick Lion\"?",
       "choices": [
-        "Reflect on the virtue of universal charity and a just regard for all creation.",
-        "Recognize virtues of prudence and discernment, contrasting them with the vices of malice and deceit.",
-        "Reflect on the dangers of pride and vainglory, urging us towards humility and an honest assessment of our own worth and role."
+        "A deeply rooted bad habit will not yield until the heart itself desires to change.",
+        "Heed the warning signs left by others before stepping into a trap.",
+        "Be clear in your loyalty; mixing bites with kisses leaves no one trusting you."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Fox And The Sick Lion\" is: “Recognize virtues of prudence and discernment, contrasting them with the vices of malice and deceit.” — The moral of \"The Fox And The Sick Lion\" underscores the virtues of prudence and discernment, contrasting them with the vices of malice and deceit."
+      "explanation": "The moral of \"The Fox And The Sick Lion\" is: “Heed the warning signs left by others before stepping into a trap.” — The moral of \"The Fox And The Sick Lion\" underscores the virtues of prudence and discernment, contrasting them with the vices of malice and deceit."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fox And The Sick Lion\"?",
       "choices": [
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable recounts the tale of a Lion who feigned illness and confined himself to his den, inviting his subjects to pay homage, feigning a desire for their respect and charity. In family life: A student can apply this fable by being discerning about requests or offers from sibli"
     }
   ]

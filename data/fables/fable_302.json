@@ -3,7 +3,7 @@
   "number": 302,
   "title": "The Envious Glow-Worm.",
   "theme": "Contentment",
-  "shortMoral": "Beware of the vice of envy and encourages contentment with the gifts bestowed upon us by God and nature.",
+  "shortMoral": "A modest, steady light outlasts a dazzling glare that soon burns out.",
   "summary": "This fable introduces us to a humble Glow-worm, naturally illuminating a garden with its own modest light.",
   "audioFile": "fable_302.mp3",
   "imageFile": "fable_302.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Envious Glow-Worm.\"?",
       "choices": [
-        "Beware the dangers of unchecked fear, disproportionate anger.",
-        "Beware of the vice of envy and encourages contentment with the gifts bestowed upon us by God and nature.",
-        "Reflect on the virtues of magnanimity, patience, and self-control in the face of petty provocations."
+        "A modest, steady light outlasts a dazzling glare that soon burns out.",
+        "Persuasion is better than force.",
+        "Clever wordplay does not hide guilt when two partners share a theft."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Envious Glow-Worm.\" is: “Beware of the vice of envy and encourages contentment with the gifts bestowed upon us by God and nature.” — The core moral of \"The Envious Glow-Worm\" cautions us against the vice of envy and encourages contentment with the gifts bestowed upon us by God and nature."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Envious Glow-Worm.\" is: “A modest, steady light outlasts a dazzling glare that soon burns out.” — The core moral of \"The Envious Glow-Worm\" cautions us against the vice of envy and encourages contentment with the gifts bestowed upon us by God and nature."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Envious Glow-Worm.\"?",
       "choices": [
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
         "Contentment — valuing real, present blessings over greed or illusion."
       ],
       "answerIndex": 2,

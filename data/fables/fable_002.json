@@ -21,8 +21,8 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Jupiter and the Camel\"?",
       "choices": [
-        "Take heed of avarice, impatience, and the destructive nature of insatiable desire.",
-        "Recognize destructive and self-defeating nature of envy, especially when directed at genuine beauty, virtue, or excellence.",
+        "Letting anger drive you to seek revenge can cost you your lasting liberty.",
+        "Much wants more and loses all; greed destroys the source of its blessings.",
         "Be grateful for your own gifts instead of envying what others have."
       ],
       "answerIndex": 2,
@@ -32,20 +32,20 @@
       "question": "Why did the Camel approach Jupiter with a complaint?",
       "choices": [
         "He had lost his way across the desert and needed directions.",
-        "He envied the horns and features given to other animals and forgot his own strengths.",
-        "He wanted to thank Jupiter for giving him great endurance."
+        "He wanted to thank Jupiter for giving him great endurance.",
+        "He envied the horns and features given to other animals and forgot his own strengths."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "Fixating on what he lacked blinded the Camel to his unique gifts and endurance."
     },
     {
       "question": "What did Jupiter tell the Camel to do?",
       "choices": [
-        "Trade places with the bull for a single season.",
         "Ask the other beasts to share their gifts equally.",
-        "Take the trouble to think and appreciate what he had already been given."
+        "Take the trouble to think and appreciate what he had already been given.",
+        "Trade places with the bull for a single season."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "Self-reflection and gratitude reveal how each creature is fitted for its own purpose."
     }
   ]

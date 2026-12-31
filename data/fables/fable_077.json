@@ -3,7 +3,7 @@
   "number": 77,
   "title": "The Fox and the Countryman",
   "theme": "Truth & Honesty",
-  "shortMoral": "Recognize vice of hypocrisy and the virtue of truthfulness, particularly the consistency between one's words and deeds.",
+  "shortMoral": "Honest deeds must match honest words.",
   "summary": "This fable recounts the tale of a fox who, being relentlessly pursued by huntsmen, seeks refuge from a countryman working in a nearby wood.",
   "audioFile": "fable_077.mp3",
   "imageFile": "fable_077.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fox and the Countryman\"?",
       "choices": [
-        "Recognize vice of hypocrisy and the virtue of truthfulness, particularly the consistency between one's words and deeds.",
-        "Take heed of the intrinsic value of life, even amidst suffering.",
-        "Recognize destructive nature of irrational fear and anxiety, and the lack of prudence and fortitude in the face of perceived."
+        "Honest deeds must match honest words.",
+        "Familiarity breeds contempt.",
+        "Never act in blind haste before knowing all the facts."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Fox and the Countryman\" is: “Recognize vice of hypocrisy and the virtue of truthfulness, particularly the consistency between one's words and deeds.” — The moral of \"The Fox and the Countryman\" powerfully illustrates the vice of hypocrisy and the virtue of truthfulness, particularly the consistency between one's words and deeds."
+      "explanation": "The moral of \"The Fox and the Countryman\" is: “Honest deeds must match honest words.” — The moral of \"The Fox and the Countryman\" powerfully illustrates the vice of hypocrisy and the virtue of truthfulness, particularly the consistency between one's words and deeds."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fox and the Countryman\"?",
       "choices": [
+        "Humility — knowing our true measure and resisting pride or vanity.",
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable recounts the tale of a fox who, being relentlessly pursued by huntsmen, seeks refuge from a countryman working in a nearby wood.."
     }
   ]

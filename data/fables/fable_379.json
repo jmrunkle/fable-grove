@@ -2,8 +2,8 @@
   "id": "fable_379",
   "number": 379,
   "title": "The Nightingale and his Cage",
-  "theme": "Prudence",
-  "shortMoral": "Take to heart profound moral insights, particularly concerning prudence, true freedom, and contentment.",
+  "theme": "Contentment",
+  "shortMoral": "Do not throw away quiet safety chasing an untested freedom you cannot survive.",
   "summary": "This fable recounts the story of a Nightingale who, despite being well-fed and housed in a luxurious cage by a kind owner, grew discontent with his comfortable but confined life.",
   "audioFile": "fable_379.mp3",
   "imageFile": "fable_379.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Nightingale and his Cage\"?",
       "choices": [
-        "Take heed of unchecked greed, the dangers of disputes.",
-        "Take to heart profound moral insights, particularly concerning prudence, true freedom, and contentment.",
-        "Remember the importance of temperance, prudence, and magnanimity."
+        "Malice biting at what is harder than itself only hurts itself.",
+        "Do not throw away quiet safety chasing an untested freedom you cannot survive.",
+        "Be careful what you wish for; getting your wish may bring a danger you did not expect."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Nightingale and his Cage\" is: “Take to heart profound moral insights, particularly concerning prudence, true freedom, and contentment.” — The fable of the Nightingale and his Cage offers profound moral insights, particularly concerning prudence, true freedom, and contentment."
+      "explanation": "The moral of \"The Nightingale and his Cage\" is: “Do not throw away quiet safety chasing an untested freedom you cannot survive.” — The fable of the Nightingale and his Cage offers profound moral insights, particularly concerning prudence, true freedom, and contentment."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Nightingale and his Cage\"?",
       "choices": [
+        "Contentment — valuing real, present blessings over greed or illusion.",
         "Prudence — thinking ahead and weighing consequences before acting.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
         "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
       "answerIndex": 0,

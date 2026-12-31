@@ -2,8 +2,8 @@
   "id": "fable_019",
   "number": 19,
   "title": "The Man and his Two Wives",
-  "theme": "Humility",
-  "shortMoral": "Guard against vanity, selfish ambition, and the destructive nature of conflicting desires when pursued without charity or prudence.",
+  "theme": "Self-Control",
+  "shortMoral": "Yield to every conflicting demand, and you will be left with nothing.",
   "summary": "This fable introduces us to a man who, in a country where it was permitted, had two wives: one who was older than him and another who was much younger.",
   "audioFile": "fable_019.mp3",
   "imageFile": "fable_019.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Man and his Two Wives\"?",
       "choices": [
-        "Guard against vanity, selfish ambition, and the destructive nature of conflicting desires when pursued without charity or prudence.",
-        "Beware the dangers of immoderate desires and the lack of temperance, particularly in relation to bodily pleasures.",
-        "Recognize vice of dishonesty and hypocrisy, particularly when one attempts to disguise self-interest as virtue or service."
+        "Vanity makes us blind to our own plainness until the world laughs us back to reality.",
+        "Malicious slander against another can recoil fatally upon the slanderer.",
+        "Yield to every conflicting demand, and you will be left with nothing."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Man and his Two Wives\" is: “Guard against vanity, selfish ambition, and the destructive nature of conflicting desires when pursued without charity or prudence.” — The moral of \"The Man and his Two Wives\" powerfully condemns vanity, selfish ambition, and the destructive nature of conflicting desires when pursued without charity or prudence."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Man and his Two Wives\" is: “Yield to every conflicting demand, and you will be left with nothing.” — The moral of \"The Man and his Two Wives\" powerfully condemns vanity, selfish ambition, and the destructive nature of conflicting desires when pursued without charity or prudence."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Man and his Two Wives\"?",
       "choices": [
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Unity & Friendship — working together for the common good.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Perseverance — steady, faithful effort even when progress feels slow."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable introduces us to a man who, in a country where it was permitted, had two wives: one who was older than him and another who was much younger. In in family life: Students can apply this fable to situations where individual family members, driven by personal preferences o"
     }
   ]

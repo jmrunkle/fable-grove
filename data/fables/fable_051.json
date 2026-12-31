@@ -3,7 +3,7 @@
   "number": 51,
   "title": "The Tortoise And The Eagle",
   "theme": "Humility",
-  "shortMoral": "Aiming higher than your nature fits can lead to a hard fall.",
+  "shortMoral": "Foolish ambition to rise above your nature can end in a hard fall.",
   "summary": "This fable recounts the tale of a discontented Tortoise who, weary of his slow, earthly existence, harbored a strong desire to fly like the birds.",
   "audioFile": "fable_051.mp3",
   "imageFile": "fable_051.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Tortoise And The Eagle\"?",
       "choices": [
-        "Serves as a profound allegory for the diversity and subjectivity of human opinions.",
-        "Aiming higher than your nature fits can lead to a hard fall.",
-        "Beware of the abuse of power and the injustice of harming the innocent or vulnerable."
+        "Do not let gentle speech and a scholarly mask fool you into stepping outside safety.",
+        "Foolish ambition to rise above your nature can end in a hard fall.",
+        "It is easy to praise mercy in speeches while forgetting it in deeds."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Tortoise And The Eagle\" is: “Aiming higher than your nature fits can lead to a hard fall.” — The moral of \"The Tortoise and the Eagle\" speaks to the dangers of presumption, the virtue of truthfulness, and the inevitable consequences of deceit."
+      "explanation": "The moral of \"The Tortoise And The Eagle\" is: “Foolish ambition to rise above your nature can end in a hard fall.” — The moral of \"The Tortoise and the Eagle\" speaks to the dangers of presumption, the virtue of truthfulness, and the inevitable consequences of deceit."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Tortoise And The Eagle\"?",

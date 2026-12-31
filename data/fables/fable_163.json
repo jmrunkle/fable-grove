@@ -2,8 +2,8 @@
   "id": "fable_163",
   "number": 163,
   "title": "The Knight and his Charger",
-  "theme": "Justice",
-  "shortMoral": "Speaks powerfully to the virtues of prudence, justice, and the consequences of ingratitude and neglect.",
+  "theme": "Gratitude",
+  "shortMoral": "Neglect your faithful helpers in peace, and they will lack strength when trouble returns.",
   "summary": "This fable recounts the story of a knight who diligently cares for his warhorse during wartime, ensuring it is well-fed and in prime condition to bear him bravely into battle.",
   "audioFile": "fable_163.mp3",
   "imageFile": "fable_163.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Knight and his Charger\"?",
       "choices": [
-        "Speaks powerfully to the virtues of prudence, justice, and the consequences of ingratitude and neglect.",
-        "Beware of pride, vanity, and a lack of self-knowledge, advocating instead for humility and prudence.",
-        "Thankfulness turns our eyes from what we lack to the blessings we hold."
+        "Neglect your faithful helpers in peace, and they will lack strength when trouble returns.",
+        "Wander without reason—or lash out in blind anger—and trouble will surely follow.",
+        "Don't flatter yourself that the great even noticed your arrival or departure."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Knight and his Charger\" is: “Speaks powerfully to the virtues of prudence, justice, and the consequences of ingratitude and neglect.” — The moral of \"The Knight and his Charger\" speaks powerfully to the virtues of prudence, justice, and the consequences of ingratitude and neglect, particularly concerning stewardship and preparation."
+      "explanation": "The moral of \"The Knight and his Charger\" is: “Neglect your faithful helpers in peace, and they will lack strength when trouble returns.” — The moral of \"The Knight and his Charger\" speaks powerfully to the virtues of prudence, justice, and the consequences of ingratitude and neglect, particularly concerning stewardship and preparation."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Knight and his Charger\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
         "Unity & Friendship — working together for the common good."
       ],
       "answerIndex": 0,

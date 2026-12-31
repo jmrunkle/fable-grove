@@ -2,8 +2,8 @@
   "id": "fable_369",
   "number": 369,
   "title": "The Litigious Cats",
-  "theme": "Contentment",
-  "shortMoral": "Take heed of unchecked greed, the dangers of disputes.",
+  "theme": "Justice",
+  "shortMoral": "When two rivals let a greedy judge divide their prize, neither wins.",
   "summary": "This fable introduces two hungry cats who, having successfully stolen a piece of cheese, find themselves locked in a fierce disagreement over how to divide their illicit prize.",
   "audioFile": "fable_369.mp3",
   "imageFile": "fable_369.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Litigious Cats\"?",
       "choices": [
-        "Take heed of unchecked greed, the dangers of disputes.",
-        "Take heed of humility, authentic self-worth, and the dangers of vainglory.",
-        "Wisdom looks past outward show to what is genuinely good and useful."
+        "People often tune out plain truth yet lean in eagerly for a good story.",
+        "When two rivals let a greedy judge divide their prize, neither wins.",
+        "Putting on grand airs cannot turn empty vanity into true grace."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Litigious Cats\" is: “Take heed of unchecked greed, the dangers of disputes.” — The moral of \"The Litigious Cats\" is a stark warning against unchecked greed, the dangers of disputes, and the folly of entrusting one's affairs to untrustworthy or self-serving mediators."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Litigious Cats\" is: “When two rivals let a greedy judge divide their prize, neither wins.” — The moral of \"The Litigious Cats\" is a stark warning against unchecked greed, the dangers of disputes, and the folly of entrusting one's affairs to untrustworthy or self-serving mediators."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Litigious Cats\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Unity & Friendship — working together for the common good.",
         "Contentment — valuing real, present blessings over greed or illusion.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable introduces two hungry cats who, having successfully stolen a piece of cheese, find themselves locked in a fierce disagreement over how to divide their illicit prize. In family life: Siblings often squabble over possessions, turns, or parental attention."
     }
   ]

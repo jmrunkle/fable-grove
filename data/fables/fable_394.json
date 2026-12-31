@@ -3,7 +3,7 @@
   "number": 394,
   "title": "The Court of Death",
   "theme": "Discernment",
-  "shortMoral": "Reflect on the profound contemplation of mortality and the preparation for our inevitable end.",
+  "shortMoral": "Remembering that earthly life is brief teaches us to live with wisdom and purpose.",
   "summary": "The brief but profound fable, \"The Court of Death,\" presents a stark image of Death personified not merely as an end, but as a powerful, majestic sovereign.",
   "audioFile": "fable_394.mp3",
   "imageFile": "fable_394.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Court of Death\"?",
       "choices": [
-        "Reflect on the profound contemplation of mortality and the preparation for our inevitable end.",
-        "Seek the absolute necessity of discretion and fidelity, and the dire consequences that befall those who betray a sacred trust.",
-        "Guard against the vices of cowardice and deceit, contrasting them with the virtues of fortitude and truthfulness."
+        "Quiet, diligent labor outlasts empty boasting.",
+        "Easy, overnight showiness withers fast beside strength grown through patience.",
+        "Remembering that earthly life is brief teaches us to live with wisdom and purpose."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Court of Death\" is: “Reflect on the profound contemplation of mortality and the preparation for our inevitable end.” — The moral of \"The Court of Death\" lies in the profound contemplation of mortality and the preparation for our inevitable end, reminding us of the transient nature of earthly life and the ultimate…"
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Court of Death\" is: “Remembering that earthly life is brief teaches us to live with wisdom and purpose.” — The moral of \"The Court of Death\" lies in the profound contemplation of mortality and the preparation for our inevitable end, reminding us of the transient nature of earthly life and the ultimate…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Court of Death\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Prudence — thinking ahead and weighing consequences before acting."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "The brief but profound fable, \"The Court of Death,\" presents a stark image of Death personified not merely as an end, but as a powerful, majestic sovereign. In in family life: This fable encourages a profound appreciation for our loved ones and the preciousness of time shared."
     }
   ]

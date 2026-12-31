@@ -2,8 +2,8 @@
   "id": "fable_349",
   "number": 349,
   "title": "The Cat and the Bat",
-  "theme": "Discernment",
-  "shortMoral": "Reflect on the dangers of self-deception, the betrayal of vows.",
+  "theme": "Truth & Honesty",
+  "shortMoral": "Clever loopholes cannot excuse breaking a solemn promise.",
   "summary": "This fable tells the story of a Cat who, having devoured her master's favorite bird, overhears him threatening her life.",
   "audioFile": "fable_349.mp3",
   "imageFile": "fable_349.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Cat and the Bat\"?",
       "choices": [
-        "Recognize virtue of sincerity and the vice of duplicity, emphasizing the distress caused by inconsistent or unclear intentions.",
-        "Remember the importance of cultivating virtues, diligence, and self-reliance.",
-        "Reflect on the dangers of self-deception, the betrayal of vows."
+        "Earthly riches do not follow virtue, so never measure goodness by wealth.",
+        "Never bite the hand—or strip the shelter—that protected you.",
+        "Clever loopholes cannot excuse breaking a solemn promise."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Cat and the Bat\" is: “Reflect on the dangers of self-deception, the betrayal of vows.” — The core moral of \"The Cat and the Bat\" lies in the dangers of self-deception, the betrayal of vows, and the corruption of reason when confronted by temptation and self-interest."
+      "explanation": "The moral of \"The Cat and the Bat\" is: “Clever loopholes cannot excuse breaking a solemn promise.” — The core moral of \"The Cat and the Bat\" lies in the dangers of self-deception, the betrayal of vows, and the corruption of reason when confronted by temptation and self-interest."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Cat and the Bat\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable tells the story of a Cat who, having devoured her master's favorite bird, overhears him threatening her life. In family life: A student might promise their parents they will clean their room or complete a chore before playing video games."
     }
   ]

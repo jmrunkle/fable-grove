@@ -3,7 +3,7 @@
   "number": 374,
   "title": "The Three Vases",
   "theme": "Contentment",
-  "shortMoral": "Recognize destructive consequences of avarice, presumption, and a lack of fraternal charity.",
+  "shortMoral": "Greedy suspicion can spark bitter family quarrels over nothing at all.",
   "summary": "This fable recounts the tale of an old man, consumed by avarice, who amassed a great fortune in gold and secured it in three hidden vases.",
   "audioFile": "fable_374.mp3",
   "imageFile": "fable_374.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Three Vases\"?",
       "choices": [
-        "Recognize virtues of prudence, self-knowledge, and humility, while cautioning against the vices of vanity and presumption.",
-        "Recognize destructive consequences of avarice, presumption, and a lack of fraternal charity.",
-        "Remember the importance of prudence and wisdom."
+        "Be clear in your loyalty; mixing bites with kisses leaves no one trusting you.",
+        "Greedy suspicion can spark bitter family quarrels over nothing at all.",
+        "Greed that steals from the poorest exposes a heart emptier than theirs."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Three Vases\" is: “Recognize destructive consequences of avarice, presumption, and a lack of fraternal charity.” — The fable of \"The Three Vases\" powerfully illustrates the destructive consequences of avarice, presumption, and a lack of fraternal charity."
+      "explanation": "The moral of \"The Three Vases\" is: “Greedy suspicion can spark bitter family quarrels over nothing at all.” — The fable of \"The Three Vases\" powerfully illustrates the destructive consequences of avarice, presumption, and a lack of fraternal charity."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Three Vases\"?",

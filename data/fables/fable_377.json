@@ -3,7 +3,7 @@
   "number": 377,
   "title": "The Farmer and his Three Enemies",
   "theme": "Truth & Honesty",
-  "shortMoral": "Recognize moral imperative of honesty, humility, and genuine repentance in the face of our misdeeds.",
+  "shortMoral": "Lying and blaming others only double the guilt of a wrong deed.",
   "summary": "\"The Farmer and his Three Enemies\" presents a cautionary tale about the varied responses to wrongdoing and their corresponding consequences.",
   "audioFile": "fable_377.mp3",
   "imageFile": "fable_377.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Farmer and his Three Enemies\"?",
       "choices": [
-        "A small, safe blessing is better than dangerous wealth.",
-        "Every member of a community depends on the others for the common good.",
-        "Recognize moral imperative of honesty, humility, and genuine repentance in the face of our misdeeds."
+        "Every member of a body depends on the others for the common good.",
+        "You may share the labors of the mighty, but you will rarely share the spoil.",
+        "Lying and blaming others only double the guilt of a wrong deed."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Farmer and his Three Enemies\" is: “Recognize moral imperative of honesty, humility, and genuine repentance in the face of our misdeeds.” — This fable profoundly illustrates the moral imperative of honesty, humility, and genuine repentance in the face of our misdeeds, contrasting it sharply with the compounded gravity of sin aggravated…"
+      "explanation": "The moral of \"The Farmer and his Three Enemies\" is: “Lying and blaming others only double the guilt of a wrong deed.” — This fable profoundly illustrates the moral imperative of honesty, humility, and genuine repentance in the face of our misdeeds, contrasting it sharply with the compounded gravity of sin aggravated…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Farmer and his Three Enemies\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "\"The Farmer and his Three Enemies\" presents a cautionary tale about the varied responses to wrongdoing and their corresponding consequences.."
     }
   ]

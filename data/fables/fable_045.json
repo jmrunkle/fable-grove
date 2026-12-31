@@ -2,8 +2,8 @@
   "id": "fable_045",
   "number": 45,
   "title": "The Wolf, the Fox, and the Ape",
-  "theme": "Justice",
-  "shortMoral": "Reflect on profound truths about justice, character, and the consequences of one's reputation.",
+  "theme": "Truth & Honesty",
+  "shortMoral": "A bad reputation follows you even when you speak the truth.",
   "summary": "This fable recounts a legal dispute between a Wolf and a Fox, brought before an Ape who serves as the judge.",
   "audioFile": "fable_045.mp3",
   "imageFile": "fable_045.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Wolf, the Fox, and the Ape\"?",
       "choices": [
-        "Reflect on profound truths about justice, character, and the consequences of one's reputation.",
-        "Take to heart timeless warnings against the destructive power of pride, contention, and the folly of escalating trivial disputes.",
-        "The enduring moral of centers on the profound value of freedom and the potential hidden costs of material comfort and security."
+        "A bad reputation follows you even when you speak the truth.",
+        "Look beyond your own gain when your methods muddy the water for everyone else.",
+        "Distant appearances often promise far more worth than closer inspection reveals."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Wolf, the Fox, and the Ape\" is: “Reflect on profound truths about justice, character, and the consequences of one's reputation.” — The moral of this fable delves into profound truths about justice, character, and the consequences of one's reputation, drawing parallels from theological and philosophical traditions."
+      "explanation": "The moral of \"The Wolf, the Fox, and the Ape\" is: “A bad reputation follows you even when you speak the truth.” — The moral of this fable delves into profound truths about justice, character, and the consequences of one's reputation, drawing parallels from theological and philosophical traditions."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Wolf, the Fox, and the Ape\"?",
       "choices": [
         "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
       "answerIndex": 1,
       "explanation": "This fable recounts a legal dispute between a Wolf and a Fox, brought before an Ape who serves as the judge. In family life: In the family, a student can apply this fable by understanding the power of their reputation."

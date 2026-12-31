@@ -2,8 +2,8 @@
   "id": "fable_310",
   "number": 310,
   "title": "The Lynx and the Mole",
-  "theme": "Humility",
-  "shortMoral": "The enduring moral of is a profound lesson in humility, contentment with one's God-given gifts.",
+  "theme": "Gratitude",
+  "shortMoral": "Do not pity another's humble gifts, for what looks small may keep them safe.",
   "summary": "The fable of \"The Lynx and the Mole\" presents a powerful contrast between two creatures, highlighting the dangers of pride and the virtues of humility and contentment.",
   "audioFile": "fable_310.mp3",
   "imageFile": "fable_310.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Lynx and the Mole\"?",
       "choices": [
-        "The enduring moral of is a profound lesson in humility, contentment with one's God-given gifts.",
-        "Recognize virtues of prudence, humility, and the respect for the labor and property of others.",
-        "Seek the profound virtue of sacrificial love, particularly parental duty, and the deep joy found in self-giving."
+        "Do not pity another's humble gifts, for what looks small may keep them safe.",
+        "Be clear in your loyalty; mixing bites with kisses leaves no one trusting you.",
+        "Actions speak louder than words."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Lynx and the Mole\" is: “The enduring moral of is a profound lesson in humility, contentment with one's God-given gifts.” — The enduring moral of \"The Lynx and the Mole\" is a profound lesson in humility, contentment with one's God-given gifts, and the perilous consequences of pride and rash judgment, emphasizing the…"
+      "explanation": "The moral of \"The Lynx and the Mole\" is: “Do not pity another's humble gifts, for what looks small may keep them safe.” — The enduring moral of \"The Lynx and the Mole\" is a profound lesson in humility, contentment with one's God-given gifts, and the perilous consequences of pride and rash judgment, emphasizing the…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Lynx and the Mole\"?",
       "choices": [
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
       "answerIndex": 0,

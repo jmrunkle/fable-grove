@@ -3,7 +3,7 @@
   "number": 83,
   "title": "The Goatherd And The Goats",
   "theme": "Unity & Friendship",
-  "shortMoral": "Beware the dangers of misplaced priorities, disloyalty, and imprudence.",
+  "shortMoral": "Never neglect old, loyal friends in hopes of winning new ones.",
   "summary": "This fable recounts the unfortunate tale of a Goatherd during a severe winter storm.",
   "audioFile": "fable_083.mp3",
   "imageFile": "fable_083.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Goatherd And The Goats\"?",
       "choices": [
-        "Beware the dangers of misplaced priorities, disloyalty, and imprudence.",
-        "Remember the importance of prudence and the perils of rash judgment.",
-        "Remember the importance of custom in shaping human life and the virtue of contentment."
+        "Never neglect old, loyal friends in hopes of winning new ones.",
+        "A humble, quiet station often brings safety that lofty rank cannot buy.",
+        "Choose your companions wisely, for bad company brings trouble upon the innocent too."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Goatherd And The Goats\" is: “Beware the dangers of misplaced priorities, disloyalty, and imprudence.” — The moral of \"The Goatherd And The Goats\" profoundly underscores the dangers of misplaced priorities, disloyalty, and imprudence."
+      "explanation": "The moral of \"The Goatherd And The Goats\" is: “Never neglect old, loyal friends in hopes of winning new ones.” — The moral of \"The Goatherd And The Goats\" profoundly underscores the dangers of misplaced priorities, disloyalty, and imprudence."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Goatherd And The Goats\"?",

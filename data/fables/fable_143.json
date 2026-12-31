@@ -2,8 +2,8 @@
   "id": "fable_143",
   "number": 143,
   "title": "The Old Man and Death",
-  "theme": "Prudence",
-  "shortMoral": "Take heed of the intrinsic value of life, even amidst suffering.",
+  "theme": "Gratitude",
+  "shortMoral": "We cling to life far more dearly than our complaints pretend.",
   "summary": "This fable tells the story of an aged and weary peasant, burdened by a heavy load of firewood and a life filled with relentless toil and unhappiness.",
   "audioFile": "fable_143.mp3",
   "imageFile": "fable_143.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Old Man and Death\"?",
       "choices": [
-        "Take heed of prudence, justice, and the dangers of ingratitude.",
-        "Take heed of the intrinsic value of life, even amidst suffering.",
-        "Remember the importance of temperance, prudence, and magnanimity."
+        "Those who cannot back up their threats should at least speak civilly.",
+        "We cling to life far more dearly than our complaints pretend.",
+        "We are often frightened more by the echo of our own fears than by any real enemy."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Old Man and Death\" is: “Take heed of the intrinsic value of life, even amidst suffering.” — The moral of \"The Old Man and Death\" is a stark reminder of the intrinsic value of life, even amidst suffering, and the human tendency to prefer the known difficulties of existence over the…"
+      "explanation": "The moral of \"The Old Man and Death\" is: “We cling to life far more dearly than our complaints pretend.” — The moral of \"The Old Man and Death\" is a stark reminder of the intrinsic value of life, even amidst suffering, and the human tendency to prefer the known difficulties of existence over the…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Old Man and Death\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
         "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable tells the story of an aged and weary peasant, burdened by a heavy load of firewood and a life filled with relentless toil and unhappiness. In family life: A student might feel overwhelmed by household chores, sibling arguments, or parental expectations, perhaps thinkin"
     }
   ]

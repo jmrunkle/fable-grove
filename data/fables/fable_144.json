@@ -2,8 +2,8 @@
   "id": "fable_144",
   "number": 144,
   "title": "The Old Woman and the Doctor",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Guard against deceit, fraud, and the exploitation of the vulnerable, while upholding the triumph of truth and justice.",
+  "theme": "Justice",
+  "shortMoral": "Clever fraud eventually trips over its own greed.",
   "summary": "This fable recounts the tale of an Old Woman afflicted with poor eyesight who seeks the help of a highly skilled, yet profoundly dishonest, Doctor.",
   "audioFile": "fable_144.mp3",
   "imageFile": "fable_144.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Old Woman and the Doctor\"?",
       "choices": [
-        "Guard against deceit, fraud, and the exploitation of the vulnerable, while upholding the triumph of truth and justice.",
-        "Beware the dangers of contentious disputes and the unjust outcomes that can arise from failing to settle matters amicably.",
-        "Probes themes of justice, pride, and the particular suffering that can accompany a fall from power."
+        "Clever fraud eventually trips over its own greed.",
+        "Travel and fashion cannot make a fool wise; true refinement comes from virtue.",
+        "Do not let a trapped deceiver talk you out of telling the truth."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Old Woman and the Doctor\" is: “Guard against deceit, fraud, and the exploitation of the vulnerable, while upholding the triumph of truth and justice.” — The moral of \"The Old Woman and the Doctor\" profoundly condemns deceit, fraud, and the exploitation of the vulnerable, while upholding the triumph of truth and justice."
+      "explanation": "The moral of \"The Old Woman and the Doctor\" is: “Clever fraud eventually trips over its own greed.” — The moral of \"The Old Woman and the Doctor\" profoundly condemns deceit, fraud, and the exploitation of the vulnerable, while upholding the triumph of truth and justice."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Old Woman and the Doctor\"?",
       "choices": [
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Unity & Friendship — working together for the common good.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Prudence — thinking ahead and weighing consequences before acting."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable recounts the tale of an Old Woman afflicted with poor eyesight who seeks the help of a highly skilled, yet profoundly dishonest, Doctor. In family life: A student can apply this fable by understanding the importance of honesty and respect for shared property within the"
     }
   ]

@@ -3,7 +3,7 @@
   "number": 24,
   "title": "The Fatal Courtship",
   "theme": "Humility",
-  "shortMoral": "Guard against the virtues of prudence and humility.",
+  "shortMoral": "Overreaching ambition and mismatched alliances can end in disaster.",
   "summary": "This fable recounts the tale of a courageous mouse who, having previously been saved by a lion and offered friendship in return for his assistance, becomes emboldened by this unusual alliance.",
   "audioFile": "fable_024.mp3",
   "imageFile": "fable_024.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fatal Courtship\"?",
       "choices": [
-        "Recognize devastating consequences of calumny, deceit, and the unchecked spread of fear.",
-        "Guard against the virtues of prudence and humility.",
-        "Seek the admonition against idle criticism, especially from those who themselves contribute nothing of worth."
+        "Losing your temper over a tiny annoyance hurts you far more than it hurts the pest.",
+        "Ignore petty insults when a far greater danger demands your focus.",
+        "Overreaching ambition and mismatched alliances can end in disaster."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Fatal Courtship\" is: “Guard against the virtues of prudence and humility.” — This fable serves as a profound lesson on the virtues of prudence and humility, cautioning against the dangers of disproportionate ambition and a lack of self-awareness."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Fatal Courtship\" is: “Overreaching ambition and mismatched alliances can end in disaster.” — This fable serves as a profound lesson on the virtues of prudence and humility, cautioning against the dangers of disproportionate ambition and a lack of self-awareness."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fatal Courtship\"?",
       "choices": [
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable recounts the tale of a courageous mouse who, having previously been saved by a lion and offered friendship in return for his assistance, becomes emboldened by this… In family life: A student can apply this fable by understanding and respecting the natural order and rol"
     }
   ]

@@ -3,7 +3,7 @@
   "number": 145,
   "title": "The Wolf in Sheep’s Clothing",
   "theme": "Truth & Honesty",
-  "shortMoral": "Seek the condemnation of deceit, hypocrisy, and the grave harm they inflict.",
+  "shortMoral": "Appearances are deceptive; hidden wickedness is exposed in the end.",
   "summary": "\"The Wolf in Sheep's Clothing\" tells the story of a cunning wolf who devises a deceptive plan to gain entry into a sheepfold.",
   "audioFile": "fable_145.mp3",
   "imageFile": "fable_145.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Wolf in Sheep’s Clothing\"?",
       "choices": [
-        "Beware of avarice, injustice, and especially uncontrolled wrath, which often lead to self-inflicted harm.",
-        "Seek the condemnation of deceit, hypocrisy, and the grave harm they inflict.",
-        "Reflect on the nature of true companionship versus superficial relationships."
+        "Do not let gentle speech and a scholarly mask fool you into stepping outside safety.",
+        "Appearances are deceptive; hidden wickedness is exposed in the end.",
+        "Look before you leap."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Wolf in Sheep’s Clothing\" is: “Seek the condemnation of deceit, hypocrisy, and the grave harm they inflict.” — The core moral of \"The Wolf in Sheep's Clothing\" is the condemnation of deceit, hypocrisy, and the grave harm they inflict, emphasizing that hidden wickedness will ultimately be exposed and justly…"
+      "explanation": "The moral of \"The Wolf in Sheep’s Clothing\" is: “Appearances are deceptive; hidden wickedness is exposed in the end.” — The core moral of \"The Wolf in Sheep's Clothing\" is the condemnation of deceit, hypocrisy, and the grave harm they inflict, emphasizing that hidden wickedness will ultimately be exposed and justly…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Wolf in Sheep’s Clothing\"?",
       "choices": [
+        "Discernment — judging true worth instead of being fooled by appearances.",
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Perseverance — steady, faithful effort even when progress feels slow."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "\"The Wolf in Sheep's Clothing\" tells the story of a cunning wolf who devises a deceptive plan to gain entry into a sheepfold. In family life: A student might encounter this fable's lesson when a sibling or friend pretends to be helpful or kind only to manipulate a parent or anoth"
     }
   ]

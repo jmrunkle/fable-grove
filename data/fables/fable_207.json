@@ -2,8 +2,8 @@
   "id": "fable_207",
   "number": 207,
   "title": "Jupiter and a Bee",
-  "theme": "Contentment",
-  "shortMoral": "Recognize dangerous nature of malice, spite, and the imprudent desire for destructive power.",
+  "theme": "Self-Control",
+  "shortMoral": "Spiteful wishes often carry a sting that destroys the wisher too.",
   "summary": "This fable recounts the story of a Bee who, having presented Jupiter with a gift of honey, was granted a wish.",
   "audioFile": "fable_207.mp3",
   "imageFile": "fable_207.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Jupiter and a Bee\"?",
       "choices": [
-        "Recognize vice of pride and the virtue of humility, emphasizing the interconnectedness of creation and the folly of self-sufficiency.",
-        "Recognize virtues of prudence, self-knowledge, and humility, while cautioning against the vices of vanity and presumption.",
-        "Recognize dangerous nature of malice, spite, and the imprudent desire for destructive power."
+        "Beware lest you lose the substance by grasping at the shadow.",
+        "Spiteful wishes often carry a sting that destroys the wisher too.",
+        "No one trusts a traitor who sells out a companion to save himself."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"Jupiter and a Bee\" is: “Recognize dangerous nature of malice, spite, and the imprudent desire for destructive power.” — The core moral of \"Jupiter and a Bee\" illuminates the dangerous nature of malice, spite, and the imprudent desire for destructive power."
+      "answerIndex": 1,
+      "explanation": "The moral of \"Jupiter and a Bee\" is: “Spiteful wishes often carry a sting that destroys the wisher too.” — The core moral of \"Jupiter and a Bee\" illuminates the dangerous nature of malice, spite, and the imprudent desire for destructive power."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Jupiter and a Bee\"?",
       "choices": [
-        "Contentment — valuing real, present blessings over greed or illusion.",
         "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts the story of a Bee who, having presented Jupiter with a gift of honey, was granted a wish. In in family life: Imagine a student who feels slighted by a sibling and, out of anger or \"ill-nature,\" wishes for something truly bad to happen to them – perhaps for…"
     }
   ]

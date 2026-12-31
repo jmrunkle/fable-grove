@@ -3,7 +3,7 @@
   "number": 89,
   "title": "The Old Man and His Sons",
   "theme": "Unity & Friendship",
-  "shortMoral": "Recognize paramount importance of unity, concord, and fraternal charity.",
+  "shortMoral": "In union there is strength.",
   "summary": "This fable recounts the tale of an old man with numerous sons who were constantly at odds with one another, despite his frequent admonitions to live in peace.",
   "audioFile": "fable_089.mp3",
   "imageFile": "fable_089.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Old Man and His Sons\"?",
       "choices": [
-        "Recognize paramount importance of unity, concord, and fraternal charity.",
-        "Take heed of unchecked greed, the dangers of disputes.",
-        "Recognize profound barriers to true reconciliation and peace when deep, unatoned harms remain."
+        "In union there is strength.",
+        "Check your own glass before announcing a grand discovery to the world.",
+        "One bright hour of purposeful life is worth a thousand years of idle sleep."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Old Man and His Sons\" is: “Recognize paramount importance of unity, concord, and fraternal charity.” — The moral of this fable underscores the paramount importance of unity, concord, and fraternal charity, especially within a community or family, as these virtues provide collective strength and…"
+      "explanation": "The moral of \"The Old Man and His Sons\" is: “In union there is strength.” — The moral of this fable underscores the paramount importance of unity, concord, and fraternal charity, especially within a community or family, as these virtues provide collective strength and…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Old Man and His Sons\"?",

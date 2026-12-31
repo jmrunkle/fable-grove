@@ -3,7 +3,7 @@
   "number": 3,
   "title": "The Lion Hunting with Other Beasts",
   "theme": "Justice",
-  "shortMoral": "Beware of partnerships with the powerful who twist every rule to their own gain.",
+  "shortMoral": "You may share the labors of the mighty, but you will rarely share the spoil.",
   "summary": "This fable recounts the tale of an unlikely hunting party composed of a powerful Lion and three much weaker animals: a Heifer, a Goat, and a Sheep.",
   "audioFile": "fable_003.mp3",
   "imageFile": "fable_003.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Lion Hunting with Other Beasts\"?",
       "choices": [
-        "Beware of partnerships with the powerful who twist every rule to their own gain.",
-        "Beware the dangers of pride, contempt, and the unjust abuse of power, reminding us that humility and respect are crucial.",
-        "Seek the profound wisdom of understanding one's own limitations and vulnerabilities, and exercising prudence in choosing companions."
+        "You may share the labors of the mighty, but you will rarely share the spoil.",
+        "The tongue can build the finest good or cause the deepest harm.",
+        "Do not try to imitate graces that do not fit your own nature."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Lion Hunting with Other Beasts\" is: “Beware of partnerships with the powerful who twist every rule to their own gain.” — The moral of \"The Lion Hunting with Other Beasts\" is a profound lesson in justice, the perils of avarice, and the abuse of power, illuminated by the wisdom of the Catholic tradition and classical…"
+      "explanation": "The moral of \"The Lion Hunting with Other Beasts\" is: “You may share the labors of the mighty, but you will rarely share the spoil.” — The moral of \"The Lion Hunting with Other Beasts\" is a profound lesson in justice, the perils of avarice, and the abuse of power, illuminated by the wisdom of the Catholic tradition and classical…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Lion Hunting with Other Beasts\"?",

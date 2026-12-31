@@ -2,8 +2,8 @@
   "id": "fable_397",
   "number": 397,
   "title": "The Eclipse",
-  "theme": "Prudence",
-  "shortMoral": "Recognize pitfalls of rash judgment and the virtue of prudence in seeking truth.",
+  "theme": "Discernment",
+  "shortMoral": "Look for what has come between you before blaming a faithful light for fading.",
   "summary": "This fable recounts a celestial incident where the Moon, finding herself in darkness, complains to the Sun about his perceived neglect.",
   "audioFile": "fable_397.mp3",
   "imageFile": "fable_397.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Eclipse\"?",
       "choices": [
-        "Recognize concept of Divine Providence, gratitude, and the wisdom of trusting in a higher plan.",
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
-        "Recognize pitfalls of rash judgment and the virtue of prudence in seeking truth."
+        "Neglect your faithful helpers in peace, and they will lack strength when trouble returns.",
+        "Easier said than done; a bold plan means little if no one dares carry it out.",
+        "Look for what has come between you before blaming a faithful light for fading."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Eclipse\" is: “Recognize pitfalls of rash judgment and the virtue of prudence in seeking truth.” — The fable of \"The Eclipse\" profoundly illustrates the pitfalls of rash judgment and the virtue of prudence in seeking truth."
+      "explanation": "The moral of \"The Eclipse\" is: “Look for what has come between you before blaming a faithful light for fading.” — The fable of \"The Eclipse\" profoundly illustrates the pitfalls of rash judgment and the virtue of prudence in seeking truth."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Eclipse\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Humility — knowing our true measure and resisting pride or vanity.",
         "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
       "answerIndex": 0,

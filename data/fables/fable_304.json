@@ -3,7 +3,7 @@
   "number": 304,
   "title": "The Mastiff and the Curs",
   "theme": "Self-Control",
-  "shortMoral": "Reflect on the virtues of magnanimity, patience, and self-control in the face of petty provocations.",
+  "shortMoral": "True greatness stays calm and ignores the yapping of petty critics.",
   "summary": "This fable introduces a scene where a dignified Mastiff, a guardian of his village, walks calmly with his young puppy.",
   "audioFile": "fable_304.mp3",
   "imageFile": "fable_304.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Mastiff and the Curs\"?",
       "choices": [
-        "Reflect on the transformative power of trials and tribulations.",
-        "Reflect on the virtues of magnanimity, patience, and self-control in the face of petty provocations.",
-        "Reflect on the discernment between superficial appearances and intrinsic worth."
+        "High wealth attracts danger, while humble simplicity travels in safety.",
+        "Honest work keeps a tool bright and sharp, while idleness lets it rust away.",
+        "True greatness stays calm and ignores the yapping of petty critics."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Mastiff and the Curs\" is: “Reflect on the virtues of magnanimity, patience, and self-control in the face of petty provocations.” — The moral of \"The Mastiff and the Curs\" speaks to the virtues of magnanimity, patience, and self-control in the face of petty provocations, recognizing that true excellence does not need to prove…"
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Mastiff and the Curs\" is: “True greatness stays calm and ignores the yapping of petty critics.” — The moral of \"The Mastiff and the Curs\" speaks to the virtues of magnanimity, patience, and self-control in the face of petty provocations, recognizing that true excellence does not need to prove…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Mastiff and the Curs\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
         "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable introduces a scene where a dignified Mastiff, a guardian of his village, walks calmly with his young puppy. In family life: When a younger sibling is acting annoying, teasing, or trying to provoke an argument (acting like a \"cur\"), it's easy to get angry and retaliate."
     }
   ]

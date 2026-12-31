@@ -2,8 +2,8 @@
   "id": "fable_290",
   "number": 290,
   "title": "The Blind Sheep",
-  "theme": "Unity & Friendship",
-  "shortMoral": "Mutual loyalty and cooperation keep a community strong.",
+  "theme": "Discernment",
+  "shortMoral": "Seeing injustice flourish can make innocence ache for a gentler world.",
   "summary": "This fable recounts the tale of a once-sighted Sheep who, having become blind some years prior, is offered a cure by an Owl, an esteemed Oculist to the Eagle.",
   "audioFile": "fable_290.mp3",
   "imageFile": "fable_290.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Blind Sheep\"?",
       "choices": [
-        "Guard against the Driver's avarice and lack of charity.",
-        "Mutual loyalty and cooperation keep a community strong.",
-        "Seek the critical importance of discernment and the danger of judging solely by appearances."
+        "Seeing injustice flourish can make innocence ache for a gentler world.",
+        "Dotage and favoritism can harm the very child they try to pamper.",
+        "Hypocrites preach sacrifice to everyone while hiding their own secret hoard."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Blind Sheep\" is: “Mutual loyalty and cooperation keep a community strong.” — The \"Blind Sheep\" offers a profound moral about the weariness of witnessing sin and the preference for spiritual peace over painful reality, a sentiment deeply echoed in classical and theological…"
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Blind Sheep\" is: “Seeing injustice flourish can make innocence ache for a gentler world.” — The \"Blind Sheep\" offers a profound moral about the weariness of witnessing sin and the preference for spiritual peace over painful reality, a sentiment deeply echoed in classical and theological…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Blind Sheep\"?",
       "choices": [
         "Discernment — judging true worth instead of being fooled by appearances.",
-        "Unity & Friendship — working together for the common good.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable recounts the tale of a once-sighted Sheep who, having become blind some years prior, is offered a cure by an Owl, an esteemed Oculist to the Eagle. In in family life: A student can apply this fable by choosing to disengage from or avoid conversations and activities tha"
     }
   ]

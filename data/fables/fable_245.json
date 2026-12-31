@@ -3,7 +3,7 @@
   "number": 245,
   "title": "The Crow and the Pitcher",
   "theme": "Perseverance",
-  "shortMoral": "Recognize virtues of perseverance, practical wisdom, and the effective use of small.",
+  "shortMoral": "Necessity is the mother of invention; little by little does the trick.",
   "summary": "This fable recounts the tale of a thirsty Crow who discovers a pitcher containing a small amount of water, just out of reach at the bottom.",
   "audioFile": "fable_245.mp3",
   "imageFile": "fable_245.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Crow and the Pitcher\"?",
       "choices": [
-        "Recognize virtues of perseverance, practical wisdom, and the effective use of small.",
-        "Take heed of prudence, discernment, and the unchanging nature of certain evils, even when they masquerade as vulnerability or need.",
-        "Beware the dangers of pride and vainglory, contrasting them with the quiet dignity of humble, purposeful labor."
+        "Necessity is the mother of invention; little by little does the trick.",
+        "Foolish wagers made in excess take sharp wit to untangle in the light of day.",
+        "When the follower insists on leading without sight, the whole body suffers."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Crow and the Pitcher\" is: “Recognize virtues of perseverance, practical wisdom, and the effective use of small.” — The moral of \"The Crow and the Pitcher\" underscores the virtues of perseverance, practical wisdom, and the effective use of small, consistent efforts to overcome significant obstacles."
+      "explanation": "The moral of \"The Crow and the Pitcher\" is: “Necessity is the mother of invention; little by little does the trick.” — The moral of \"The Crow and the Pitcher\" underscores the virtues of perseverance, practical wisdom, and the effective use of small, consistent efforts to overcome significant obstacles."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Crow and the Pitcher\"?",

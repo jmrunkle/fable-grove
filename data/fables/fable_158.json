@@ -3,7 +3,7 @@
   "number": 158,
   "title": "Mercury and the Carver",
   "theme": "Humility",
-  "shortMoral": "Reflect on the vice of pride and vainglory, urging humility and an honest assessment of one's own worth.",
+  "shortMoral": "Those who fish for compliments often hear a humbling truth.",
   "summary": "This fable recounts the tale of Mercury, the Roman god of trade, eloquence, and messages, who harbored a desire to gauge his standing and esteem among mortal men.",
   "audioFile": "fable_158.mp3",
   "imageFile": "fable_158.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Mercury and the Carver\"?",
       "choices": [
-        "Beware of partnerships with the powerful who twist every rule to their own gain.",
-        "Reflect on the vice of pride and vainglory, urging humility and an honest assessment of one's own worth.",
-        "Recognize cardinal virtue of prudence, especially in discerning and prioritizing dangers."
+        "Inner character shapes our happiness far more than outward luck ever can.",
+        "Those who fish for compliments often hear a humbling truth.",
+        "Correct small faults early before they grow into great crimes."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"Mercury and the Carver\" is: “Reflect on the vice of pride and vainglory, urging humility and an honest assessment of one's own worth.” — The moral of \"Mercury and the Carver\" profoundly speaks to the vice of pride and vainglory, urging humility and an honest assessment of one's own worth, especially in the eyes of God and others…"
+      "explanation": "The moral of \"Mercury and the Carver\" is: “Those who fish for compliments often hear a humbling truth.” — The moral of \"Mercury and the Carver\" profoundly speaks to the vice of pride and vainglory, urging humility and an honest assessment of one's own worth, especially in the eyes of God and others…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Mercury and the Carver\"?",
       "choices": [
+        "Perseverance — steady, faithful effort even when progress feels slow.",
         "Contentment — valuing real, present blessings over greed or illusion.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable recounts the tale of Mercury, the Roman god of trade, eloquence, and messages, who harbored a desire to gauge his standing and esteem among mortal men. In family life: A student might, for instance, believe they are indispensable or the \"favorite\" child, expecting cons"
     }
   ]

@@ -3,7 +3,7 @@
   "number": 251,
   "title": "The Shepherd and the Young Wolf",
   "theme": "Truth & Honesty",
-  "shortMoral": "Guard against duplicity, treachery, and the corrosive nature of deceit, even when masked by a show of loyalty.",
+  "shortMoral": "Double-dealing behind a loyal mask always catches up with the traitor.",
   "summary": "This fable tells the story of a shepherd who discovers a young wolf cub and raises it among his loyal sheepdogs.",
   "audioFile": "fable_251.mp3",
   "imageFile": "fable_251.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Shepherd and the Young Wolf\"?",
       "choices": [
-        "Recognize futility and spiritual danger of avarice.",
-        "Guard against duplicity, treachery, and the corrosive nature of deceit, even when masked by a show of loyalty.",
-        "Remember the importance of prudence and discernment, particularly when dealing with those of known malice."
+        "Betrayal by a trusted guardian is far worse than an attack by an open foe.",
+        "Kindness wins loyal gratitude far more surely than fear ever can.",
+        "Double-dealing behind a loyal mask always catches up with the traitor."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Shepherd and the Young Wolf\" is: “Guard against duplicity, treachery, and the corrosive nature of deceit, even when masked by a show of loyalty.” — The moral of \"The Shepherd and the Young Wolf\" profoundly condemns duplicity, treachery, and the corrosive nature of deceit, even when masked by a show of loyalty."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Shepherd and the Young Wolf\" is: “Double-dealing behind a loyal mask always catches up with the traitor.” — The moral of \"The Shepherd and the Young Wolf\" profoundly condemns duplicity, treachery, and the corrosive nature of deceit, even when masked by a show of loyalty."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Shepherd and the Young Wolf\"?",
       "choices": [
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Prudence — thinking ahead and weighing consequences before acting."
       ],
       "answerIndex": 0,
       "explanation": "This fable tells the story of a shepherd who discovers a young wolf cub and raises it among his loyal sheepdogs. In family life: A student can apply this fable by consistently being truthful and sincere in their interactions with family members, rather than feigning obedience…"

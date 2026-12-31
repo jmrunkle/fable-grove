@@ -2,8 +2,8 @@
   "id": "fable_279",
   "number": 279,
   "title": "The Fox",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Recognize virtue of prudence and the vices of insolence and servile flattery, especially in interactions with those in power.",
+  "theme": "Prudence",
+  "shortMoral": "Around a touchy tyrant, neither blunt insult nor false flattery is as safe as tactful silence.",
   "summary": "This fable recounts the perilous situation faced by forest animals summoned to the den of their tyrannical ruler, the Lion.",
   "audioFile": "fable_279.mp3",
   "imageFile": "fable_279.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fox\"?",
       "choices": [
-        "Reflect on themes of justice, prudence, and the dangers of unbridled generosity when faced with ill-will.",
-        "Take heed of prudence, temperance, and the dangers of disarming oneself due to unbridled passion or misplaced trust.",
-        "Recognize virtue of prudence and the vices of insolence and servile flattery, especially in interactions with those in power."
+        "He who has many friends has no true friend.",
+        "Quality matters more than quantity.",
+        "Around a touchy tyrant, neither blunt insult nor false flattery is as safe as tactful silence."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Fox\" is: “Recognize virtue of prudence and the vices of insolence and servile flattery, especially in interactions with those in power.” — The moral of \"The Fox\" highlights the virtue of prudence and the vices of insolence and servile flattery, especially in interactions with those in power."
+      "explanation": "The moral of \"The Fox\" is: “Around a touchy tyrant, neither blunt insult nor false flattery is as safe as tactful silence.” — The moral of \"The Fox\" highlights the virtue of prudence and the vices of insolence and servile flattery, especially in interactions with those in power."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fox\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Perseverance — steady, faithful effort even when progress feels slow."
       ],
       "answerIndex": 0,
       "explanation": "This fable recounts the perilous situation faced by forest animals summoned to the den of their tyrannical ruler, the Lion. In family life: A student can apply this fable by learning to communicate honestly and respectfully with parents and siblings."

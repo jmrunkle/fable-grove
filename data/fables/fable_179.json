@@ -2,8 +2,8 @@
   "id": "fable_179",
   "number": 179,
   "title": "The Lion, the Fox, and the Ass",
-  "theme": "Unity & Friendship",
-  "shortMoral": "Mutual loyalty and cooperation keep a community strong.",
+  "theme": "Justice",
+  "shortMoral": "No one trusts a traitor who sells out a companion to save himself.",
   "summary": "This fable recounts the tale of an Ass and a Fox who encounter a fearsome Lion while traveling through a forest.",
   "audioFile": "fable_179.mp3",
   "imageFile": "fable_179.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Lion, the Fox, and the Ass\"?",
       "choices": [
-        "Take to heart timeless truths concerning the nature of sin, justice.",
-        "Mutual loyalty and cooperation keep a community strong.",
-        "Diligence and patience succeed where overconfidence or laziness fail."
+        "When the follower insists on leading without sight, the whole body suffers.",
+        "No one trusts a traitor who sells out a companion to save himself.",
+        "Never act in blind haste before knowing all the facts."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Lion, the Fox, and the Ass\" is: “Mutual loyalty and cooperation keep a community strong.” — The core moral of \"The Lion, the Fox, and the Ass\" is a powerful condemnation of treachery and self-serving betrayal."
+      "explanation": "The moral of \"The Lion, the Fox, and the Ass\" is: “No one trusts a traitor who sells out a companion to save himself.” — The core moral of \"The Lion, the Fox, and the Ass\" is a powerful condemnation of treachery and self-serving betrayal."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Lion, the Fox, and the Ass\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Unity & Friendship — working together for the common good.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
       "answerIndex": 1,
       "explanation": "This fable recounts the tale of an Ass and a Fox who encounter a fearsome Lion while traveling through a forest. In family life: A student might be tempted to blame a sibling for a shared mistake or a broken household rule to avoid parental disapproval or punishment."

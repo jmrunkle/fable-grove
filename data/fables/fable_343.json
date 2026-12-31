@@ -2,8 +2,8 @@
   "id": "fable_343",
   "number": 343,
   "title": "The Passenger and the Pilot",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Reflect on the nature of courage, the irrationality of fear, and the profound importance of trusting in Divine Providence.",
+  "theme": "Self-Control",
+  "shortMoral": "Steady courage trusts in Providence everywhere instead of fearing one place above another.",
   "summary": "This fable recounts a perilous journey at sea where a violent storm threatens to capsize a vessel.",
   "audioFile": "fable_343.mp3",
   "imageFile": "fable_343.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Passenger and the Pilot\"?",
       "choices": [
-        "Mutual loyalty and cooperation keep a community strong.",
-        "Reflect on the nature of courage, the irrationality of fear, and the profound importance of trusting in Divine Providence.",
-        "Remember the importance of custom in shaping human life and the virtue of contentment."
+        "Do not look down on the humble, for fortune can quickly reverse your place.",
+        "Cruelty in power stores up enemies who will strike when your strength is gone.",
+        "Steady courage trusts in Providence everywhere instead of fearing one place above another."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Passenger and the Pilot\" is: “Reflect on the nature of courage, the irrationality of fear, and the profound importance of trusting in Divine Providence.” — The core moral of this fable centers on the nature of courage, the irrationality of fear, and the profound importance of trusting in Divine Providence."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Passenger and the Pilot\" is: “Steady courage trusts in Providence everywhere instead of fearing one place above another.” — The core moral of this fable centers on the nature of courage, the irrationality of fear, and the profound importance of trusting in Divine Providence."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Passenger and the Pilot\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
         "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Prudence — thinking ahead and weighing consequences before acting."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable recounts a perilous journey at sea where a violent storm threatens to capsize a vessel. In family life: A student might apply this fable by reconsidering excessive worry about a family member's safety."
     }
   ]

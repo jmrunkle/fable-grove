@@ -3,7 +3,7 @@
   "number": 305,
   "title": "Hodge And The Raven",
   "theme": "Humility",
-  "shortMoral": "Resonates deeply with principles taught in classical philosophy and Christian theology.",
+  "shortMoral": "Vanity makes us easy prey for anyone who praises our voice to steal our prize.",
   "summary": "This fable, commonly known as \"The Fox and the Raven,\" illustrates the dangerous consequences of vanity and the cunning nature of flattery.",
   "audioFile": "fable_305.mp3",
   "imageFile": "fable_305.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Hodge And The Raven\"?",
       "choices": [
-        "Wisdom looks past outward show to what is genuinely good and useful.",
-        "Resonates deeply with principles taught in classical philosophy and Christian theology.",
-        "Remember the importance of sincere intention, authentic service, and the futility of actions driven by self-serving pretense."
+        "Coarse habits can blind us to the finer goods right within our reach.",
+        "Quality matters more than quantity.",
+        "Vanity makes us easy prey for anyone who praises our voice to steal our prize."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"Hodge And The Raven\" is: “Resonates deeply with principles taught in classical philosophy and Christian theology.” — The moral of \"The Fox and the Raven\" resonates deeply with principles taught in classical philosophy and Christian theology, primarily concerning the vices of vanity and the sinfulness of flattery."
+      "answerIndex": 2,
+      "explanation": "The moral of \"Hodge And The Raven\" is: “Vanity makes us easy prey for anyone who praises our voice to steal our prize.” — The moral of \"The Fox and the Raven\" resonates deeply with principles taught in classical philosophy and Christian theology, primarily concerning the vices of vanity and the sinfulness of flattery."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Hodge And The Raven\"?",
       "choices": [
         "Prudence — thinking ahead and weighing consequences before acting.",
-        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
         "Humility — knowing our true measure and resisting pride or vanity."
       ],
       "answerIndex": 2,

@@ -3,7 +3,7 @@
   "number": 269,
   "title": "The Hare and Many Friends",
   "theme": "Unity & Friendship",
-  "shortMoral": "Reflect on the nature of true companionship versus superficial relationships.",
+  "shortMoral": "He who has many friends has no true friend.",
   "summary": "\"The Hare and Many Friends\" tells the story of a young Hare who boasts of his many companions—a cow, a goat, a sheep, and others.",
   "audioFile": "fable_269.mp3",
   "imageFile": "fable_269.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Hare and Many Friends\"?",
       "choices": [
-        "Reflect on the nature of true companionship versus superficial relationships.",
-        "Unequivocally points to the paramount importance of prudence and personal responsibility.",
-        "Take heed of prudence, temperance, and the singularity of purpose, warning against the pitfalls of greed and divided attention."
+        "He who has many friends has no true friend.",
+        "We often blame luck for troubles caused by our own carelessness.",
+        "Show mercy to the harmless who injure no one and brighten the world."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Hare and Many Friends\" is: “Reflect on the nature of true companionship versus superficial relationships.” — The moral of \"The Hare and Many Friends\" profoundly speaks to the nature of true companionship versus superficial relationships, highlighting the necessity of fidelity, genuine love, and solidarity…"
+      "explanation": "The moral of \"The Hare and Many Friends\" is: “He who has many friends has no true friend.” — The moral of \"The Hare and Many Friends\" profoundly speaks to the nature of true companionship versus superficial relationships, highlighting the necessity of fidelity, genuine love, and solidarity…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Hare and Many Friends\"?",

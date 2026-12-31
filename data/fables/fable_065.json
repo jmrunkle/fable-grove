@@ -3,7 +3,7 @@
   "number": 65,
   "title": "The Lion, the Tiger, and the Fox",
   "theme": "Contentment",
-  "shortMoral": "Reflect on the dangers of pride, avarice, and discord, highlighting the importance of prudence and temperance.",
+  "shortMoral": "While two rivals fight over a prize, a third often runs off with it.",
   "summary": "This fable recounts the tale of a Lion and a Tiger who simultaneously discover the freshly shot body of a Fawn.",
   "audioFile": "fable_065.mp3",
   "imageFile": "fable_065.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Lion, the Tiger, and the Fox\"?",
       "choices": [
-        "Recognize vice of dishonesty and hypocrisy, particularly when one attempts to disguise self-interest as virtue or service.",
-        "Reflect on the dangers of pride, the importance of self-knowledge, and the sobering effect of adversity on our perception of ourselves.",
-        "Reflect on the dangers of pride, avarice, and discord, highlighting the importance of prudence and temperance."
+        "While two rivals fight over a prize, a third often runs off with it.",
+        "Do not seek shelter from those whose very nature is to harm.",
+        "Be careful what you wish for; getting your wish may bring a danger you did not expect."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Lion, the Tiger, and the Fox\" is: “Reflect on the dangers of pride, avarice, and discord, highlighting the importance of prudence and temperance.” — The moral of \"The Lion, the Tiger, and the Fox\" centers on the dangers of pride, avarice, and discord, highlighting the importance of prudence and temperance."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Lion, the Tiger, and the Fox\" is: “While two rivals fight over a prize, a third often runs off with it.” — The moral of \"The Lion, the Tiger, and the Fox\" centers on the dangers of pride, avarice, and discord, highlighting the importance of prudence and temperance."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Lion, the Tiger, and the Fox\"?",
       "choices": [
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts the tale of a Lion and a Tiger who simultaneously discover the freshly shot body of a Fawn. In in family life: Siblings often find themselves in situations akin to the Lion and Tiger, vying for a limited resource such as a specific toy, the last slice of…"
     }
   ]

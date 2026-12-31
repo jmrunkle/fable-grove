@@ -3,7 +3,7 @@
   "number": 219,
   "title": "The Ape and the Dolphin",
   "theme": "Truth & Honesty",
-  "shortMoral": "Dishonesty and flattery break trust; sincerity endures.",
+  "shortMoral": "Telling tall tales to look important will sink you when the facts come out.",
   "summary": "This fable recounts the story of an Ape who was aboard a ship that unfortunately met with a wreck off the coast of Greece.",
   "audioFile": "fable_219.mp3",
   "imageFile": "fable_219.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Ape and the Dolphin\"?",
       "choices": [
-        "Recognize several profound moral and theological truths.",
-        "Recognize pitfalls of rash judgment and the virtue of prudence in seeking truth.",
-        "Dishonesty and flattery break trust; sincerity endures."
+        "Wise people keep their eyes open and know when to hold their tongue.",
+        "Do not look down on the humble, for fortune can quickly reverse your place.",
+        "Telling tall tales to look important will sink you when the facts come out."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Ape and the Dolphin\" is: “Dishonesty and flattery break trust; sincerity endures.” — The core moral of \"The Ape and the Dolphin\" is a severe condemnation of lying, deceit, and boastful pretense."
+      "explanation": "The moral of \"The Ape and the Dolphin\" is: “Telling tall tales to look important will sink you when the facts come out.” — The core moral of \"The Ape and the Dolphin\" is a severe condemnation of lying, deceit, and boastful pretense."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Ape and the Dolphin\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Perseverance — steady, faithful effort even when progress feels slow."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable recounts the story of an Ape who was aboard a ship that unfortunately met with a wreck off the coast of Greece. In family life: A student might be tempted to lie to their parents about completing chores, their homework, or their grades to avoid punishment or disapprova"
     }
   ]

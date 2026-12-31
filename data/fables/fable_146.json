@@ -3,7 +3,7 @@
   "number": 146,
   "title": "The Man and the Weasel",
   "theme": "Truth & Honesty",
-  "shortMoral": "Recognize vice of dishonesty and hypocrisy, particularly when one attempts to disguise self-interest as virtue or service.",
+  "shortMoral": "Do not claim credit as a favor for deeds you only did for yourself.",
   "summary": "This fable recounts the encounter between a Man and a Weasel. The Man, having caught the predatory Weasel, intends to kill it.",
   "audioFile": "fable_146.mp3",
   "imageFile": "fable_146.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Man and the Weasel\"?",
       "choices": [
-        "Reflect on the sin of hypocrisy and rash judgment, particularly the vice of condemning in others what one practices oneself.",
-        "Recognize vice of dishonesty and hypocrisy, particularly when one attempts to disguise self-interest as virtue or service.",
-        "Thankfulness turns our eyes from what we lack to the blessings we hold."
+        "Never trust the advice of a trickster in distress.",
+        "Do not claim credit as a favor for deeds you only did for yourself.",
+        "Our greatest troubles often come from the quarter we least expect."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Man and the Weasel\" is: “Recognize vice of dishonesty and hypocrisy, particularly when one attempts to disguise self-interest as virtue or service.” — The core moral of \"The Man and the Weasel\" illuminates the vice of dishonesty and hypocrisy, particularly when one attempts to disguise self-interest as virtue or service."
+      "explanation": "The moral of \"The Man and the Weasel\" is: “Do not claim credit as a favor for deeds you only did for yourself.” — The core moral of \"The Man and the Weasel\" illuminates the vice of dishonesty and hypocrisy, particularly when one attempts to disguise self-interest as virtue or service."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Man and the Weasel\"?",
       "choices": [
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
       "answerIndex": 0,
       "explanation": "This fable recounts the encounter between a Man and a Weasel. In family life: A student might claim to \"help out\" by cleaning their room (like the Weasel killing mice) only when explicitly told, and then doing a shoddy job…"

@@ -3,7 +3,7 @@
   "number": 155,
   "title": "The Thieves and the Cock",
   "theme": "Justice",
-  "shortMoral": "The profound moral of lies in the stark contrast between good and evil intentions.",
+  "shortMoral": "What helps honest people is an obstacle to those who love the dark.",
   "summary": "This fable tells the story of a group of thieves who break into a house, hoping to find valuable treasures.",
   "audioFile": "fable_155.mp3",
   "imageFile": "fable_155.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Thieves and the Cock\"?",
       "choices": [
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
-        "Seek the paramount importance of prudence, discernment.",
-        "The profound moral of lies in the stark contrast between good and evil intentions."
+        "A bow kept always strung will snap; timely rest renews our strength.",
+        "Do not count your chickens before they are hatched.",
+        "What helps honest people is an obstacle to those who love the dark."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Thieves and the Cock\" is: “The profound moral of lies in the stark contrast between good and evil intentions.” — The profound moral of \"The Thieves and the Cock\" lies in the stark contrast between good and evil intentions, illustrating how those with malicious ends will perceive even the most virtuous actions…"
+      "explanation": "The moral of \"The Thieves and the Cock\" is: “What helps honest people is an obstacle to those who love the dark.” — The profound moral of \"The Thieves and the Cock\" lies in the stark contrast between good and evil intentions, illustrating how those with malicious ends will perceive even the most virtuous actions…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Thieves and the Cock\"?",

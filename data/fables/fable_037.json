@@ -3,7 +3,7 @@
   "number": 37,
   "title": "The Eagle, the Cat, and the Sow",
   "theme": "Truth & Honesty",
-  "shortMoral": "Recognize devastating consequences of calumny, deceit, and the unchecked spread of fear.",
+  "shortMoral": "A double-tongued gossip can turn peaceful neighbors into ruined enemies.",
   "summary": "This fable recounts the tragic tale of three creatures sharing a venerable oak tree: an Eagle in the highest branches, a wild Cat in the middle, and a Sow with her piglets at the base.",
   "audioFile": "fable_037.mp3",
   "imageFile": "fable_037.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Eagle, the Cat, and the Sow\"?",
       "choices": [
-        "Take heed of integrity, vigilance, and the steadfast adherence to duty, even in the face of temptation.",
-        "Reflect on the dangers of pride and the wisdom of humility.",
-        "Recognize devastating consequences of calumny, deceit, and the unchecked spread of fear."
+        "True strength resists the greedy bully while showing generosity to the humble.",
+        "Once deceived, stay watchful even when an old danger wears a new disguise.",
+        "A double-tongued gossip can turn peaceful neighbors into ruined enemies."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Eagle, the Cat, and the Sow\" is: “Recognize devastating consequences of calumny, deceit, and the unchecked spread of fear.” — This fable powerfully illustrates the devastating consequences of calumny, deceit, and the unchecked spread of fear."
+      "explanation": "The moral of \"The Eagle, the Cat, and the Sow\" is: “A double-tongued gossip can turn peaceful neighbors into ruined enemies.” — This fable powerfully illustrates the devastating consequences of calumny, deceit, and the unchecked spread of fear."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Eagle, the Cat, and the Sow\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "This fable recounts the tragic tale of three creatures sharing a venerable oak tree: an Eagle in the highest branches, a wild Cat in the middle, and a Sow with her piglets at the… In family life: Imagine a situation where a younger sibling, feeling neglected, tells one parent a f"
     }
   ]

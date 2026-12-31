@@ -2,8 +2,8 @@
   "id": "fable_028",
   "number": 28,
   "title": "The Leopard and the Fox",
-  "theme": "Humility",
-  "shortMoral": "Resonates deeply with classical and Christian thought.",
+  "theme": "Discernment",
+  "shortMoral": "A fine mind is worth far more than a fine coat.",
   "summary": "This fable introduces us to a Leopard, renowned for its striking, spotted coat, who is overheard by a Fox loudly praising its own physical beauty.",
   "audioFile": "fable_028.mp3",
   "imageFile": "fable_028.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Leopard and the Fox\"?",
       "choices": [
-        "Reflect on the perils of disordered affection, partiality, and imprudence.",
-        "Resonates deeply with classical and Christian thought.",
-        "Reflect on the virtue of prudence and the necessity of discernment to guard against deceit and cunning."
+        "Even the mighty have small weaknesses; knowing we share human frailty brings peace.",
+        "A fine mind is worth far more than a fine coat.",
+        "He who has many friends has no true friend."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Leopard and the Fox\" is: “Resonates deeply with classical and Christian thought.” — The moral of \"The Leopard and the Fox\" resonates deeply with classical and Christian thought, highlighting the preeminence of intellectual and spiritual virtues over mere physical attributes."
+      "explanation": "The moral of \"The Leopard and the Fox\" is: “A fine mind is worth far more than a fine coat.” — The moral of \"The Leopard and the Fox\" resonates deeply with classical and Christian thought, highlighting the preeminence of intellectual and spiritual virtues over mere physical attributes."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Leopard and the Fox\"?",
       "choices": [
-        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
         "Discernment — judging true worth instead of being fooled by appearances.",
-        "Unity & Friendship — working together for the common good."
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable introduces us to a Leopard, renowned for its striking, spotted coat, who is overheard by a Fox loudly praising its own physical beauty. In family life: In family life, this fable teaches us to prioritize and praise the inner qualities of our loved ones over their outwa"
     }
   ]

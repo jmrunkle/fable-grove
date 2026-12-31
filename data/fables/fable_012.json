@@ -3,7 +3,7 @@
   "number": 12,
   "title": "The Frog who Wished to be as Big as an Ox",
   "theme": "Humility",
-  "shortMoral": "Pride and foolish ambition to seem greater than we are end in ruin.",
+  "shortMoral": "Self-conceit and foolish ambition to rival the great end in ruin.",
   "summary": "This fable recounts the unfortunate fate of a vain old frog. After her children witness an ox accidentally crush one of their siblings, they return to tell their mother about the enormous \"monster\" responsible.",
   "audioFile": "fable_012.mp3",
   "imageFile": "fable_012.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Frog who Wished to be as Big as an Ox\"?",
       "choices": [
-        "Recognize virtues of prudence and discernment, contrasting them with the vices of malice and deceit.",
-        "Pride and foolish ambition to seem greater than we are end in ruin.",
-        "The profound moral of is that our internal moral character—our virtues or vices."
+        "Quiet, diligent labor outlasts empty boasting.",
+        "Self-conceit and foolish ambition to rival the great end in ruin.",
+        "Consider the source of an insult before wasting your anger on it."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Frog who Wished to be as Big as an Ox\" is: “Pride and foolish ambition to seem greater than we are end in ruin.” — The tale of the Frog who Wished to be as Big as an Ox serves as a powerful cautionary lesson against the perils of pride, vanity, and the foolish ambition to exceed one's natural limits."
+      "explanation": "The moral of \"The Frog who Wished to be as Big as an Ox\" is: “Self-conceit and foolish ambition to rival the great end in ruin.” — The tale of the Frog who Wished to be as Big as an Ox serves as a powerful cautionary lesson against the perils of pride, vanity, and the foolish ambition to exceed one's natural limits."
     },
     {
       "question": "Why did the Frog keep puffing herself up?",
       "choices": [
-        "She needed to swim faster across the pond.",
+        "She was trying to frighten away a hungry crane.",
         "She wanted to appear as grand and large as the Ox.",
-        "She was trying to frighten away a hungry crane."
+        "She needed to swim faster across the pond."
       ],
       "answerIndex": 1,
       "explanation": "Driven by pride and vanity, she refused to accept her own natural limits."
@@ -41,11 +41,11 @@
     {
       "question": "What lesson does the exposition draw from her disaster?",
       "choices": [
+        "Pride and foolish ambition beyond our nature destroy us.",
         "Hard work guarantees we can change our physical size.",
-        "Small creatures should never live near larger animals.",
-        "Pride and foolish ambition beyond our nature destroy us."
+        "Small creatures should never live near larger animals."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "True greatness grows from humility and living well within our own gifts."
     }
   ]

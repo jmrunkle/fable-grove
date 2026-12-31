@@ -3,7 +3,7 @@
   "number": 80,
   "title": "The Ass, the Dog, and the Wolf",
   "theme": "Unity & Friendship",
-  "shortMoral": "Recognize essential virtues of mutual aid, solidarity, and charity.",
+  "shortMoral": "Refusing to help a companion in need may cost you their help when you need it most.",
   "summary": "This fable introduces us to a journey shared by a laden Ass, its master, and a hungry Dog.",
   "audioFile": "fable_080.mp3",
   "imageFile": "fable_080.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Ass, the Dog, and the Wolf\"?",
       "choices": [
-        "Recognize essential virtues of mutual aid, solidarity, and charity.",
-        "Dishonesty and flattery break trust; sincerity endures.",
-        "Guard against ingratitude, impatience, and the folly of seeking change without prudence."
+        "Refusing to help a companion in need may cost you their help when you need it most.",
+        "Fine clothes may disguise a fool, yet his true nature will soon show through.",
+        "Let well enough alone, lest a hasty change bring a worse master."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Ass, the Dog, and the Wolf\" is: “Recognize essential virtues of mutual aid, solidarity, and charity.” — The moral of \"The Ass, the Dog, and the Wolf\" powerfully illustrates the essential virtues of mutual aid, solidarity, and charity, while condemning the destructive nature of selfishness and a lack…"
+      "explanation": "The moral of \"The Ass, the Dog, and the Wolf\" is: “Refusing to help a companion in need may cost you their help when you need it most.” — The moral of \"The Ass, the Dog, and the Wolf\" powerfully illustrates the essential virtues of mutual aid, solidarity, and charity, while condemning the destructive nature of selfishness and a lack…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Ass, the Dog, and the Wolf\"?",

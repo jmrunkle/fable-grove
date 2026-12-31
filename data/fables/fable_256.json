@@ -2,8 +2,8 @@
   "id": "fable_256",
   "number": 256,
   "title": "Two Travellers of Differing Humours",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Dishonesty and flattery break trust; sincerity endures.",
+  "theme": "Gratitude",
+  "shortMoral": "Cheerful hope sees blessings along the road that gloomy worry walks right past.",
   "summary": "This fable introduces us to two men embarking on a journey, each possessing a starkly different disposition.",
   "audioFile": "fable_256.mp3",
   "imageFile": "fable_256.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Two Travellers of Differing Humours\"?",
       "choices": [
-        "Reflect on the severe consequences that can arise from even small transgressions.",
-        "Reflect on the dangers of pride and the wisdom of humility.",
-        "Dishonesty and flattery break trust; sincerity endures."
+        "Honest work keeps a tool bright and sharp, while idleness lets it rust away.",
+        "Cheerful hope sees blessings along the road that gloomy worry walks right past.",
+        "A wise leader finds a useful place for every person's unique talent."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"Two Travellers of Differing Humours\" is: “Dishonesty and flattery break trust; sincerity endures.” — The core moral of \"Two Travellers of Differing Humours\" lies in the profound impact of our disposition – particularly hope versus anxiety – on our ability to perceive and receive the blessings of…"
+      "answerIndex": 1,
+      "explanation": "The moral of \"Two Travellers of Differing Humours\" is: “Cheerful hope sees blessings along the road that gloomy worry walks right past.” — The core moral of \"Two Travellers of Differing Humours\" lies in the profound impact of our disposition – particularly hope versus anxiety – on our ability to perceive and receive the blessings of…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Two Travellers of Differing Humours\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable introduces us to two men embarking on a journey, each possessing a starkly different disposition. In family life: A student might be anxious about an upcoming family gathering, perhaps fearing social awkwardness, sibling squabbles, or criticism from relatives."
     }
   ]

@@ -3,7 +3,7 @@
   "number": 103,
   "title": "The Mule",
   "theme": "Humility",
-  "shortMoral": "Reflect on the dangers of pride, the importance of self-knowledge, and the sobering effect of adversity on our perception of ourselves.",
+  "shortMoral": "Easy times puff us up with pride, while hardship reminds us who we really are.",
   "summary": "This fable introduces a Mule that lives a life of ease, well-fed and lightly worked.",
   "audioFile": "fable_103.mp3",
   "imageFile": "fable_103.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Mule\"?",
       "choices": [
-        "The profound moral of is that our internal moral character—our virtues or vices.",
-        "Dishonesty and flattery break trust; sincerity endures.",
-        "Reflect on the dangers of pride, the importance of self-knowledge, and the sobering effect of adversity on our perception of ourselves."
+        "Superstitious omens fail the simplest test of common sense.",
+        "Easy times puff us up with pride, while hardship reminds us who we really are.",
+        "Outside show is a poor substitute for inner worth."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Mule\" is: “Reflect on the dangers of pride, the importance of self-knowledge, and the sobering effect of adversity on our perception of ourselves.” — The moral of \"The Mule\" centers on the dangers of pride, the importance of self-knowledge, and the sobering effect of adversity on our perception of ourselves."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Mule\" is: “Easy times puff us up with pride, while hardship reminds us who we really are.” — The moral of \"The Mule\" centers on the dangers of pride, the importance of self-knowledge, and the sobering effect of adversity on our perception of ourselves."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Mule\"?",
       "choices": [
-        "Humility — knowing our true measure and resisting pride or vanity.",
         "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Unity & Friendship — working together for the common good."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable introduces a Mule that lives a life of ease, well-fed and lightly worked. In in family life: A student might be the eldest sibling, accustomed to certain privileges, responsibilities, or parental attention, leading to a sense of superiority…"
     }
   ]

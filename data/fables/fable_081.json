@@ -3,7 +3,7 @@
   "number": 81,
   "title": "The Fox and the Ape",
   "theme": "Discernment",
-  "shortMoral": "Remember the importance of prudence and wisdom.",
+  "shortMoral": "A clever showman does not make a wise leader.",
   "summary": "This fable recounts the events following the death of the Lion, when the animals of the forest gather to elect a new king.",
   "audioFile": "fable_081.mp3",
   "imageFile": "fable_081.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fox and the Ape\"?",
       "choices": [
-        "Reflect on the virtues of prudence and contentment, contrasting them with the vices of temerity, covetousness.",
-        "Remember the importance of prudence and wisdom.",
-        "Seek the condemnation of deceit, hypocrisy, and the grave harm they inflict."
+        "True love finds joy in giving itself for the care of those it cherishes.",
+        "Inner character shapes our happiness far more than outward luck ever can.",
+        "A clever showman does not make a wise leader."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Fox and the Ape\" is: “Remember the importance of prudence and wisdom.” — The core moral of \"The Fox and the Ape\" highlights the critical importance of prudence and wisdom, especially in leadership, and warns against the dangers of superficiality and succumbing to flattery."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Fox and the Ape\" is: “A clever showman does not make a wise leader.” — The core moral of \"The Fox and the Ape\" highlights the critical importance of prudence and wisdom, especially in leadership, and warns against the dangers of superficiality and succumbing to flattery."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fox and the Ape\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable recounts the events following the death of the Lion, when the animals of the forest gather to elect a new king. In family life: A student might encounter this fable's lesson when a family decision needs to be made, like choosing who leads a family project (e.g., planni"
     }
   ]

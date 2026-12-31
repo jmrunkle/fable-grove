@@ -2,8 +2,8 @@
   "id": "fable_193",
   "number": 193,
   "title": "The Mouse and the Frog",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Dishonesty and flattery break trust; sincerity endures.",
+  "theme": "Justice",
+  "shortMoral": "Harm hatch, harm catch; treachery binds the plotter to the same ruin.",
   "summary": "This fable recounts the tale of a Mouse and a Frog who initially shared a relationship of intimacy and hospitality.",
   "audioFile": "fable_193.mp3",
   "imageFile": "fable_193.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Mouse and the Frog\"?",
       "choices": [
-        "Dishonesty and flattery break trust; sincerity endures.",
-        "Reflect on the virtues of justice, solidarity, and the consequences of selfishness.",
-        "Recognize virtues of diligence, prudence, and self-reliance."
+        "A life of courage and duty is nobler than one spent only in lazy comfort.",
+        "Let good deeds match good looks, and let sweet manners outshine a plain face.",
+        "Harm hatch, harm catch; treachery binds the plotter to the same ruin."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Mouse and the Frog\" is: “Dishonesty and flattery break trust; sincerity endures.” — The core moral of \"The Mouse and the Frog\" is that treachery and deceit, especially when aimed at harming another for selfish gain, inevitably lead to ruin for the perpetrator."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Mouse and the Frog\" is: “Harm hatch, harm catch; treachery binds the plotter to the same ruin.” — The core moral of \"The Mouse and the Frog\" is that treachery and deceit, especially when aimed at harming another for selfish gain, inevitably lead to ruin for the perpetrator."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Mouse and the Frog\"?",
       "choices": [
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Perseverance — steady, faithful effort even when progress feels slow."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable recounts the tale of a Mouse and a Frog who initially shared a relationship of intimacy and hospitality. In family life: A student can apply this fable by reflecting on honesty and trust among family members."
     }
   ]

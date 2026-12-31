@@ -2,8 +2,8 @@
   "id": "fable_292",
   "number": 292,
   "title": "The Two Rats",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Recognize destructive nature of deceit and the profound sin of exploiting others for selfish ends.",
+  "theme": "Justice",
+  "shortMoral": "Sending an innocent neighbor into a trap for your own gain is the lowest treachery.",
   "summary": "This fable recounts the tale of a shrewd, aged rat who discovers a delicious piece of cheese set as bait in a trap.",
   "audioFile": "fable_292.mp3",
   "imageFile": "fable_292.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Two Rats\"?",
       "choices": [
-        "Reflect on the indispensable need for wisdom, prudence, and proper guidance to direct one's strength, talents.",
-        "Beware the dangers of guilt by association and the profound importance of carefully choosing one's companions.",
-        "Recognize destructive nature of deceit and the profound sin of exploiting others for selfish ends."
+        "Remembering that earthly life is brief teaches us to live with wisdom and purpose.",
+        "Things that look grand from afar often shrink to nothing up close.",
+        "Sending an innocent neighbor into a trap for your own gain is the lowest treachery."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Two Rats\" is: “Recognize destructive nature of deceit and the profound sin of exploiting others for selfish ends.” — The moral of \"The Two Rats\" powerfully illuminates the destructive nature of deceit and the profound sin of exploiting others for selfish ends, directly contradicting core virtues of Christian and…"
+      "explanation": "The moral of \"The Two Rats\" is: “Sending an innocent neighbor into a trap for your own gain is the lowest treachery.” — The moral of \"The Two Rats\" powerfully illuminates the destructive nature of deceit and the profound sin of exploiting others for selfish ends, directly contradicting core virtues of Christian and…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Two Rats\"?",
       "choices": [
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Perseverance — steady, faithful effort even when progress feels slow."
       ],
       "answerIndex": 1,
       "explanation": "This fable recounts the tale of a shrewd, aged rat who discovers a delicious piece of cheese set as bait in a trap. In family life: A student might encounter a situation where an older sibling tries to trick a younger one into taking the blame for something, doing an unfair…"

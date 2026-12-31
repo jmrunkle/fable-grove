@@ -3,7 +3,7 @@
   "number": 381,
   "title": "The Bear And The Fowls",
   "theme": "Justice",
-  "shortMoral": "Unequivocally champions respect for religious practices and condemns the vice of irreverence and mockery.",
+  "shortMoral": "Only a boor mocks what others hold sacred.",
   "summary": "This fable introduces a Bear from Siberia who, in his travels, stumbles upon a farmer's yard.",
   "audioFile": "fable_381.mp3",
   "imageFile": "fable_381.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Bear And The Fowls\"?",
       "choices": [
-        "Guard against pride and extols the virtues of prudence and humility, especially when one lacks the power to back up arrogant claims.",
-        "Reflect on the virtues of humility and proper self-estimation, while cautioning against vanity and vainglory.",
-        "Unequivocally champions respect for religious practices and condemns the vice of irreverence and mockery."
+        "Those who cannot back up their threats should at least speak civilly.",
+        "Do not grasp at too much at once, or greed will trap your own hand.",
+        "Only a boor mocks what others hold sacred."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Bear And The Fowls\" is: “Unequivocally champions respect for religious practices and condemns the vice of irreverence and mockery.” — The moral of \"The Bear And The Fowls\" unequivocally champions respect for religious practices and condemns the vice of irreverence and mockery."
+      "explanation": "The moral of \"The Bear And The Fowls\" is: “Only a boor mocks what others hold sacred.” — The moral of \"The Bear And The Fowls\" unequivocally champions respect for religious practices and condemns the vice of irreverence and mockery."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Bear And The Fowls\"?",

@@ -2,8 +2,8 @@
   "id": "fable_126",
   "number": 126,
   "title": "The Wolves and the Sheep",
-  "theme": "Discernment",
-  "shortMoral": "Remember the importance of prudence and discernment, particularly when dealing with those of known malice.",
+  "theme": "Prudence",
+  "shortMoral": "Never give up your defenders on the promise of an enemy.",
   "summary": "This fable recounts a perilous \"peace treaty\" forged between the Wolves and the Sheep.",
   "audioFile": "fable_126.mp3",
   "imageFile": "fable_126.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Wolves and the Sheep\"?",
       "choices": [
-        "Resonates with fundamental principles of classical and Christian thought.",
-        "Remember the importance of prudence and discernment, particularly when dealing with those of known malice.",
-        "Reflect on the perils of disordered affection, partiality, and imprudence."
+        "Seeing injustice flourish can make innocence ache for a gentler world.",
+        "A disguise may fool the eye until careless words give you away.",
+        "Never give up your defenders on the promise of an enemy."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Wolves and the Sheep\" is: “Remember the importance of prudence and discernment, particularly when dealing with those of known malice.” — The moral of \"The Wolves and the Sheep\" profoundly emphasizes the necessity of prudence and discernment, particularly when dealing with those of known malice."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Wolves and the Sheep\" is: “Never give up your defenders on the promise of an enemy.” — The moral of \"The Wolves and the Sheep\" profoundly emphasizes the necessity of prudence and discernment, particularly when dealing with those of known malice."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Wolves and the Sheep\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Unity & Friendship — working together for the common good.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable recounts a perilous \"peace treaty\" forged between the Wolves and the Sheep. In in family life: A student might be tempted to make a \"treaty\" with a sibling or friend who consistently leads them into trouble (e.g., pressuring them to delay…"
     }
   ]

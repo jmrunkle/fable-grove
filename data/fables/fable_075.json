@@ -3,7 +3,7 @@
   "number": 75,
   "title": "The Fox And The Tiger",
   "theme": "Humility",
-  "shortMoral": "Reflect on the vices of pride and presumption, and the virtue of prudence.",
+  "shortMoral": "Boasting of your strength will not save you from a skillful foe.",
   "summary": "This fable introduces a skilled archer entering the woods, causing widespread panic among the animal inhabitants.",
   "audioFile": "fable_075.mp3",
   "imageFile": "fable_075.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fox And The Tiger\"?",
       "choices": [
-        "Remember the importance of prudence, the danger of avarice, and the value of a good reputation.",
-        "Reflect on the vices of pride and presumption, and the virtue of prudence.",
-        "Reflect on the human capacity for fortitude and resilience."
+        "Boasting of your strength will not save you from a skillful foe.",
+        "Judge people by their deeds, not by their tears.",
+        "A deeply rooted bad habit will not yield until the heart itself desires to change."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Fox And The Tiger\" is: “Reflect on the vices of pride and presumption, and the virtue of prudence.” — The core moral of \"The Fox And The Tiger\" revolves around the vices of pride and presumption, and the virtue of prudence."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Fox And The Tiger\" is: “Boasting of your strength will not save you from a skillful foe.” — The core moral of \"The Fox And The Tiger\" revolves around the vices of pride and presumption, and the virtue of prudence."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fox And The Tiger\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Unity & Friendship — working together for the common good.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable introduces a skilled archer entering the woods, causing widespread panic among the animal inhabitants. In family life: A student might be tempted to boast about their abilities in a household chore or a game, perhaps telling a sibling or parent, \"I can do that way…"
     }
   ]

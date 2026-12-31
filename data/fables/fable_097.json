@@ -2,8 +2,8 @@
   "id": "fable_097",
   "number": 97,
   "title": "The Frogs Desiring a King",
-  "theme": "Gratitude",
-  "shortMoral": "Guard against ingratitude, impatience, and the folly of seeking change without prudence.",
+  "theme": "Contentment",
+  "shortMoral": "Let well enough alone, lest a hasty change bring a worse master.",
   "summary": "\"The Frogs Desiring a King\" tells the story of a community of Frogs who, though living in ease and freedom, grew dissatisfied with their lack of formal leadership.",
   "audioFile": "fable_097.mp3",
   "imageFile": "fable_097.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Frogs Desiring a King\"?",
       "choices": [
-        "Guard against ingratitude, impatience, and the folly of seeking change without prudence.",
-        "The enduring moral of centers on the profound value of diligent labor, wisdom.",
-        "Take to heart timeless truths concerning the nature of sin, justice."
+        "Let well enough alone, lest a hasty change bring a worse master.",
+        "Sending an innocent neighbor into a trap for your own gain is the lowest treachery.",
+        "Boasting of lofty height forgets that the tallest targets draw the axe first."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Frogs Desiring a King\" is: “Guard against ingratitude, impatience, and the folly of seeking change without prudence.” — This fable serves as a powerful warning against ingratitude, impatience, and the folly of seeking change without prudence, often leading to a worse state than the one initially endured."
+      "explanation": "The moral of \"The Frogs Desiring a King\" is: “Let well enough alone, lest a hasty change bring a worse master.” — This fable serves as a powerful warning against ingratitude, impatience, and the folly of seeking change without prudence, often leading to a worse state than the one initially endured."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Frogs Desiring a King\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
         "Unity & Friendship — working together for the common good.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "\"The Frogs Desiring a King\" tells the story of a community of Frogs who, though living in ease and freedom, grew dissatisfied with their lack of formal leadership. In family life: A student might apply this fable by appreciating the often-unseen benefits of their parents' rules o"
     }
   ]

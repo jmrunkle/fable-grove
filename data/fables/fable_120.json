@@ -21,9 +21,9 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fox and the Grapes\"?",
       "choices": [
-        "Reflect on the often-bitter irony of contributing, even unknowingly, to one's own downfall or the means of one's suffering.",
+        "Destroy the seeds of evil while they are small, before they grow into a snare.",
         "It is easy to despise what you cannot get.",
-        "Reflect on the dangers of presumption, the importance of prudence."
+        "Hasty abundance is worth less than patient, well-formed care."
       ],
       "answerIndex": 1,
       "explanation": "The moral of \"The Fox and the Grapes\" is: “It is easy to despise what you cannot get.” — The moral of \"The Fox and the Grapes\" delves into several classical virtues and vices, primarily focusing on pride, intellectual dishonesty, and a lack of true humility and perseverance."
@@ -31,21 +31,21 @@
     {
       "question": "Why did the Fox call the grapes 'nasty sour things' as he walked away?",
       "choices": [
-        "Because a passing crow warned him the vine was spoiled.",
         "Because he actually tasted one and found it unripe.",
-        "To hide his disappointment and pride after failing to reach them."
+        "To hide his disappointment and pride after failing to reach them.",
+        "Because a passing crow warned him the vine was spoiled."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "Rather than admit defeat humbly, the Fox belittled the very prize he had just tried so hard to win."
     },
     {
       "question": "Which flaws does the exposition highlight in the Fox's reaction?",
       "choices": [
+        "Too much generosity toward other hungry animals.",
         "Excessive hesitation before ever trying to jump.",
-        "Pride, intellectual dishonesty, and lack of humility.",
-        "Too much generosity toward other hungry animals."
+        "Pride, intellectual dishonesty, and lack of humility."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "Rationalizing failure as 'sour grapes' bends honesty to protect our ego."
     }
   ]

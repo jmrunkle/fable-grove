@@ -3,7 +3,7 @@
   "number": 281,
   "title": "The Mastiff and the Goose",
   "theme": "Humility",
-  "shortMoral": "Guard against pride and extols the virtues of prudence and humility, especially when one lacks the power to back up arrogant claims.",
+  "shortMoral": "Those who cannot back up their threats should at least speak civilly.",
   "summary": "This fable introduces a Goose who, having recently hatched her young, becomes exceedingly proud and territorial over a pond she claims as her own.",
   "audioFile": "fable_281.mp3",
   "imageFile": "fable_281.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Mastiff and the Goose\"?",
       "choices": [
-        "Guard against pride and extols the virtues of prudence and humility, especially when one lacks the power to back up arrogant claims.",
-        "Recognize virtue of prudence and the vices of insolence and servile flattery, especially in interactions with those in power.",
-        "Remember the importance of prudence, temperance, and the wise stewardship of one's resources."
+        "No honest defense can satisfy a bully who is bent on doing harm.",
+        "Show mercy to the harmless who injure no one and brighten the world.",
+        "Those who cannot back up their threats should at least speak civilly."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Mastiff and the Goose\" is: “Guard against pride and extols the virtues of prudence and humility, especially when one lacks the power to back up arrogant claims.” — The core moral of \"The Mastiff and the Goose\" condemns the vice of pride and extols the virtues of prudence and humility, especially when one lacks the power to back up arrogant claims."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Mastiff and the Goose\" is: “Those who cannot back up their threats should at least speak civilly.” — The core moral of \"The Mastiff and the Goose\" condemns the vice of pride and extols the virtues of prudence and humility, especially when one lacks the power to back up arrogant claims."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Mastiff and the Goose\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
-        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
         "Humility — knowing our true measure and resisting pride or vanity."
       ],
       "answerIndex": 2,

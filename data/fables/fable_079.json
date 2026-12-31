@@ -3,7 +3,7 @@
   "number": 79,
   "title": "The Thief and the Boy",
   "theme": "Truth & Honesty",
-  "shortMoral": "Guard against both the sin of greed and the perils of deception, even when directed at a deceiver.",
+  "shortMoral": "Greed makes even a clever rogue an easy target for deceit.",
   "summary": "This fable recounts the tale of a young boy who, feigning distress, sits weeping by a well.",
   "audioFile": "fable_079.mp3",
   "imageFile": "fable_079.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Thief and the Boy\"?",
       "choices": [
-        "Guard against both the sin of greed and the perils of deception, even when directed at a deceiver.",
-        "Seek the cardinal virtue of prudence, emphasizing the necessity of foresight and preparedness in all aspects of life.",
-        "Wisdom looks past outward show to what is genuinely good and useful."
+        "Greed makes even a clever rogue an easy target for deceit.",
+        "Do not envy a guardian's reward without counting the protection they provide.",
+        "Modest gifts used with discretion beat great powers wasted in anger."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Thief and the Boy\" is: “Guard against both the sin of greed and the perils of deception, even when directed at a deceiver.” — This fable serves as a stark warning against both the sin of greed and the perils of deception, even when directed at a deceiver."
+      "explanation": "The moral of \"The Thief and the Boy\" is: “Greed makes even a clever rogue an easy target for deceit.” — This fable serves as a stark warning against both the sin of greed and the perils of deception, even when directed at a deceiver."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Thief and the Boy\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
       "answerIndex": 2,

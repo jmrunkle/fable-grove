@@ -2,8 +2,8 @@
   "id": "fable_160",
   "number": 160,
   "title": "The Man and His Wooden God",
-  "theme": "Contentment",
-  "shortMoral": "The deeper moral of touches upon the grave sin of idolatry, the nature of true prayer.",
+  "theme": "Discernment",
+  "shortMoral": "Putting your trust in hollow idols brings only frustration.",
   "summary": "This fable recounts the story of a poor man who, deeply desiring wealth, devoted himself to ceaseless prayer before a wooden idol in his home.",
   "audioFile": "fable_160.mp3",
   "imageFile": "fable_160.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Man and His Wooden God\"?",
       "choices": [
-        "Reflect on the futility and self-destructive nature of acting against reason, natural order, or unyielding virtue.",
-        "The deeper moral of touches upon the grave sin of idolatry, the nature of true prayer.",
-        "Recognize profound difference between vainglory and true worth, contrasting the vice of pride with the virtue of humility."
+        "Once deceived, stay watchful even when an old danger wears a new disguise.",
+        "Putting your trust in hollow idols brings only frustration.",
+        "Be grateful for your own gifts instead of envying what others have."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Man and His Wooden God\" is: “The deeper moral of touches upon the grave sin of idolatry, the nature of true prayer.” — The deeper moral of \"The Man and His Wooden God\" touches upon the grave sin of idolatry, the nature of true prayer, and the mysterious workings of divine providence, all while critiquing a shallow…"
+      "explanation": "The moral of \"The Man and His Wooden God\" is: “Putting your trust in hollow idols brings only frustration.” — The deeper moral of \"The Man and His Wooden God\" touches upon the grave sin of idolatry, the nature of true prayer, and the mysterious workings of divine providence, all while critiquing a shallow…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Man and His Wooden God\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable recounts the story of a poor man who, deeply desiring wealth, devoted himself to ceaseless prayer before a wooden idol in his home. In family life: A student might be excessively focused on acquiring the latest gadgets, trendy clothes, or specific privileges (e.g., mor"
     }
   ]

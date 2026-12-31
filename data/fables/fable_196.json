@@ -3,7 +3,7 @@
   "number": 196,
   "title": "The Young Man and the Lion",
   "theme": "Prudence",
-  "shortMoral": "Reflect on the inescapable nature of divine providence and the perils of attempting to circumvent it through human fear or rashness.",
+  "shortMoral": "Trying to outsmart fate through anxious fear can bring about the very harm you dread.",
   "summary": "This fable recounts the tragic tale of a wealthy man and his only son, an avid hunter.",
   "audioFile": "fable_196.mp3",
   "imageFile": "fable_196.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Young Man and the Lion\"?",
       "choices": [
-        "Reflect on the inescapable nature of divine providence and the perils of attempting to circumvent it through human fear or rashness.",
-        "Reflect on the indispensable role of setting a good example, particularly for those entrusted with the care and education of others.",
-        "Impresses upon us the vice of ingratitude and the folly of striking out at those who offer help."
+        "Trying to outsmart fate through anxious fear can bring about the very harm you dread.",
+        "Malice biting at what is harder than itself only hurts itself.",
+        "A sudden bribe from a stranger is proof enough to double your guard."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Young Man and the Lion\" is: “Reflect on the inescapable nature of divine providence and the perils of attempting to circumvent it through human fear or rashness.” — The core moral of \"The Young Man and the Lion\" revolves around the inescapable nature of divine providence and the perils of attempting to circumvent it through human fear or rashness."
+      "explanation": "The moral of \"The Young Man and the Lion\" is: “Trying to outsmart fate through anxious fear can bring about the very harm you dread.” — The core moral of \"The Young Man and the Lion\" revolves around the inescapable nature of divine providence and the perils of attempting to circumvent it through human fear or rashness."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Young Man and the Lion\"?",

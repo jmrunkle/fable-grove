@@ -2,8 +2,8 @@
   "id": "fable_383",
   "number": 383,
   "title": "The Laurustinus and the Rose Tree",
-  "theme": "Humility",
-  "shortMoral": "Take to heart timeless wisdom, primarily cautioning against the vice of pride and extolling the virtues of humility, prudence.",
+  "theme": "Unity & Friendship",
+  "shortMoral": "Treasure the plain, steadfast friend who stays green when winter strips away fair-weather beauty.",
   "summary": "This fable introduces us to a proud and vain Rose, full of the ephemeral beauty of June, which looks with utter contempt upon a humble Laurustinus shrub.",
   "audioFile": "fable_383.mp3",
   "imageFile": "fable_383.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Laurustinus and the Rose Tree\"?",
       "choices": [
-        "Reflect on the dangers of pride, avarice, and discord, highlighting the importance of prudence and temperance.",
-        "Recognize virtues of mercy, justice, and the appreciation of harmless beauty over unnecessary destruction.",
-        "Take to heart timeless wisdom, primarily cautioning against the vice of pride and extolling the virtues of humility, prudence."
+        "Never wrong the weak, for even the humble can find a way to answer back.",
+        "Treasure the plain, steadfast friend who stays green when winter strips away fair-weather beauty.",
+        "Out of the frying pan into the fire; fleeing one danger rashly can land you in a worse one."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Laurustinus and the Rose Tree\" is: “Take to heart timeless wisdom, primarily cautioning against the vice of pride and extolling the virtues of humility, prudence.” — The moral of \"The Laurustinus and the Rose Tree\" resounds with timeless wisdom, primarily cautioning against the vice of pride and extolling the virtues of humility, prudence, and recognizing true…"
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Laurustinus and the Rose Tree\" is: “Treasure the plain, steadfast friend who stays green when winter strips away fair-weather beauty.” — The moral of \"The Laurustinus and the Rose Tree\" resounds with timeless wisdom, primarily cautioning against the vice of pride and extolling the virtues of humility, prudence, and recognizing true…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Laurustinus and the Rose Tree\"?",
       "choices": [
         "Unity & Friendship — working together for the common good.",
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "This fable introduces us to a proud and vain Rose, full of the ephemeral beauty of June, which looks with utter contempt upon a humble Laurustinus shrub. In family life: A student might observe a sibling who is outwardly gifted in sports or academics (the Rose), receiving much pr"
     }
   ]

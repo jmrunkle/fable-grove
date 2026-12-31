@@ -2,8 +2,8 @@
   "id": "fable_242",
   "number": 242,
   "title": "The Tail of the Serpent",
-  "theme": "Prudence",
-  "shortMoral": "Take heed of the importance of rightful authority, the necessity of prudence.",
+  "theme": "Humility",
+  "shortMoral": "When the follower insists on leading without sight, the whole body suffers.",
   "summary": "This fable recounts the tale of a Serpent whose Tail, growing weary of being dragged along, rebels against the Head.",
   "audioFile": "fable_242.mp3",
   "imageFile": "fable_242.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Tail of the Serpent\"?",
       "choices": [
-        "Take heed of the importance of rightful authority, the necessity of prudence.",
-        "Wisdom looks past outward show to what is genuinely good and useful.",
-        "Reflect on the virtues of prudence in leadership, the dignity of every individual."
+        "False pride keeps people from admitting a trick, letting fraud fool the next victim too.",
+        "When the follower insists on leading without sight, the whole body suffers.",
+        "Appearances are deceptive; hidden wickedness is exposed in the end."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Tail of the Serpent\" is: “Take heed of the importance of rightful authority, the necessity of prudence.” — The moral of \"The Tail of the Serpent\" is a profound lesson in the importance of rightful authority, the necessity of prudence, and the dangers of insubordination and misguided ambition."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Tail of the Serpent\" is: “When the follower insists on leading without sight, the whole body suffers.” — The moral of \"The Tail of the Serpent\" is a profound lesson in the importance of rightful authority, the necessity of prudence, and the dangers of insubordination and misguided ambition."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Tail of the Serpent\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable recounts the tale of a Serpent whose Tail, growing weary of being dragged along, rebels against the Head. In family life: In a family, this fable underscores the importance of children respecting the authority and guidance of their parents."
     }
   ]

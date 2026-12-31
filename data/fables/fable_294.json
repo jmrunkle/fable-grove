@@ -2,8 +2,8 @@
   "id": "fable_294",
   "number": 294,
   "title": "The Thresher and the Ear of Corn",
-  "theme": "Justice",
-  "shortMoral": "Reflect on the transformative power of trials and tribulations.",
+  "theme": "Perseverance",
+  "shortMoral": "Hard trials often strip away the chaff and bring out our purest worth.",
   "summary": "This fable tells the story of an Ear of Corn that laments its fate as it is being threshed by a farmer.",
   "audioFile": "fable_294.mp3",
   "imageFile": "fable_294.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Thresher and the Ear of Corn\"?",
       "choices": [
-        "The enduring moral of is that benevolence, patience, and persuasion are ultimately more potent and successful than aggression.",
-        "Reflect on the transformative power of trials and tribulations.",
-        "Reflect on the dangers of pride and vanity, advocating instead for humility, fraternal charity, and unity."
+        "Hard trials often strip away the chaff and bring out our purest worth.",
+        "A humble, quiet station often brings safety that lofty rank cannot buy.",
+        "Clever fraud eventually trips over its own greed."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Thresher and the Ear of Corn\" is: “Reflect on the transformative power of trials and tribulations.” — The moral of this fable centers on the transformative power of trials and tribulations, revealing that what appears to be suffering or persecution is often a necessary process for purification…"
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Thresher and the Ear of Corn\" is: “Hard trials often strip away the chaff and bring out our purest worth.” — The moral of this fable centers on the transformative power of trials and tribulations, revealing that what appears to be suffering or persecution is often a necessary process for purification…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Thresher and the Ear of Corn\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
         "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "This fable tells the story of an Ear of Corn that laments its fate as it is being threshed by a farmer. In family life: A student might complain about having to do chores, share possessions with siblings, or abide by strict household rules set by parents (e.g., limits…"
     }
   ]

@@ -3,7 +3,7 @@
   "number": 74,
   "title": "The Oak and the Reeds",
   "theme": "Humility",
-  "shortMoral": "Recognize virtues of humility, prudence, and adaptability in the face of adversity, contrasting them with the vice of stubborn pride.",
+  "shortMoral": "Better to bend than to break.",
   "summary": "This fable recounts the tale of a mighty Oak tree and a cluster of humble Reeds, both situated on a riverbank during a fierce storm.",
   "audioFile": "fable_074.mp3",
   "imageFile": "fable_074.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Oak and the Reeds\"?",
       "choices": [
-        "Reflect on the discernment between superficial appearances and intrinsic worth.",
-        "Recognize supreme value of prudence, temperance, and patience over mere physical strength or impulsive action.",
-        "Recognize virtues of humility, prudence, and adaptability in the face of adversity, contrasting them with the vice of stubborn pride."
+        "Nothing is truly valuable unless it is also useful.",
+        "People often tune out plain truth yet lean in eagerly for a good story.",
+        "Better to bend than to break."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Oak and the Reeds\" is: “Recognize virtues of humility, prudence, and adaptability in the face of adversity, contrasting them with the vice of stubborn pride.” — The moral of \"The Oak and the Reeds\" powerfully illustrates the virtues of humility, prudence, and adaptability in the face of adversity, contrasting them with the vice of stubborn pride."
+      "explanation": "The moral of \"The Oak and the Reeds\" is: “Better to bend than to break.” — The moral of \"The Oak and the Reeds\" powerfully illustrates the virtues of humility, prudence, and adaptability in the face of adversity, contrasting them with the vice of stubborn pride."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Oak and the Reeds\"?",
       "choices": [
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts the tale of a mighty Oak tree and a cluster of humble Reeds, both situated on a riverbank during a fierce storm. In family life: A student can apply this fable by learning to be flexible and humble when facing family rules, parental guidance, or disagreements"
     }
   ]

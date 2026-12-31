@@ -3,7 +3,7 @@
   "number": 60,
   "title": "A Man Bitten by a Dog",
   "theme": "Justice",
-  "shortMoral": "True strength protects what is right instead of twisting excuses for gain.",
+  "shortMoral": "Rewarding bad behavior only encourages more of it.",
   "summary": "This fable recounts the curious incident of a man who, having been severely bitten by a dog, seeks a remedy.",
   "audioFile": "fable_060.mp3",
   "imageFile": "fable_060.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"A Man Bitten by a Dog\"?",
       "choices": [
-        "Seek the critical importance of discernment and the danger of judging solely by appearances.",
-        "True strength protects what is right instead of twisting excuses for gain.",
-        "Reflect on the virtues of loyalty, fidelity, and the heinous nature of betrayal, particularly when motivated by self-interest."
+        "Rewarding bad behavior only encourages more of it.",
+        "Know your own limits before trying to copy the feats of the mighty.",
+        "One bright hour of purposeful life is worth a thousand years of idle sleep."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"A Man Bitten by a Dog\" is: “True strength protects what is right instead of twisting excuses for gain.” — The moral of \"A Man Bitten by a Dog\" is that one must never reward or incentivize harmful, malicious, or wicked behavior, for doing so only encourages its perpetuation and spread."
+      "answerIndex": 0,
+      "explanation": "The moral of \"A Man Bitten by a Dog\" is: “Rewarding bad behavior only encourages more of it.” — The moral of \"A Man Bitten by a Dog\" is that one must never reward or incentivize harmful, malicious, or wicked behavior, for doing so only encourages its perpetuation and spread."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"A Man Bitten by a Dog\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts the curious incident of a man who, having been severely bitten by a dog, seeks a remedy. In in family life: Imagine a child who, when frustrated, throws a tantrum and breaks a toy."
     }
   ]

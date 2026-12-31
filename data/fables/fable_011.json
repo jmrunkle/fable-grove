@@ -3,7 +3,7 @@
   "number": 11,
   "title": "The Stag in the Ox-Stall.",
   "theme": "Discernment",
-  "shortMoral": "Nothing escapes the watchful eye of one who truly cares.",
+  "shortMoral": "Nothing escapes the master's eye.",
   "summary": "This fable tells the story of a Stag who, pursued by hounds, seeks refuge in an ox-stall, hiding himself among the straw.",
   "audioFile": "fable_011.mp3",
   "imageFile": "fable_011.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Stag in the Ox-Stall.\"?",
       "choices": [
-        "Take heed of the virtues of humility, docility, and prudence, while cautioning against the vices of pride and presumption.",
-        "Nothing escapes the watchful eye of one who truly cares.",
-        "Practicing foresight and wise deliberation helps us avoid careless traps."
+        "It is easy to be brave from a safe distance.",
+        "Nothing escapes the master's eye.",
+        "Modest gifts used with discretion beat great powers wasted in anger."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Stag in the Ox-Stall.\" is: “Nothing escapes the watchful eye of one who truly cares.” — The moral of \"The Stag in the Ox-Stall\" underscores the importance of true discernment and the ultimate revelation of truth, especially to those with proper authority and responsibility."
+      "explanation": "The moral of \"The Stag in the Ox-Stall.\" is: “Nothing escapes the master's eye.” — The moral of \"The Stag in the Ox-Stall\" underscores the importance of true discernment and the ultimate revelation of truth, especially to those with proper authority and responsibility."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Stag in the Ox-Stall.\"?",

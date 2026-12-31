@@ -3,7 +3,7 @@
   "number": 149,
   "title": "The Bees, the Drones, and the Wasp",
   "theme": "Perseverance",
-  "shortMoral": "Recognize virtues of industry and justice, while condemning sloth and theft.",
+  "shortMoral": "The fruits of honest work belong to those who can prove their skill by doing it.",
   "summary": "This fable recounts a dispute between a party of Drones and a colony of Bees.",
   "audioFile": "fable_149.mp3",
   "imageFile": "fable_149.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Bees, the Drones, and the Wasp\"?",
       "choices": [
-        "Beware the dangers of pride, contempt, and the unjust abuse of power, reminding us that humility and respect are crucial.",
-        "Recognize virtues of industry and justice, while condemning sloth and theft.",
-        "Reflect on the profound difficulty, if not impossibility."
+        "Easy, overnight showiness withers fast beside strength grown through patience.",
+        "The fruits of honest work belong to those who can prove their skill by doing it.",
+        "Expect no reward when you serve the wicked."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Bees, the Drones, and the Wasp\" is: “Recognize virtues of industry and justice, while condemning sloth and theft.” — The moral of \"The Bees, the Drones, and the Wasp\" underscores the virtues of industry and justice, while condemning sloth and theft."
+      "explanation": "The moral of \"The Bees, the Drones, and the Wasp\" is: “The fruits of honest work belong to those who can prove their skill by doing it.” — The moral of \"The Bees, the Drones, and the Wasp\" underscores the virtues of industry and justice, while condemning sloth and theft."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Bees, the Drones, and the Wasp\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Perseverance — steady, faithful effort even when progress feels slow."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable recounts a dispute between a party of Drones and a colony of Bees. In family life: A student can apply this fable by understanding the importance of contributing to household chores and family well-being."
     }
   ]

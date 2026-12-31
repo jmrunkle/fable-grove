@@ -3,7 +3,7 @@
   "number": 249,
   "title": "The Lion and the Four Bulls",
   "theme": "Unity & Friendship",
-  "shortMoral": "The enduring moral of is that unity is strength, and division leads to weakness and ultimately, destruction.",
+  "shortMoral": "United we stand, divided we fall.",
   "summary": "This fable recounts the tale of four bulls who shared such a strong bond of friendship that they always grazed together, ensuring their collective safety.",
   "audioFile": "fable_249.mp3",
   "imageFile": "fable_249.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Lion and the Four Bulls\"?",
       "choices": [
-        "The enduring moral of is that unity is strength, and division leads to weakness and ultimately, destruction.",
-        "Take to heart humility, authenticity, and the dangers of pride.",
-        "Recognize virtues of prudence and discernment, contrasting them with the vices of malice and deceit."
+        "United we stand, divided we fall.",
+        "True excellence leaves a sweet fragrance long after its prime has passed.",
+        "Self-conceit and foolish ambition to rival the great end in ruin."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Lion and the Four Bulls\" is: “The enduring moral of is that unity is strength, and division leads to weakness and ultimately, destruction.” — The enduring moral of \"The Lion and the Four Bulls\" is that unity is strength, and division leads to weakness and ultimately, destruction."
+      "explanation": "The moral of \"The Lion and the Four Bulls\" is: “United we stand, divided we fall.” — The enduring moral of \"The Lion and the Four Bulls\" is that unity is strength, and division leads to weakness and ultimately, destruction."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Lion and the Four Bulls\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
         "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Unity & Friendship — working together for the common good."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts the tale of four bulls who shared such a strong bond of friendship that they always grazed together, ensuring their collective safety.."
     }
   ]

@@ -3,7 +3,7 @@
   "number": 223,
   "title": "The Master and his Scholar",
   "theme": "Prudence",
-  "shortMoral": "Take heed of prudence, humility, and the dangers of presumption.",
+  "shortMoral": "Do not cast away your supports until you have the skill to stand on your own.",
   "summary": "This fable recounts the near-disaster of a young scholar who, while learning to swim, prematurely discarded his floats.",
   "audioFile": "fable_223.mp3",
   "imageFile": "fable_223.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Master and his Scholar\"?",
       "choices": [
-        "Seek the tremendous power inherent in human speech, which can be wielded for either great benefit or destructive harm.",
-        "About gratitude, justice, and recognizing the diverse and interdependent roles within a community.",
-        "Take heed of prudence, humility, and the dangers of presumption."
+        "A double-tongued gossip can turn peaceful neighbors into ruined enemies.",
+        "Greed invites embarrassment, and boasting tries in vain to cover it up.",
+        "Do not cast away your supports until you have the skill to stand on your own."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Master and his Scholar\" is: “Take heed of prudence, humility, and the dangers of presumption.” — The moral of \"The Master and his Scholar\" is a profound lesson in prudence, humility, and the dangers of presumption, urging us to exercise caution and embrace the necessary means for growth before…"
+      "explanation": "The moral of \"The Master and his Scholar\" is: “Do not cast away your supports until you have the skill to stand on your own.” — The moral of \"The Master and his Scholar\" is a profound lesson in prudence, humility, and the dangers of presumption, urging us to exercise caution and embrace the necessary means for growth before…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Master and his Scholar\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
         "Prudence — thinking ahead and weighing consequences before acting.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable recounts the near-disaster of a young scholar who, while learning to swim, prematurely discarded his floats. In family life: When a student desires more responsibility in the household, such as managing a personal budget or preparing a family meal."
     }
   ]

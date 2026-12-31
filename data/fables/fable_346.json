@@ -3,7 +3,7 @@
   "number": 346,
   "title": "The Plague among the Beasts",
   "theme": "Justice",
-  "shortMoral": "Guard against the perversion of justice when power and self-interest corrupt judgment.",
+  "shortMoral": "When the powerful judge themselves, the weak are made the scapegoat.",
   "summary": "In \"The Plague among the Beasts,\" a deadly disease afflicts the animal kingdom, leading them to believe it is divine punishment for their collective sins.",
   "audioFile": "fable_346.mp3",
   "imageFile": "fable_346.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Plague among the Beasts\"?",
       "choices": [
-        "Take heed of integrity, vigilance, and the steadfast adherence to duty, even in the face of temptation.",
-        "Guard against the perversion of justice when power and self-interest corrupt judgment.",
-        "Seek the profound importance of choosing one's companions wisely, for our associations significantly impact our reputation, safety."
+        "Do not let sudden fear or wounded pride turn into cruelty toward the small.",
+        "When the powerful judge themselves, the weak are made the scapegoat.",
+        "No one can have every gift; appreciate the unique blessings you already hold."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Plague among the Beasts\" is: “Guard against the perversion of justice when power and self-interest corrupt judgment.” — The moral of \"The Plague among the Beasts\" powerfully exposes the perversion of justice when power and self-interest corrupt judgment, highlighting the dangers of hypocrisy, partiality, and the…"
+      "explanation": "The moral of \"The Plague among the Beasts\" is: “When the powerful judge themselves, the weak are made the scapegoat.” — The moral of \"The Plague among the Beasts\" powerfully exposes the perversion of justice when power and self-interest corrupt judgment, highlighting the dangers of hypocrisy, partiality, and the…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Plague among the Beasts\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Unity & Friendship — working together for the common good.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "In \"The Plague among the Beasts,\" a deadly disease afflicts the animal kingdom, leading them to believe it is divine punishment for their collective sins.."
     }
   ]

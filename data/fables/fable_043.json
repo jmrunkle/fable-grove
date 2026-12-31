@@ -3,7 +3,7 @@
   "number": 43,
   "title": "The Travellers and the Bear",
   "theme": "Unity & Friendship",
-  "shortMoral": "Recognize virtues of fidelity, courage, and justice in friendship, contrasting them with the vice of betrayal and cowardice.",
+  "shortMoral": "Misfortune tests the sincerity of friends.",
   "summary": "This fable tells the story of two men who embark on a journey through a forest, having agreed beforehand to support each other through any danger.",
   "audioFile": "fable_043.mp3",
   "imageFile": "fable_043.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Travellers and the Bear\"?",
       "choices": [
-        "Reflect on the dangers of rash judgment, vainglory, and the inherent difficulties in achieving true justice when human sinfulness.",
-        "Recognize virtues of fidelity, courage, and justice in friendship, contrasting them with the vice of betrayal and cowardice.",
-        "Pride and foolish ambition to seem greater than we are end in ruin."
+        "A wise choice may look heavy at first, yet grow lighter with every mile.",
+        "Misfortune tests the sincerity of friends.",
+        "Self-conceit and foolish ambition to rival the great end in ruin."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Travellers and the Bear\" is: “Recognize virtues of fidelity, courage, and justice in friendship, contrasting them with the vice of betrayal and cowardice.” — The moral of \"The Travellers and the Bear\" profoundly underscores the virtues of fidelity, courage, and justice in friendship, contrasting them with the vice of betrayal and cowardice."
+      "explanation": "The moral of \"The Travellers and the Bear\" is: “Misfortune tests the sincerity of friends.” — The moral of \"The Travellers and the Bear\" profoundly underscores the virtues of fidelity, courage, and justice in friendship, contrasting them with the vice of betrayal and cowardice."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Travellers and the Bear\"?",

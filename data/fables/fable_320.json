@@ -2,8 +2,8 @@
   "id": "fable_320",
   "number": 320,
   "title": "The Wolf and the Lamb",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Reflect on the dire consequences of imprudence, gullibility, and the failure to discern true character.",
+  "theme": "Discernment",
+  "shortMoral": "Do not let gentle speech and a scholarly mask fool you into stepping outside safety.",
   "summary": "This fable recounts the unfortunate encounter between a young, inexperienced lamb and a cunning, hungry wolf.",
   "audioFile": "fable_320.mp3",
   "imageFile": "fable_320.webp",
@@ -21,17 +21,17 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Wolf and the Lamb\"?",
       "choices": [
-        "Reflect on the dire consequences of imprudence, gullibility, and the failure to discern true character.",
-        "Seek the paramount importance of prudence and foresight in discerning the lesser of two evils.",
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth."
+        "Do not let gentle speech and a scholarly mask fool you into stepping outside safety.",
+        "What helps honest people is an obstacle to those who love the dark.",
+        "Ignore petty insults when a far greater danger demands your focus."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Wolf and the Lamb\" is: “Reflect on the dire consequences of imprudence, gullibility, and the failure to discern true character.” — The moral of \"The Wolf and the Lamb\" centers on the dire consequences of imprudence, gullibility, and the failure to discern true character, particularly when confronted with deceptive appearances."
+      "explanation": "The moral of \"The Wolf and the Lamb\" is: “Do not let gentle speech and a scholarly mask fool you into stepping outside safety.” — The moral of \"The Wolf and the Lamb\" centers on the dire consequences of imprudence, gullibility, and the failure to discern true character, particularly when confronted with deceptive appearances."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Wolf and the Lamb\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
         "Humility — knowing our true measure and resisting pride or vanity.",
         "Perseverance — steady, faithful effort even when progress feels slow."
       ],

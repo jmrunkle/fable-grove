@@ -3,7 +3,7 @@
   "number": 318,
   "title": "The Trooper and his Horse",
   "theme": "Prudence",
-  "shortMoral": "Recognize virtues of prudence, diligence, and foresight, while cautioning against the vices of negligence and procrastination.",
+  "shortMoral": "For want of a nail, the shoe—and the whole battle—may be lost.",
   "summary": "This fable recounts the unfortunate demise of a trooper who failed to address a minor issue with his horse's equipment.",
   "audioFile": "fable_318.mp3",
   "imageFile": "fable_318.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Trooper and his Horse\"?",
       "choices": [
-        "Reflect on the destructive power of unchecked vices, specifically gluttony and avarice.",
-        "Diligence and patience succeed where overconfidence or laziness fail.",
-        "Recognize virtues of prudence, diligence, and foresight, while cautioning against the vices of negligence and procrastination."
+        "Do not judge by outward appearances.",
+        "For want of a nail, the shoe—and the whole battle—may be lost.",
+        "The true measure of any skill is the real good it produces for others."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Trooper and his Horse\" is: “Recognize virtues of prudence, diligence, and foresight, while cautioning against the vices of negligence and procrastination.” — The moral of \"The Trooper and his Horse\" strongly emphasizes the virtues of prudence, diligence, and foresight, while cautioning against the vices of negligence and procrastination."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Trooper and his Horse\" is: “For want of a nail, the shoe—and the whole battle—may be lost.” — The moral of \"The Trooper and his Horse\" strongly emphasizes the virtues of prudence, diligence, and foresight, while cautioning against the vices of negligence and procrastination."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Trooper and his Horse\"?",
       "choices": [
         "Prudence — thinking ahead and weighing consequences before acting.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
         "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
       "answerIndex": 0,

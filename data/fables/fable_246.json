@@ -2,8 +2,8 @@
   "id": "fable_246",
   "number": 246,
   "title": "The Wolf and the Fox",
-  "theme": "Contentment",
-  "shortMoral": "Reflect on the profound difficulty, if not impossibility.",
+  "theme": "Discernment",
+  "shortMoral": "Fine lessons and borrowed manners cannot erase an unruly inner habit.",
   "summary": "This fable recounts the tale of a discontented Fox who, weary of his humble diet of scrawny fowl, yearned for the more substantial and less dangerous life of a Wolf.",
   "audioFile": "fable_246.mp3",
   "imageFile": "fable_246.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Wolf and the Fox\"?",
       "choices": [
-        "Recognize virtue of prudence and the superior value of quality, diligent care over hasty quantity.",
-        "Wisdom looks past outward show to what is genuinely good and useful.",
-        "Reflect on the profound difficulty, if not impossibility."
+        "Bullies are cowards who only torment those too gentle to strike back.",
+        "There is always someone worse off than yourself.",
+        "Fine lessons and borrowed manners cannot erase an unruly inner habit."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Wolf and the Fox\" is: “Reflect on the profound difficulty, if not impossibility.” — The core moral of \"The Wolf and the Fox\" speaks to the profound difficulty, if not impossibility, of truly changing one's fundamental nature or shedding deeply ingrained habits through mere…"
+      "explanation": "The moral of \"The Wolf and the Fox\" is: “Fine lessons and borrowed manners cannot erase an unruly inner habit.” — The core moral of \"The Wolf and the Fox\" speaks to the profound difficulty, if not impossibility, of truly changing one's fundamental nature or shedding deeply ingrained habits through mere…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Wolf and the Fox\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable recounts the tale of a discontented Fox who, weary of his humble diet of scrawny fowl, yearned for the more substantial and less dangerous life of a Wolf. In family life: A teenager might try to adopt the mannerisms, interests, or even a rebellious attitude of a peer g"
     }
   ]

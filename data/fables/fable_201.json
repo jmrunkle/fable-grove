@@ -3,7 +3,7 @@
   "number": 201,
   "title": "The Tongues",
   "theme": "Truth & Honesty",
-  "shortMoral": "Seek the tremendous power inherent in human speech, which can be wielded for either great benefit or destructive harm.",
+  "shortMoral": "The tongue can build the finest good or cause the deepest harm.",
   "summary": "This fable introduces Xanthus, a master who instructs his slave, Aesop, to prepare the finest dainties for a dinner party.",
   "audioFile": "fable_201.mp3",
   "imageFile": "fable_201.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Tongues\"?",
       "choices": [
-        "Recognize virtues of humility, prudence, and adaptability in the face of adversity, contrasting them with the vice of stubborn pride.",
-        "Beware the dangers of guilt by association and the profound importance of carefully choosing one's companions.",
-        "Seek the tremendous power inherent in human speech, which can be wielded for either great benefit or destructive harm."
+        "The tongue can build the finest good or cause the deepest harm.",
+        "Easy, overnight showiness withers fast beside strength grown through patience.",
+        "Kindness will not change a wicked nature."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Tongues\" is: “Seek the tremendous power inherent in human speech, which can be wielded for either great benefit or destructive harm.” — The central moral of \"The Tongues\" is the tremendous power inherent in human speech, which can be wielded for either great benefit or destructive harm."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Tongues\" is: “The tongue can build the finest good or cause the deepest harm.” — The central moral of \"The Tongues\" is the tremendous power inherent in human speech, which can be wielded for either great benefit or destructive harm."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Tongues\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable introduces Xanthus, a master who instructs his slave, Aesop, to prepare the finest dainties for a dinner party. In in family life: A student can apply this fable by choosing to use their tongue for affirmation and encouragement rather than criticism or complaint."
     }
   ]

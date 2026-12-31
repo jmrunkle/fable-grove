@@ -2,8 +2,8 @@
   "id": "fable_026",
   "number": 26,
   "title": "The Boasting Traveller",
-  "theme": "Humility",
-  "shortMoral": "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
+  "theme": "Truth & Honesty",
+  "shortMoral": "Actions speak louder than words.",
   "summary": "This fable introduces us to a man who, while enjoying the company of others in an ale-house, delights in recounting his grand adventures and exceptional feats from his travels abroad.",
   "audioFile": "fable_026.mp3",
   "imageFile": "fable_026.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Boasting Traveller\"?",
       "choices": [
-        "Wisdom looks past outward show to what is genuinely good and useful.",
-        "Remember the importance of prudence and the perils of rash judgment.",
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth."
+        "Actions speak louder than words.",
+        "Let good deeds match good looks, and let sweet manners outshine a plain face.",
+        "Foolishly nurturing a danger only hatches your own destruction."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Boasting Traveller\" is: “Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.” — The core moral of \"The Boasting Traveller\" is that actions speak louder than words, and that true virtue and capability are demonstrated through deeds, not empty boasts or unverifiable claims."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Boasting Traveller\" is: “Actions speak louder than words.” — The core moral of \"The Boasting Traveller\" is that actions speak louder than words, and that true virtue and capability are demonstrated through deeds, not empty boasts or unverifiable claims."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Boasting Traveller\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable introduces us to a man who, while enjoying the company of others in an ale-house, delights in recounting his grand adventures and exceptional feats from his travels… In family life: A student might boast to their parents about how diligently they completed a chore (e.g"
     }
   ]

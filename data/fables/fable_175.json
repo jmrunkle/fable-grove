@@ -3,7 +3,7 @@
   "number": 175,
   "title": "The Jackdaw and the Sheep",
   "theme": "Justice",
-  "shortMoral": "Guard against the vices of cowardice, bullying, and injustice, particularly when directed at the vulnerable.",
+  "shortMoral": "Bullies are cowards who only torment those too gentle to strike back.",
   "summary": "This fable describes a Jackdaw, a noisy and mischievous bird, perching upon the back of a gentle Sheep and chattering incessantly.",
   "audioFile": "fable_175.mp3",
   "imageFile": "fable_175.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Jackdaw and the Sheep\"?",
       "choices": [
-        "Beware the dangers of two principal vices: intemperate desire, specifically gluttony, and the subsequent sin of vainglory or lying.",
-        "Guard against the vices of cowardice, bullying, and injustice, particularly when directed at the vulnerable.",
-        "The enduring moral of centers on the profound value of freedom and the potential hidden costs of material comfort and security."
+        "Cowards invent clever excuses to hide when their courage fails.",
+        "Bullies are cowards who only torment those too gentle to strike back.",
+        "We are often far less important to others than we imagine ourselves to be."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Jackdaw and the Sheep\" is: “Guard against the vices of cowardice, bullying, and injustice, particularly when directed at the vulnerable.” — The moral of \"The Jackdaw and the Sheep\" profoundly condemns the vices of cowardice, bullying, and injustice, particularly when directed at the vulnerable."
+      "explanation": "The moral of \"The Jackdaw and the Sheep\" is: “Bullies are cowards who only torment those too gentle to strike back.” — The moral of \"The Jackdaw and the Sheep\" profoundly condemns the vices of cowardice, bullying, and injustice, particularly when directed at the vulnerable."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Jackdaw and the Sheep\"?",

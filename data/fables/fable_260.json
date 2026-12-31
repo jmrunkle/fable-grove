@@ -2,8 +2,8 @@
   "id": "fable_260",
   "number": 260,
   "title": "The Cat and the Sparrows",
-  "theme": "Self-Control",
-  "shortMoral": "Reflect on the virtues of prudence, the dangers of uncontrolled anger and vengeance.",
+  "theme": "Prudence",
+  "shortMoral": "Even a tamed fierce temper can turn on its friend once its appetite is roused.",
   "summary": "This fable recounts the unusual \"friendship\" between a Sparrow and a Cat, which began when the bird was given to the kitten.",
   "audioFile": "fable_260.mp3",
   "imageFile": "fable_260.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Cat and the Sparrows\"?",
       "choices": [
-        "Recognize vices of pride, vanity, and the uncharitable habit of judging others.",
-        "Reflect on the dangers of pride and vanity, advocating instead for humility, fraternal charity, and unity.",
-        "Reflect on the virtues of prudence, the dangers of uncontrolled anger and vengeance."
+        "What is bred in the bone will out; outward change cannot alter inner nature.",
+        "Remembering that earthly life is brief teaches us to live with wisdom and purpose.",
+        "Even a tamed fierce temper can turn on its friend once its appetite is roused."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Cat and the Sparrows\" is: “Reflect on the virtues of prudence, the dangers of uncontrolled anger and vengeance.” — The moral of \"The Cat and the Sparrows\" primarily revolves around the virtues of prudence, the dangers of uncontrolled anger and vengeance, and the critical importance of understanding the true…"
+      "explanation": "The moral of \"The Cat and the Sparrows\" is: “Even a tamed fierce temper can turn on its friend once its appetite is roused.” — The moral of \"The Cat and the Sparrows\" primarily revolves around the virtues of prudence, the dangers of uncontrolled anger and vengeance, and the critical importance of understanding the true…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Cat and the Sparrows\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason."
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Prudence — thinking ahead and weighing consequences before acting."
       ],
       "answerIndex": 2,
       "explanation": "This fable recounts the unusual \"friendship\" between a Sparrow and a Cat, which began when the bird was given to the kitten. In family life: In family disagreements, a student might feel wronged by a sibling and, in a fit of anger, exaggerate the situation to a parent known for s"

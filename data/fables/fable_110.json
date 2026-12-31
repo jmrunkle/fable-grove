@@ -3,7 +3,7 @@
   "number": 110,
   "title": "The Lark and Her Young Ones",
   "theme": "Perseverance",
-  "shortMoral": "Recognize virtues of diligence, prudence, and self-reliance.",
+  "shortMoral": "Self-help is the best help; if you want a job done well, do it yourself.",
   "summary": "This fable tells the story of a mother Lark and her young family, nested in a field of corn ripe for harvest.",
   "audioFile": "fable_110.mp3",
   "imageFile": "fable_110.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Lark and Her Young Ones\"?",
       "choices": [
-        "Recognize virtues of diligence, prudence, and self-reliance.",
-        "Thankfulness turns our eyes from what we lack to the blessings we hold.",
-        "Recognize vices of pride and rash judgment, contrasting them with the virtues of humility, patience, and hope in transformation."
+        "Quick wit turns a trickster's own tall tale back against him.",
+        "Beware of fair-weather friends who vanish when hard seasons come.",
+        "Self-help is the best help; if you want a job done well, do it yourself."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Lark and Her Young Ones\" is: “Recognize virtues of diligence, prudence, and self-reliance.” — The moral of \"The Lark and Her Young Ones\" underscores the virtues of diligence, prudence, and self-reliance, warning against the futility of depending on the often unreliable help of others."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Lark and Her Young Ones\" is: “Self-help is the best help; if you want a job done well, do it yourself.” — The moral of \"The Lark and Her Young Ones\" underscores the virtues of diligence, prudence, and self-reliance, warning against the futility of depending on the often unreliable help of others."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Lark and Her Young Ones\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable tells the story of a mother Lark and her young family, nested in a field of corn ripe for harvest. In in family life: A student might be tasked with keeping their room clean or completing household chores."
     }
   ]

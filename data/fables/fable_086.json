@@ -3,7 +3,7 @@
   "number": 86,
   "title": "The Mountain in Labour",
   "theme": "Humility",
-  "shortMoral": "Beware the dangers of making a great display or grand promises that lead to insignificant results.",
+  "shortMoral": "Much ado about nothing; loud promises often produce tiny results.",
   "summary": "This fable tells the tale of a great Mountain that began to groan tremendously, making sounds that suggested it was in the throes of a monumental labor.",
   "audioFile": "fable_086.mp3",
   "imageFile": "fable_086.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Mountain in Labour\"?",
       "choices": [
-        "Recognize virtue of sincerity and the vice of duplicity, emphasizing the distress caused by inconsistent or unclear intentions.",
-        "Do not envy others’ gifts while ignoring your own unique blessings.",
-        "Beware the dangers of making a great display or grand promises that lead to insignificant results."
+        "Things that look grand from afar often shrink to nothing up close.",
+        "Do not count your chickens before they are hatched.",
+        "Much ado about nothing; loud promises often produce tiny results."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Mountain in Labour\" is: “Beware the dangers of making a great display or grand promises that lead to insignificant results.” — The moral of \"The Mountain in Labour\" underscores the folly of making a great display or grand promises that lead to insignificant results, or the vice of disproportionate effort and expectation."
+      "explanation": "The moral of \"The Mountain in Labour\" is: “Much ado about nothing; loud promises often produce tiny results.” — The moral of \"The Mountain in Labour\" underscores the folly of making a great display or grand promises that lead to insignificant results, or the vice of disproportionate effort and expectation."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Mountain in Labour\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable tells the tale of a great Mountain that began to groan tremendously, making sounds that suggested it was in the throes of a monumental labor. In family life: A student might apply this fable by learning not to make grand promises about chores or academic performance wi"
     }
   ]

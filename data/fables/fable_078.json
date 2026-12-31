@@ -3,7 +3,7 @@
   "number": 78,
   "title": "The One-Eyed Doe",
   "theme": "Prudence",
-  "shortMoral": "Practicing foresight and wise deliberation helps us avoid careless traps.",
+  "shortMoral": "Our greatest troubles often come from the quarter we least expect.",
   "summary": "This fable recounts the tale of a one-eyed Doe who, in an attempt to protect herself, would always graze with her blind eye facing the sea and her good eye scanning the land.",
   "audioFile": "fable_078.mp3",
   "imageFile": "fable_078.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The One-Eyed Doe\"?",
       "choices": [
-        "Practicing foresight and wise deliberation helps us avoid careless traps.",
-        "Beware the dangers of two principal vices: intemperate desire, specifically gluttony, and the subsequent sin of vainglory or lying.",
-        "Recognize profound truth that external appearances can be deceptive, and true worth lies in substance, not show."
+        "Our greatest troubles often come from the quarter we least expect.",
+        "Neglect your faithful helpers in peace, and they will lack strength when trouble returns.",
+        "The true measure of any skill is the real good it produces for others."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The One-Eyed Doe\" is: “Practicing foresight and wise deliberation helps us avoid careless traps.” — The One-Eyed Doe's tragic end serves as a poignant reminder that danger can often arise from unexpected quarters, and human foresight, though valuable, is inherently limited."
+      "explanation": "The moral of \"The One-Eyed Doe\" is: “Our greatest troubles often come from the quarter we least expect.” — The One-Eyed Doe's tragic end serves as a poignant reminder that danger can often arise from unexpected quarters, and human foresight, though valuable, is inherently limited."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The One-Eyed Doe\"?",

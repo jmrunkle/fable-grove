@@ -3,7 +3,7 @@
   "number": 213,
   "title": "The Gardener and his Landlord",
   "theme": "Prudence",
-  "shortMoral": "Remember the importance of prudence, the proper exercise of authority, and the dangers of disproportionate or self-serving solutions.",
+  "shortMoral": "Beware of calling in a mighty cure that does more damage than the small pest.",
   "summary": "This fable recounts the unfortunate experience of a humble country gardener whose prized vegetables are being ravaged by a persistent hare.",
   "audioFile": "fable_213.mp3",
   "imageFile": "fable_213.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Gardener and his Landlord\"?",
       "choices": [
-        "Thankfulness turns our eyes from what we lack to the blessings we hold.",
-        "Remember the importance of prudence, the proper exercise of authority, and the dangers of disproportionate or self-serving solutions.",
-        "Dishonesty and flattery break trust; sincerity endures."
+        "Beware of calling in a mighty cure that does more damage than the small pest.",
+        "Never bite the hand—or strip the shelter—that protected you.",
+        "Quick wit turns a trickster's own tall tale back against him."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Gardener and his Landlord\" is: “Remember the importance of prudence, the proper exercise of authority, and the dangers of disproportionate or self-serving solutions.” — The moral of \"The Gardener and his Landlord\" underscores the critical importance of prudence, the proper exercise of authority, and the dangers of disproportionate or self-serving solutions."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Gardener and his Landlord\" is: “Beware of calling in a mighty cure that does more damage than the small pest.” — The moral of \"The Gardener and his Landlord\" underscores the critical importance of prudence, the proper exercise of authority, and the dangers of disproportionate or self-serving solutions."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Gardener and his Landlord\"?",
       "choices": [
+        "Unity & Friendship — working together for the common good.",
         "Prudence — thinking ahead and weighing consequences before acting.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason."
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable recounts the unfortunate experience of a humble country gardener whose prized vegetables are being ravaged by a persistent hare. In family life: A teenager might complain to a grandparent about a strict house rule (e.g., no screen time after 9 PM) imposed by their pare"
     }
   ]

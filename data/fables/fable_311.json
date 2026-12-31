@@ -2,8 +2,8 @@
   "id": "fable_311",
   "number": 311,
   "title": "The Ape and the Carpenter",
-  "theme": "Discernment",
-  "shortMoral": "Recognize virtues of prudence, humility, and the respect for the labor and property of others.",
+  "theme": "Prudence",
+  "shortMoral": "Do not meddle with skilled tools you do not understand.",
   "summary": "This fable recounts the tale of an inquisitive ape observing a carpenter diligently splitting a piece of wood using two wedges.",
   "audioFile": "fable_311.mp3",
   "imageFile": "fable_311.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Ape and the Carpenter\"?",
       "choices": [
-        "Once deceived, do not trust a danger merely because it wears a new disguise.",
-        "Remember the importance of active virtue, responsibility, and concern for the common good over passive existence.",
-        "Recognize virtues of prudence, humility, and the respect for the labor and property of others."
+        "Do not meddle with skilled tools you do not understand.",
+        "Beware of those who claim to foresee everyone's future except their own.",
+        "Only a boor mocks what others hold sacred."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Ape and the Carpenter\" is: “Recognize virtues of prudence, humility, and the respect for the labor and property of others.” — The moral of \"The Ape and the Carpenter\" underscores the virtues of prudence, humility, and the respect for the labor and property of others, while cautioning against the vices of temerity and folly."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Ape and the Carpenter\" is: “Do not meddle with skilled tools you do not understand.” — The moral of \"The Ape and the Carpenter\" underscores the virtues of prudence, humility, and the respect for the labor and property of others, while cautioning against the vices of temerity and folly."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Ape and the Carpenter\"?",
@@ -35,7 +35,7 @@
         "Discernment — judging true worth instead of being fooled by appearances.",
         "Prudence — thinking ahead and weighing consequences before acting."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable recounts the tale of an inquisitive ape observing a carpenter diligently splitting a piece of wood using two wedges. In family life: A child, seeing a parent or older sibling performing a complex task like cooking, using power tools, or handling delicate equipment, mig"
     }
   ]

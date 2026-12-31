@@ -2,8 +2,8 @@
   "id": "fable_053",
   "number": 53,
   "title": "The Fox without a Tail",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Beware of deceitful counsel born of self-interest and envy, while affirming the virtue of truthfulness and prudent discernment.",
+  "theme": "Discernment",
+  "shortMoral": "Distrust self-serving advice from those who want you to share their misfortune.",
   "summary": "This fable tells the story of a cunning Fox who, after losing his tail in a trap, finds himself in a most embarrassing predicament.",
   "audioFile": "fable_053.mp3",
   "imageFile": "fable_053.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fox without a Tail\"?",
       "choices": [
-        "Take heed of avarice and the imprudence of sacrificing a steady, moderate good in pursuit of excessive, instant gratification.",
-        "Beware of deceitful counsel born of self-interest and envy, while affirming the virtue of truthfulness and prudent discernment.",
-        "Reflect on the affirmation of duty, honor, and noble sacrifice over a life solely dedicated to physical comfort and self-preservation."
+        "Do not throw away good teaching and proven method before you have mastered your balance.",
+        "Slow and steady wins the race.",
+        "Distrust self-serving advice from those who want you to share their misfortune."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Fox without a Tail\" is: “Beware of deceitful counsel born of self-interest and envy, while affirming the virtue of truthfulness and prudent discernment.” — The moral of \"The Fox without a Tail\" strongly cautions against deceitful counsel born of self-interest and envy, while affirming the virtue of truthfulness and prudent discernment."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Fox without a Tail\" is: “Distrust self-serving advice from those who want you to share their misfortune.” — The moral of \"The Fox without a Tail\" strongly cautions against deceitful counsel born of self-interest and envy, while affirming the virtue of truthfulness and prudent discernment."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fox without a Tail\"?",
       "choices": [
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Unity & Friendship — working together for the common good.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
       "answerIndex": 2,
       "explanation": "This fable tells the story of a cunning Fox who, after losing his tail in a trap, finds himself in a most embarrassing predicament. In in family life: A student might observe a sibling who has made a poor decision, such as neglecting chores, and then tries to convince other sibli"

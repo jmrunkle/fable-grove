@@ -2,8 +2,8 @@
   "id": "fable_123",
   "number": 123,
   "title": "The Fowler and the Ring-Dove",
-  "theme": "Prudence",
-  "shortMoral": "Recognize principle of retributive justice, where evil intent and actions inherently lead to negative consequences for the perpetrator.",
+  "theme": "Justice",
+  "shortMoral": "Harm plotted against another can bring sudden ruin on the plotter's own head.",
   "summary": "\"The Fowler and the Ring-Dove\" presents a concise narrative of immediate poetic justice.",
   "audioFile": "fable_123.mp3",
   "imageFile": "fable_123.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fowler and the Ring-Dove\"?",
       "choices": [
-        "Recognize principle of retributive justice, where evil intent and actions inherently lead to negative consequences for the perpetrator.",
-        "Be grateful for your own gifts instead of envying what others have.",
-        "Dishonesty and flattery break trust; sincerity endures."
+        "Cruel revenge often burns the one who lights the match.",
+        "Harm plotted against another can bring sudden ruin on the plotter's own head.",
+        "Better to starve free than to be a fat slave."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Fowler and the Ring-Dove\" is: “Recognize principle of retributive justice, where evil intent and actions inherently lead to negative consequences for the perpetrator.” — The moral of \"The Fowler and the Ring-Dove\" profoundly illustrates the principle of retributive justice, where evil intent and actions inherently lead to negative consequences for the perpetrator."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Fowler and the Ring-Dove\" is: “Harm plotted against another can bring sudden ruin on the plotter's own head.” — The moral of \"The Fowler and the Ring-Dove\" profoundly illustrates the principle of retributive justice, where evil intent and actions inherently lead to negative consequences for the perpetrator."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fowler and the Ring-Dove\"?",
       "choices": [
         "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
       "answerIndex": 2,
       "explanation": "\"The Fowler and the Ring-Dove\" presents a concise narrative of immediate poetic justice. In family life: In family interactions, a student might be tempted to play a mean prank on a sibling, spread a rumor about a cousin, or intentionally hide an item…"

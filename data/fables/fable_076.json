@@ -2,8 +2,8 @@
   "id": "fable_076",
   "number": 76,
   "title": "Aesop at Play",
-  "theme": "Discernment",
-  "shortMoral": "Remember the importance of recreation and rest for maintaining one's effectiveness and well-being.",
+  "theme": "Self-Control",
+  "shortMoral": "A bow kept always strung will snap; timely rest renews our strength.",
   "summary": "This fable recounts an encounter between the wise Aesop and an Athenian citizen.",
   "audioFile": "fable_076.mp3",
   "imageFile": "fable_076.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Aesop at Play\"?",
       "choices": [
-        "Remember the importance of recreation and rest for maintaining one's effectiveness and well-being.",
-        "The enduring moral of underscores several profound virtues: mercy, gratitude.",
-        "Take to heart timeless principles of justice, gratitude, and respect for those who have served faithfully, especially in their old age."
+        "Let well enough alone, lest a hasty change bring a worse master.",
+        "Treasure the plain, steadfast friend who stays green when winter strips away fair-weather beauty.",
+        "A bow kept always strung will snap; timely rest renews our strength."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"Aesop at Play\" is: “Remember the importance of recreation and rest for maintaining one's effectiveness and well-being.” — The moral of \"Aesop at Play\" emphasizes the necessity of recreation and rest for maintaining one's effectiveness and well-being, a principle echoed across classical and religious thought."
+      "answerIndex": 2,
+      "explanation": "The moral of \"Aesop at Play\" is: “A bow kept always strung will snap; timely rest renews our strength.” — The moral of \"Aesop at Play\" emphasizes the necessity of recreation and rest for maintaining one's effectiveness and well-being, a principle echoed across classical and religious thought."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Aesop at Play\"?",
       "choices": [
+        "Humility — knowing our true measure and resisting pride or vanity.",
         "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Unity & Friendship — working together for the common good."
       ],
       "answerIndex": 1,
       "explanation": "This fable recounts an encounter between the wise Aesop and an Athenian citizen. In family life: A student can apply this fable by understanding that even amidst academic rigor and household responsibilities, dedicated family time for recreation…"

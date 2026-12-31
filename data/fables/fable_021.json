@@ -2,8 +2,8 @@
   "id": "fable_021",
   "number": 21,
   "title": "The Wind and the Sun",
-  "theme": "Perseverance",
-  "shortMoral": "The enduring moral of is that benevolence, patience, and persuasion are ultimately more potent and successful than aggression.",
+  "theme": "Self-Control",
+  "shortMoral": "Persuasion is better than force.",
   "summary": "\"The Wind and the Sun\" recounts a dispute between two powerful natural forces: the North Wind and the Sun.",
   "audioFile": "fable_021.mp3",
   "imageFile": "fable_021.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Wind and the Sun\"?",
       "choices": [
-        "True strength protects what is right instead of twisting excuses for gain.",
-        "Beware the dangers of pride, envy, and ingratitude.",
-        "The enduring moral of is that benevolence, patience, and persuasion are ultimately more potent and successful than aggression."
+        "Persuasion is better than force.",
+        "The tongue can build the finest good or cause the deepest harm.",
+        "Prepare for danger in times of peace."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Wind and the Sun\" is: “The enduring moral of is that benevolence, patience, and persuasion are ultimately more potent and successful than aggression.” — The enduring moral of \"The Wind and the Sun\" is that benevolence, patience, and persuasion are ultimately more potent and successful than aggression, impatience, and coercion."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Wind and the Sun\" is: “Persuasion is better than force.” — The enduring moral of \"The Wind and the Sun\" is that benevolence, patience, and persuasion are ultimately more potent and successful than aggression, impatience, and coercion."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Wind and the Sun\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Unity & Friendship — working together for the common good.",
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
       "answerIndex": 2,
       "explanation": "\"The Wind and the Sun\" recounts a dispute between two powerful natural forces: the North Wind and the Sun. In family life: In family interactions, this fable teaches us to approach disagreements or requests with patience and understanding rather than demands or…"

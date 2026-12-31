@@ -3,7 +3,7 @@
   "number": 358,
   "title": "The Village Quack",
   "theme": "Truth & Honesty",
-  "shortMoral": "Beware the dangers of both deception and uncritical credulity, highlighting how human pride can inadvertently perpetuate injustice.",
+  "shortMoral": "False pride keeps people from admitting a trick, letting fraud fool the next victim too.",
   "summary": "\"The Village Quack\" tells the tale of a clever but lazy individual in a country town who seeks to exploit the simplicity of his neighbors for personal gain.",
   "audioFile": "fable_358.mp3",
   "imageFile": "fable_358.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Village Quack\"?",
       "choices": [
-        "Remember the importance of recreation and rest for maintaining one's effectiveness and well-being.",
-        "Beware the dangers of both deception and uncritical credulity, highlighting how human pride can inadvertently perpetuate injustice.",
-        "Wisdom looks past outward show to what is genuinely good and useful."
+        "Those who work hard to make something sweet have every right to defend it.",
+        "False pride keeps people from admitting a trick, letting fraud fool the next victim too.",
+        "When small rivals fight for supremacy, both become easy prey for a larger foe."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Village Quack\" is: “Beware the dangers of both deception and uncritical credulity, highlighting how human pride can inadvertently perpetuate injustice.” — This fable vividly illustrates the dangers of both deception and uncritical credulity, highlighting how human pride can inadvertently perpetuate injustice."
+      "explanation": "The moral of \"The Village Quack\" is: “False pride keeps people from admitting a trick, letting fraud fool the next victim too.” — This fable vividly illustrates the dangers of both deception and uncritical credulity, highlighting how human pride can inadvertently perpetuate injustice."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Village Quack\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "\"The Village Quack\" tells the tale of a clever but lazy individual in a country town who seeks to exploit the simplicity of his neighbors for personal gain. In family life: A student might encounter this fable's lesson when a sibling attempts to trick another into doing their cho"
     }
   ]

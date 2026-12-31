@@ -3,7 +3,7 @@
   "number": 399,
   "title": "The Ship and the Sailors",
   "theme": "Prudence",
-  "shortMoral": "Remember the importance of prudence, foresight, and patience, warning against the dangers of rash decisions driven by impatience.",
+  "shortMoral": "Never throw away the steady weight that keeps you upright just to move faster in calm weather.",
   "summary": "This fable recounts the perilous journey of a ship whose progress is stalled by a lack of wind.",
   "audioFile": "fable_399.mp3",
   "imageFile": "fable_399.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Ship and the Sailors\"?",
       "choices": [
-        "Remember the importance of sincere intention, authentic service, and the futility of actions driven by self-serving pretense.",
-        "Reflect on the dire consequences of imprudence, gullibility, and the failure to discern true character.",
-        "Remember the importance of prudence, foresight, and patience, warning against the dangers of rash decisions driven by impatience."
+        "Great strength without wisdom to guide it loses its way.",
+        "Never act in blind haste before knowing all the facts.",
+        "Never throw away the steady weight that keeps you upright just to move faster in calm weather."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Ship and the Sailors\" is: “Remember the importance of prudence, foresight, and patience, warning against the dangers of rash decisions driven by impatience.” — The core moral of \"The Ship and the Sailors\" illuminates the critical importance of prudence, foresight, and patience, warning against the dangers of rash decisions driven by impatience."
+      "explanation": "The moral of \"The Ship and the Sailors\" is: “Never throw away the steady weight that keeps you upright just to move faster in calm weather.” — The core moral of \"The Ship and the Sailors\" illuminates the critical importance of prudence, foresight, and patience, warning against the dangers of rash decisions driven by impatience."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Ship and the Sailors\"?",
       "choices": [
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
         "Prudence — thinking ahead and weighing consequences before acting.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable recounts the perilous journey of a ship whose progress is stalled by a lack of wind. In in family life: A student wants to quickly finish their chores (e.g., cleaning their room) so they can immediately play a video game or go out with friends."
     }
   ]

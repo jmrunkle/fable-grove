@@ -3,7 +3,7 @@
   "number": 328,
   "title": "The Parrot",
   "theme": "Discernment",
-  "shortMoral": "Beware of superficial judgment, valuing outward appearances over genuine substance.",
+  "shortMoral": "Solemn silence can look like wisdom until empty speech gives it away.",
   "summary": "This fable recounts the story of a lonely widower who, seeking companionship and conversation, decides to buy a parrot.",
   "audioFile": "fable_328.mp3",
   "imageFile": "fable_328.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Parrot\"?",
       "choices": [
-        "Beware the dangers of guilt by association and the profound importance of carefully choosing one's companions.",
-        "Reflect on the inescapable nature of divine providence and the perils of attempting to circumvent it through human fear or rashness.",
-        "Beware of superficial judgment, valuing outward appearances over genuine substance."
+        "Solemn silence can look like wisdom until empty speech gives it away.",
+        "We are often far less important to others than we imagine ourselves to be.",
+        "True nobility lies in the virtue of the mind, not in title or birth."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Parrot\" is: “Beware of superficial judgment, valuing outward appearances over genuine substance.” — The moral of \"The Parrot\" powerfully warns against the dangers of superficial judgment, valuing outward appearances over genuine substance, and the folly of mistaking silence or solemnity for true…"
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Parrot\" is: “Solemn silence can look like wisdom until empty speech gives it away.” — The moral of \"The Parrot\" powerfully warns against the dangers of superficial judgment, valuing outward appearances over genuine substance, and the folly of mistaking silence or solemnity for true…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Parrot\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts the story of a lonely widower who, seeking companionship and conversation, decides to buy a parrot. In family life: A student might observe a family member who always makes grand promises about helping with chores or fulfilling responsibilities, perhaps with a"
     }
   ]

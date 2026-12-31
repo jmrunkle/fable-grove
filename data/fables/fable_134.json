@@ -2,8 +2,8 @@
   "id": "fable_134",
   "number": 134,
   "title": "The Trumpeter Taken Prisoner",
-  "theme": "Unity & Friendship",
-  "shortMoral": "Recognize principle of complicity in sin and the far-reaching nature of moral responsibility.",
+  "theme": "Justice",
+  "shortMoral": "Those who stir up wrongdoing share the guilt of those who carry it out.",
   "summary": "This fable recounts the tale of a trumpeter captured after his army's defeat in battle.",
   "audioFile": "fable_134.mp3",
   "imageFile": "fable_134.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Trumpeter Taken Prisoner\"?",
       "choices": [
-        "Take to heart humility, authenticity, and the dangers of pride.",
-        "Chasing what we do not need often costs us the peace we already have.",
-        "Recognize principle of complicity in sin and the far-reaching nature of moral responsibility."
+        "Those who stir up wrongdoing share the guilt of those who carry it out.",
+        "Lying and blaming others only double the guilt of a wrong deed.",
+        "The greatest fools are often the most convinced of their own wisdom."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Trumpeter Taken Prisoner\" is: “Recognize principle of complicity in sin and the far-reaching nature of moral responsibility.” — The fable of the Trumpeter Taken Prisoner profoundly illustrates the principle of complicity in sin and the far-reaching nature of moral responsibility, as understood through the lens of classical…"
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Trumpeter Taken Prisoner\" is: “Those who stir up wrongdoing share the guilt of those who carry it out.” — The fable of the Trumpeter Taken Prisoner profoundly illustrates the principle of complicity in sin and the far-reaching nature of moral responsibility, as understood through the lens of classical…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Trumpeter Taken Prisoner\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
         "Gratitude — appreciating our own gifts instead of complaining or envying others."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable recounts the tale of a trumpeter captured after his army's defeat in battle. In family life: In a family setting, a student might be tempted to encourage a sibling to break a household rule, such as sneaking extra treats or avoiding chores."
     }
   ]

@@ -3,7 +3,7 @@
   "number": 44,
   "title": "The Sow And The Cat",
   "theme": "Discernment",
-  "shortMoral": "Recognize virtue of prudence and the superior value of quality, diligent care over hasty quantity.",
+  "shortMoral": "Hasty abundance is worth less than patient, well-formed care.",
   "summary": "This fable recounts a conversation between a Sow and a Cat, who are discussing the size and frequency of their respective families.",
   "audioFile": "fable_044.mp3",
   "imageFile": "fable_044.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Sow And The Cat\"?",
       "choices": [
-        "Remember the importance of prudence, the danger of avarice, and the value of a good reputation.",
-        "Take heed of unchecked anger and disproportionate vengeance, which often lead to self-inflicted harm and greater suffering.",
-        "Recognize virtue of prudence and the superior value of quality, diligent care over hasty quantity."
+        "Boasting of kindness to the dead means nothing if you harm the living.",
+        "A bad reputation follows you even when you speak the truth.",
+        "Hasty abundance is worth less than patient, well-formed care."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Sow And The Cat\" is: “Recognize virtue of prudence and the superior value of quality, diligent care over hasty quantity.” — The moral of \"The Sow and the Cat\" underscores the virtue of prudence and the superior value of quality, diligent care over hasty quantity."
+      "explanation": "The moral of \"The Sow And The Cat\" is: “Hasty abundance is worth less than patient, well-formed care.” — The moral of \"The Sow and the Cat\" underscores the virtue of prudence and the superior value of quality, diligent care over hasty quantity."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Sow And The Cat\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
         "Discernment — judging true worth instead of being fooled by appearances.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Unity & Friendship — working together for the common good.",
+        "Perseverance — steady, faithful effort even when progress feels slow."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable recounts a conversation between a Sow and a Cat, who are discussing the size and frequency of their respective families. In family life: A student can apply this fable by prioritizing quality in their interactions and responsibilities at home."
     }
   ]

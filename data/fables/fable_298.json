@@ -2,8 +2,8 @@
   "id": "fable_298",
   "number": 298,
   "title": "Jupiter’s Lottery",
-  "theme": "Discernment",
-  "shortMoral": "Beware the dangers of pride, envy, and ingratitude.",
+  "theme": "Humility",
+  "shortMoral": "The greatest fools are often the most convinced of their own wisdom.",
   "summary": "This fable recounts how Jupiter, desiring to please humanity, established a lottery with no losing tickets, offering Wisdom as the grandest prize.",
   "audioFile": "fable_298.mp3",
   "imageFile": "fable_298.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Jupiter’s Lottery\"?",
       "choices": [
-        "Dishonesty and flattery break trust; sincerity endures.",
-        "Mutual loyalty and cooperation keep a community strong.",
-        "Beware the dangers of pride, envy, and ingratitude."
+        "Sweet flattery from someone you have annoyed is often bait for a trap.",
+        "Remember to give thanks for good fortune as readily as you look for someone to blame in loss.",
+        "The greatest fools are often the most convinced of their own wisdom."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"Jupiter’s Lottery\" is: “Beware the dangers of pride, envy, and ingratitude.” — The moral of \"Jupiter's Lottery\" profoundly illustrates the dangers of pride, envy, and ingratitude, which blind us to true wisdom and lead us to embrace folly, often to our own contented detriment."
+      "explanation": "The moral of \"Jupiter’s Lottery\" is: “The greatest fools are often the most convinced of their own wisdom.” — The moral of \"Jupiter's Lottery\" profoundly illustrates the dangers of pride, envy, and ingratitude, which blind us to true wisdom and lead us to embrace folly, often to our own contented detriment."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Jupiter’s Lottery\"?",
       "choices": [
         "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
       "answerIndex": 2,
       "explanation": "This fable recounts how Jupiter, desiring to please humanity, established a lottery with no losing tickets, offering Wisdom as the grandest prize. In family life: A student can apply this fable by cultivating gratitude and humility within the family."

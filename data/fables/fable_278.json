@@ -2,8 +2,8 @@
   "id": "fable_278",
   "number": 278,
   "title": "The Oak and the Willow",
-  "theme": "Humility",
-  "shortMoral": "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
+  "theme": "Perseverance",
+  "shortMoral": "True courage weighs honor above mere survival at any shameful price.",
   "summary": "This fable recounts a contest of strength between a proud Willow and a mighty Oak.",
   "audioFile": "fable_278.mp3",
   "imageFile": "fable_278.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Oak and the Willow\"?",
       "choices": [
-        "Every member of a community depends on the others for the common good.",
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
-        "The deeper moral of touches upon the grave sin of idolatry, the nature of true prayer."
+        "Listen to experienced counsel before snapping at a glittering lure.",
+        "True courage weighs honor above mere survival at any shameful price.",
+        "Do not claim credit as a favor for deeds you only did for yourself."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Oak and the Willow\" is: “Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.” — The moral of \"The Oak and the Willow\" is complex, urging us to consider the virtues of prudence, fortitude, and humility, while warning against pride and cowardice, especially in the pursuit of an…"
+      "explanation": "The moral of \"The Oak and the Willow\" is: “True courage weighs honor above mere survival at any shameful price.” — The moral of \"The Oak and the Willow\" is complex, urging us to consider the virtues of prudence, fortitude, and humility, while warning against pride and cowardice, especially in the pursuit of an…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Oak and the Willow\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Unity & Friendship — working together for the common good.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
         "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable recounts a contest of strength between a proud Willow and a mighty Oak. In family life: In a family, a student might apply this fable by considering the balance between standing firm on personal convictions (like the Oak) and being…"
     }
   ]

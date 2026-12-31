@@ -3,7 +3,7 @@
   "number": 329,
   "title": "The Prince and his Servant",
   "theme": "Unity & Friendship",
-  "shortMoral": "Seek the absolute necessity of discretion and fidelity, and the dire consequences that befall those who betray a sacred trust.",
+  "shortMoral": "A sacred confidence broken destroys trust beyond repair.",
   "summary": "This fable recounts the tale of a powerful and just Prince who, desiring to confide a grave secret, devises a riding contest to separate himself from his retinue and speak privately with a trusted servant.",
   "audioFile": "fable_329.mp3",
   "imageFile": "fable_329.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Prince and his Servant\"?",
       "choices": [
-        "Recognize principle that those who inflict harm without cause may justly receive similar treatment.",
-        "Seek the absolute necessity of discretion and fidelity, and the dire consequences that befall those who betray a sacred trust.",
-        "Recognize destructive nature of irrational fear and anxiety, and the lack of prudence and fortitude in the face of perceived."
+        "Those who hunt the innocent without mercy cannot justly beg for mercy themselves.",
+        "A sacred confidence broken destroys trust beyond repair.",
+        "Anxious fear turns even harmless shadows into reasons to panic."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Prince and his Servant\" is: “Seek the absolute necessity of discretion and fidelity, and the dire consequences that befall those who betray a sacred trust.” — The core moral of \"The Prince and his Servant\" is the absolute necessity of discretion and fidelity, and the dire consequences that befall those who betray a sacred trust."
+      "explanation": "The moral of \"The Prince and his Servant\" is: “A sacred confidence broken destroys trust beyond repair.” — The core moral of \"The Prince and his Servant\" is the absolute necessity of discretion and fidelity, and the dire consequences that befall those who betray a sacred trust."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Prince and his Servant\"?",

@@ -3,7 +3,7 @@
   "number": 332,
   "title": "The Eagle, the Jackdaw, and the Magpie.",
   "theme": "Humility",
-  "shortMoral": "Brilliantly exposes the vice of pride and the folly of contention.",
+  "shortMoral": "Arguing loudly over who deserves the highest seat only proves who is the bigger fool.",
   "summary": "This fable recounts a scene at the royal court of the Eagle, attended by all his feathered subjects.",
   "audioFile": "fable_332.mp3",
   "imageFile": "fable_332.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Eagle, the Jackdaw, and the Magpie.\"?",
       "choices": [
-        "Brilliantly exposes the vice of pride and the folly of contention.",
-        "True strength protects what is right instead of twisting excuses for gain.",
-        "Recognize destructive consequences of avarice, presumption, and a lack of fraternal charity."
+        "Check your own glass before announcing a grand discovery to the world.",
+        "Arguing loudly over who deserves the highest seat only proves who is the bigger fool.",
+        "Envy is so bitter it will gladly hurt itself just to bring worse harm on another."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Eagle, the Jackdaw, and the Magpie.\" is: “Brilliantly exposes the vice of pride and the folly of contention.” — This fable brilliantly exposes the vice of pride and the folly of contention, advocating for humility and the pursuit of true wisdom over vain pre-eminence."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Eagle, the Jackdaw, and the Magpie.\" is: “Arguing loudly over who deserves the highest seat only proves who is the bigger fool.” — This fable brilliantly exposes the vice of pride and the folly of contention, advocating for humility and the pursuit of true wisdom over vain pre-eminence."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Eagle, the Jackdaw, and the Magpie.\"?",
       "choices": [
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Unity & Friendship — working together for the common good."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "This fable recounts a scene at the royal court of the Eagle, attended by all his feathered subjects. In family life: In a family, children or even adults might constantly vie for attention, the \"best\" seat, or who gets to do something first."
     }
   ]

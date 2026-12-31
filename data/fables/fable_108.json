@@ -2,8 +2,8 @@
   "id": "fable_108",
   "number": 108,
   "title": "The Hawk and the Farmer",
-  "theme": "Prudence",
-  "shortMoral": "Recognize principle that those who inflict harm without cause may justly receive similar treatment.",
+  "theme": "Justice",
+  "shortMoral": "Those who hunt the innocent without mercy cannot justly beg for mercy themselves.",
   "summary": "This fable recounts the swift and dramatic fate of a predatory hawk. In its zealous pursuit of an innocent pigeon, the hawk becomes entangled in a net originally set for crows in a farmer's cornfield.",
   "audioFile": "fable_108.mp3",
   "imageFile": "fable_108.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Hawk and the Farmer\"?",
       "choices": [
-        "Recognize principle that those who inflict harm without cause may justly receive similar treatment.",
-        "Reflect on the destructive power of unchecked vices, specifically gluttony and avarice.",
-        "Remember the importance of recreation and rest for maintaining one's effectiveness and well-being."
+        "Those who hunt the innocent without mercy cannot justly beg for mercy themselves.",
+        "Heaven helps those who help themselves.",
+        "Envy is so bitter it will gladly hurt itself just to bring worse harm on another."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Hawk and the Farmer\" is: “Recognize principle that those who inflict harm without cause may justly receive similar treatment.” — The moral of \"The Hawk and the Farmer\" powerfully illustrates the principle that those who inflict harm without cause may justly receive similar treatment, or at least face severe consequences, when…"
+      "explanation": "The moral of \"The Hawk and the Farmer\" is: “Those who hunt the innocent without mercy cannot justly beg for mercy themselves.” — The moral of \"The Hawk and the Farmer\" powerfully illustrates the principle that those who inflict harm without cause may justly receive similar treatment, or at least face severe consequences, when…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Hawk and the Farmer\"?",
       "choices": [
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
       "answerIndex": 2,
       "explanation": "This fable recounts the swift and dramatic fate of a predatory hawk. In in family life: A student can apply this fable by considering their interactions with siblings or parents."

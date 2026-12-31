@@ -2,8 +2,8 @@
   "id": "fable_375",
   "number": 375,
   "title": "The Angler and the Salmon",
-  "theme": "Prudence",
-  "shortMoral": "Recognize supreme value of prudence, temperance, and patience over mere physical strength or impulsive action.",
+  "theme": "Perseverance",
+  "shortMoral": "Gentle patience and skill can master strength that brute force would break.",
   "summary": "This fable recounts the tale of an Angler who, while fishing for small fish with exceptionally delicate tackle—a hook attached to a single hair—unexpectedly snags a large and powerful Salmon.",
   "audioFile": "fable_375.mp3",
   "imageFile": "fable_375.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Angler and the Salmon\"?",
       "choices": [
-        "Thankfulness turns our eyes from what we lack to the blessings we hold.",
-        "Recognize supreme value of prudence, temperance, and patience over mere physical strength or impulsive action.",
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth."
+        "A wise leader finds a useful place for every person's unique talent.",
+        "Gentle patience and skill can master strength that brute force would break.",
+        "Heed the warning signs left by others before stepping into a trap."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Angler and the Salmon\" is: “Recognize supreme value of prudence, temperance, and patience over mere physical strength or impulsive action.” — The moral of \"The Angler and the Salmon\" underscores the supreme value of prudence, temperance, and patience over mere physical strength or impulsive action."
+      "explanation": "The moral of \"The Angler and the Salmon\" is: “Gentle patience and skill can master strength that brute force would break.” — The moral of \"The Angler and the Salmon\" underscores the supreme value of prudence, temperance, and patience over mere physical strength or impulsive action."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Angler and the Salmon\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
         "Humility — knowing our true measure and resisting pride or vanity."
       ],
       "answerIndex": 0,

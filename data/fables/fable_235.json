@@ -2,8 +2,8 @@
   "id": "fable_235",
   "number": 235,
   "title": "The Wolf and the Mastiff",
-  "theme": "Perseverance",
-  "shortMoral": "The enduring moral of centers on the profound value of freedom and the potential hidden costs of material comfort and security.",
+  "theme": "Contentment",
+  "shortMoral": "Better to starve free than to be a fat slave.",
   "summary": "This fable introduces us to a stark contrast between two ways of life through the encounter of a gaunt, hungry Wolf and a plump, well-fed Mastiff.",
   "audioFile": "fable_235.mp3",
   "imageFile": "fable_235.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Wolf and the Mastiff\"?",
       "choices": [
-        "The enduring moral of centers on the profound value of freedom and the potential hidden costs of material comfort and security.",
-        "Recognize grave sin of hypocrisy, deceit, and the perversion of justice when driven by selfish motives.",
-        "Recognize several profound moral and theological truths."
+        "Better to starve free than to be a fat slave.",
+        "Even in deep sorrow, patient resilience helps us mend what is broken and carry on.",
+        "Cruel revenge often burns the one who lights the match."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Wolf and the Mastiff\" is: “The enduring moral of centers on the profound value of freedom and the potential hidden costs of material comfort and security.” — The enduring moral of \"The Wolf and the Mastiff\" centers on the profound value of freedom and the potential hidden costs of material comfort and security."
+      "explanation": "The moral of \"The Wolf and the Mastiff\" is: “Better to starve free than to be a fat slave.” — The enduring moral of \"The Wolf and the Mastiff\" centers on the profound value of freedom and the potential hidden costs of material comfort and security."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Wolf and the Mastiff\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable introduces us to a stark contrast between two ways of life through the encounter of a gaunt, hungry Wolf and a plump, well-fed Mastiff. In family life: A student might be tempted to always choose the path of least resistance or greatest comfort within the family – for"
     }
   ]

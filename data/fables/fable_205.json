@@ -3,7 +3,7 @@
   "number": 205,
   "title": "The Fortune-Teller",
   "theme": "Truth & Honesty",
-  "shortMoral": "Dishonesty and flattery break trust; sincerity endures.",
+  "shortMoral": "Beware of those who claim to foresee everyone's future except their own.",
   "summary": "This fable recounts the tale of a man who earned his living as a self-proclaimed wizard and fortune-teller in the bustling marketplace.",
   "audioFile": "fable_205.mp3",
   "imageFile": "fable_205.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fortune-Teller\"?",
       "choices": [
-        "Dishonesty and flattery break trust; sincerity endures.",
-        "Take heed of prudence, humility, and the dangers of presumption.",
-        "Recognize destructive consequences of avarice, presumption, and a lack of fraternal charity."
+        "Beware of those who claim to foresee everyone's future except their own.",
+        "Those who cannot back up their threats should at least speak civilly.",
+        "People often tune out plain truth yet lean in eagerly for a good story."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Fortune-Teller\" is: “Dishonesty and flattery break trust; sincerity endures.” — The core moral of \"The Fortune-Teller\" is a powerful condemnation of fraud, superstition, and the pretense of knowledge, particularly when such claims are easily disproven by one's own circumstances."
+      "explanation": "The moral of \"The Fortune-Teller\" is: “Beware of those who claim to foresee everyone's future except their own.” — The core moral of \"The Fortune-Teller\" is a powerful condemnation of fraud, superstition, and the pretense of knowledge, particularly when such claims are easily disproven by one's own circumstances."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fortune-Teller\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable recounts the tale of a man who earned his living as a self-proclaimed wizard and fortune-teller in the bustling marketplace.."
     }
   ]

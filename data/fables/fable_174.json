@@ -3,7 +3,7 @@
   "number": 174,
   "title": "The Fighting Cocks",
   "theme": "Humility",
-  "shortMoral": "Take heed of pride and vainglory, and an endorsement of the protective power of humility and discretion.",
+  "shortMoral": "Pride goes before a fall.",
   "summary": "This fable recounts the tale of two common Cocks engaged in a fierce battle for dominance over their small territory, a dunghill.",
   "audioFile": "fable_174.mp3",
   "imageFile": "fable_174.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fighting Cocks\"?",
       "choices": [
-        "Take heed of pride and vainglory, and an endorsement of the protective power of humility and discretion.",
-        "Thankfulness turns our eyes from what we lack to the blessings we hold.",
-        "Guard against hypocrisy and highlights the nature of true virtue."
+        "True courage weighs honor above mere survival at any shameful price.",
+        "Pride goes before a fall.",
+        "Beware of those who claim to foresee everyone's future except their own."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Fighting Cocks\" is: “Take heed of pride and vainglory, and an endorsement of the protective power of humility and discretion.” — The core moral of \"The Fighting Cocks\" is a profound warning against pride and vainglory, and an endorsement of the protective power of humility and discretion."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Fighting Cocks\" is: “Pride goes before a fall.” — The core moral of \"The Fighting Cocks\" is a profound warning against pride and vainglory, and an endorsement of the protective power of humility and discretion."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fighting Cocks\"?",
       "choices": [
-        "Perseverance — steady, faithful effort even when progress feels slow.",
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable recounts the tale of two common Cocks engaged in a fierce battle for dominance over their small territory, a dunghill. In family life: A student might apply this fable during sibling interactions or household chores."
     }
   ]

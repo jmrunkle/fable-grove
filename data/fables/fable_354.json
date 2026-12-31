@@ -3,7 +3,7 @@
   "number": 354,
   "title": "Amelia and the Spider",
   "theme": "Perseverance",
-  "shortMoral": "Reflect on the human capacity for fortitude and resilience.",
+  "shortMoral": "Even in deep sorrow, patient resilience helps us mend what is broken and carry on.",
   "summary": "This fable, though remarkably brief, presents a poignant snapshot of human vulnerability in the face of sorrow.",
   "audioFile": "fable_354.mp3",
   "imageFile": "fable_354.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Amelia and the Spider\"?",
       "choices": [
-        "Seek the paramount importance of prudence and foresight in discerning the lesser of two evils.",
-        "Recognize profound difference between vainglory and true worth, contrasting the vice of pride with the virtue of humility.",
-        "Reflect on the human capacity for fortitude and resilience."
+        "Even in deep sorrow, patient resilience helps us mend what is broken and carry on.",
+        "Do not let sudden fear or wounded pride turn into cruelty toward the small.",
+        "Beware of those who claim to foresee everyone's future except their own."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"Amelia and the Spider\" is: “Reflect on the human capacity for fortitude and resilience.” — The moral of \"Amelia and the Spider\" speaks to the human capacity for fortitude and resilience, urging us not to succumb to destructive despair even in the throes of profound grief."
+      "answerIndex": 0,
+      "explanation": "The moral of \"Amelia and the Spider\" is: “Even in deep sorrow, patient resilience helps us mend what is broken and carry on.” — The moral of \"Amelia and the Spider\" speaks to the human capacity for fortitude and resilience, urging us not to succumb to destructive despair even in the throes of profound grief."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Amelia and the Spider\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
         "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable, though remarkably brief, presents a poignant snapshot of human vulnerability in the face of sorrow. In in family life: A student might experience intense frustration or sadness over a sibling's behavior, a parental rule, or a family argument."
     }
   ]

@@ -3,7 +3,7 @@
   "number": 264,
   "title": "The Travellers and the Crow",
   "theme": "Discernment",
-  "shortMoral": "Wisdom looks past outward show to what is genuinely good and useful.",
+  "shortMoral": "Superstitious omens fail the simplest test of common sense.",
   "summary": "This fable recounts the tale of a group of travellers who, at the outset of their journey, encounter a one-eyed crow flying across their path.",
   "audioFile": "fable_264.mp3",
   "imageFile": "fable_264.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Travellers and the Crow\"?",
       "choices": [
-        "Guard against the vices of cowardice and deceit, contrasting them with the virtues of fortitude and truthfulness.",
-        "Wisdom looks past outward show to what is genuinely good and useful.",
-        "Reflect on the destructive nature of greed and the necessity of justice, particularly distributive justice."
+        "Superstitious omens fail the simplest test of common sense.",
+        "Foolishly nurturing a danger only hatches your own destruction.",
+        "Pleasure is a good guest on occasion, but a ruinous master of the household."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Travellers and the Crow\" is: “Wisdom looks past outward show to what is genuinely good and useful.” — The core moral of \"The Travellers and the Crow\" is a condemnation of superstition and a strong affirmation of reason and faith over irrational fear and divination."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Travellers and the Crow\" is: “Superstitious omens fail the simplest test of common sense.” — The core moral of \"The Travellers and the Crow\" is a condemnation of superstition and a strong affirmation of reason and faith over irrational fear and divination."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Travellers and the Crow\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable recounts the tale of a group of travellers who, at the outset of their journey, encounter a one-eyed crow flying across their path. In family life: A student can apply this fable by challenging superstitious beliefs within their own family."
     }
   ]

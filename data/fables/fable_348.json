@@ -3,7 +3,7 @@
   "number": 348,
   "title": "The Fox And The Cat",
   "theme": "Truth & Honesty",
-  "shortMoral": "Seek the grave sin of hypocrisy—the disconnect between what one professes to believe or value and how one actually behaves.",
+  "shortMoral": "It is easy to praise mercy in speeches while forgetting it in deeds.",
   "summary": "This fable introduces a Fox and a Cat, two companions on a journey who pass the time by engaging in deep philosophical discussions.",
   "audioFile": "fable_348.mp3",
   "imageFile": "fable_348.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fox And The Cat\"?",
       "choices": [
-        "A tyrant can always invent an excuse to harm the innocent.",
-        "Seek the grave sin of hypocrisy—the disconnect between what one professes to believe or value and how one actually behaves.",
-        "The deeper moral of touches upon the grave sin of idolatry, the nature of true prayer."
+        "It is easy to praise mercy in speeches while forgetting it in deeds.",
+        "Dotage and favoritism can harm the very child they try to pamper.",
+        "Wrongdoing in the dark often walks straight into an unexpected trap."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Fox And The Cat\" is: “Seek the grave sin of hypocrisy—the disconnect between what one professes to believe or value and how one actually behaves.” — The core moral of \"The Fox And The Cat\" is the grave sin of hypocrisy—the disconnect between what one professes to believe or value and how one actually behaves."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Fox And The Cat\" is: “It is easy to praise mercy in speeches while forgetting it in deeds.” — The core moral of \"The Fox And The Cat\" is the grave sin of hypocrisy—the disconnect between what one professes to believe or value and how one actually behaves."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fox And The Cat\"?",
       "choices": [
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Unity & Friendship — working together for the common good."
       ],
       "answerIndex": 0,
       "explanation": "This fable introduces a Fox and a Cat, two companions on a journey who pass the time by engaging in deep philosophical discussions. In family life: A student might often express how important it is for family members to help each other and share responsibilities, perhaps even cri"

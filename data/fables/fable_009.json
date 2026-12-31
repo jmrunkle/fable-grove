@@ -3,7 +3,7 @@
   "number": 9,
   "title": "The Dog and his Shadow",
   "theme": "Contentment",
-  "shortMoral": "Grasp at a shadow and you may lose what you already hold.",
+  "shortMoral": "Beware lest you lose the substance by grasping at the shadow.",
   "summary": "This fable tells the tale of a dog that, having stolen a piece of meat, attempts to cross a stream on a plank.",
   "audioFile": "fable_009.mp3",
   "imageFile": "fable_009.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Dog and his Shadow\"?",
       "choices": [
-        "Grasp at a shadow and you may lose what you already hold.",
-        "Dishonesty and flattery break trust; sincerity endures.",
-        "Reflect on the contrast between superficial."
+        "Beware lest you lose the substance by grasping at the shadow.",
+        "Don't flatter yourself that the great even noticed your arrival or departure.",
+        "Cruel revenge often burns the one who lights the match."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Dog and his Shadow\" is: “Grasp at a shadow and you may lose what you already hold.” — The moral of \"The Dog and his Shadow\" profoundly warns against the vices of greed and covetousness."
+      "explanation": "The moral of \"The Dog and his Shadow\" is: “Beware lest you lose the substance by grasping at the shadow.” — The moral of \"The Dog and his Shadow\" profoundly warns against the vices of greed and covetousness."
     },
     {
       "question": "What caused the Dog to lose the meat he was carrying?",

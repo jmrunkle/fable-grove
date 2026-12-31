@@ -3,7 +3,7 @@
   "number": 35,
   "title": "The Lion, the Ass, and the Fox",
   "theme": "Prudence",
-  "shortMoral": "Recognize virtues of prudence and justice, or rather, the dire consequences when they are absent.",
+  "shortMoral": "Wise people learn from the misfortunes of others.",
   "summary": "This fable recounts a hunting expedition undertaken by a Lion, an Ass, and a Fox, who agree to share whatever prey they catch.",
   "audioFile": "fable_035.mp3",
   "imageFile": "fable_035.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Lion, the Ass, and the Fox\"?",
       "choices": [
-        "Recognize that it is easy to propose grand solutions, but much more difficult and often dangerous to execute them.",
-        "Recognize virtues of prudence and justice, or rather, the dire consequences when they are absent.",
-        "Recognize destructive nature of deceit and the profound sin of exploiting others for selfish ends."
+        "We easily see our neighbors' faults while remaining blind to our own.",
+        "Do not take credit for honors meant for the office or burden you carry.",
+        "Wise people learn from the misfortunes of others."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Lion, the Ass, and the Fox\" is: “Recognize virtues of prudence and justice, or rather, the dire consequences when they are absent.” — The moral of this fable underscores the virtues of prudence and justice, or rather, the dire consequences when they are absent."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Lion, the Ass, and the Fox\" is: “Wise people learn from the misfortunes of others.” — The moral of this fable underscores the virtues of prudence and justice, or rather, the dire consequences when they are absent."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Lion, the Ass, and the Fox\"?",
       "choices": [
         "Prudence — thinking ahead and weighing consequences before acting.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Unity & Friendship — working together for the common good."
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
       "answerIndex": 0,
       "explanation": "This fable recounts a hunting expedition undertaken by a Lion, an Ass, and a Fox, who agree to share whatever prey they catch. In family life: A child might be assigned chores alongside an older sibling."

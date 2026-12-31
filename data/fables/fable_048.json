@@ -2,8 +2,8 @@
   "id": "fable_048",
   "number": 48,
   "title": "The Ass and the Little Dog",
-  "theme": "Discernment",
-  "shortMoral": "Beware the dangers of misguided imitation and the importance of understanding one's own nature, role, and appropriate actions.",
+  "theme": "Humility",
+  "shortMoral": "Do not try to imitate graces that do not fit your own nature.",
   "summary": "This fable tells the story of an Ass who observes the privileged treatment a Little Dog receives from their shared master.",
   "audioFile": "fable_048.mp3",
   "imageFile": "fable_048.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Ass and the Little Dog\"?",
       "choices": [
-        "Beware the dangers of misguided imitation and the importance of understanding one's own nature, role, and appropriate actions.",
-        "Seek the paramount importance of prudence and temperance in avoiding temptation and its destructive consequences.",
-        "Guard against the Driver's avarice and lack of charity."
+        "Gentle patience and skill can master strength that brute force would break.",
+        "Do not try to imitate graces that do not fit your own nature.",
+        "Taking pleasure in an enemy's ruin does not lighten your own disaster."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Ass and the Little Dog\" is: “Beware the dangers of misguided imitation and the importance of understanding one's own nature, role, and appropriate actions.” — The moral of \"The Ass and the Little Dog\" illuminates the dangers of misguided imitation and the importance of understanding one's own nature, role, and appropriate actions."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Ass and the Little Dog\" is: “Do not try to imitate graces that do not fit your own nature.” — The moral of \"The Ass and the Little Dog\" illuminates the dangers of misguided imitation and the importance of understanding one's own nature, role, and appropriate actions."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Ass and the Little Dog\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable tells the story of an Ass who observes the privileged treatment a Little Dog receives from their shared master. In in family life: A student might observe an older sibling receiving praise for a particular skill or responsibility (e.g., cooking dinner, managing a budge"
     }
   ]

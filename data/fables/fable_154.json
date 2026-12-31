@@ -2,8 +2,8 @@
   "id": "fable_154",
   "number": 154,
   "title": "The Blackamoor",
-  "theme": "Perseverance",
-  "shortMoral": "Diligence and patience succeed where overconfidence or laziness fail.",
+  "theme": "Discernment",
+  "shortMoral": "Prejudice trying to scrub away nature only causes needless harm.",
   "summary": "In this fable, Aesop presents a man who is both arrogant and profoundly ignorant of the natural world.",
   "audioFile": "fable_154.mp3",
   "imageFile": "fable_154.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Blackamoor\"?",
       "choices": [
-        "Remember the importance of prudence, the proper exercise of authority, and the dangers of disproportionate or self-serving solutions.",
-        "Reflect on the importance of prudence, discernment.",
-        "Diligence and patience succeed where overconfidence or laziness fail."
+        "Wander without reason—or lash out in blind anger—and trouble will surely follow.",
+        "Prejudice trying to scrub away nature only causes needless harm.",
+        "Fine clothes may disguise a fool, yet his true nature will soon show through."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Blackamoor\" is: “Diligence and patience succeed where overconfidence or laziness fail.” — The moral of this fable is that nature cannot be changed by human effort, and those who attempt to force nature to suit their own prejudices often cause great harm."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Blackamoor\" is: “Prejudice trying to scrub away nature only causes needless harm.” — The moral of this fable is that nature cannot be changed by human effort, and those who attempt to force nature to suit their own prejudices often cause great harm."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Blackamoor\"?",
       "choices": [
+        "Discernment — judging true worth instead of being fooled by appearances.",
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "In this fable, Aesop presents a man who is both arrogant and profoundly ignorant of the natural world. As a student of the Classical Liberal Arts, you can apply this lesson by practicing the virtue of acceptance and respecting the natural order in your daily…"
     }
   ]

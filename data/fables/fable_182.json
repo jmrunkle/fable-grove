@@ -3,7 +3,7 @@
   "number": 182,
   "title": "The Wolf and the Ass",
   "theme": "Truth & Honesty",
-  "shortMoral": "Take heed of hypocrisy and the critical importance of integrity, where one's actions align with one's words.",
+  "shortMoral": "Hypocrites preach sacrifice to everyone while hiding their own secret hoard.",
   "summary": "This fable introduces us to a newly elected wolf ruler who, with smooth and persuasive words, addresses his fellow wolves.",
   "audioFile": "fable_182.mp3",
   "imageFile": "fable_182.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Wolf and the Ass\"?",
       "choices": [
-        "Reflect on the virtues of prudence in leadership, the dignity of every individual.",
-        "Take heed of hypocrisy and the critical importance of integrity, where one's actions align with one's words.",
-        "Take heed of prudence, discernment, and the unchanging nature of certain evils, even when they masquerade as vulnerability or need."
+        "Stop debating whether to begin, or procrastination will steal the best of your days.",
+        "Hypocrites preach sacrifice to everyone while hiding their own secret hoard.",
+        "Do not meddle with skilled tools you do not understand."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Wolf and the Ass\" is: “Take heed of hypocrisy and the critical importance of integrity, where one's actions align with one's words.” — The core moral of \"The Wolf and the Ass\" is a stark warning against hypocrisy and the critical importance of integrity, where one's actions align with one's words."
+      "explanation": "The moral of \"The Wolf and the Ass\" is: “Hypocrites preach sacrifice to everyone while hiding their own secret hoard.” — The core moral of \"The Wolf and the Ass\" is a stark warning against hypocrisy and the critical importance of integrity, where one's actions align with one's words."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Wolf and the Ass\"?",
       "choices": [
+        "Discernment — judging true worth instead of being fooled by appearances.",
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Unity & Friendship — working together for the common good.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Unity & Friendship — working together for the common good."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable introduces us to a newly elected wolf ruler who, with smooth and persuasive words, addresses his fellow wolves. In family life: A student can apply this fable by ensuring their actions align with the values they advocate within their family."
     }
   ]

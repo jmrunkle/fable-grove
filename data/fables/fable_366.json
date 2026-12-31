@@ -2,8 +2,8 @@
   "id": "fable_366",
   "number": 366,
   "title": "The Indian and the Frenchman",
-  "theme": "Prudence",
-  "shortMoral": "Remember the importance of custom in shaping human life and the virtue of contentment.",
+  "theme": "Contentment",
+  "shortMoral": "Habit shapes our comfort, so respect other ways of life and live contented.",
   "summary": "This fable recounts an encounter on the Mississippi River between an \"airy Frenchman\" and a Native American Indian.",
   "audioFile": "fable_366.mp3",
   "imageFile": "fable_366.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Indian and the Frenchman\"?",
       "choices": [
-        "Pride and foolish ambition to seem greater than we are end in ruin.",
-        "Remember the importance of custom in shaping human life and the virtue of contentment.",
-        "Mutual loyalty and cooperation keep a community strong."
+        "The greatest fools are often the most convinced of their own wisdom.",
+        "Coarse habits can blind us to the finer goods right within our reach.",
+        "Habit shapes our comfort, so respect other ways of life and live contented."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Indian and the Frenchman\" is: “Remember the importance of custom in shaping human life and the virtue of contentment.” — The moral of \"The Indian and the Frenchman\" underscores the power of custom in shaping human life and the virtue of contentment, urging us to avoid rash judgment of others' ways."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Indian and the Frenchman\" is: “Habit shapes our comfort, so respect other ways of life and live contented.” — The moral of \"The Indian and the Frenchman\" underscores the power of custom in shaping human life and the virtue of contentment, urging us to avoid rash judgment of others' ways."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Indian and the Frenchman\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
       "answerIndex": 0,
       "explanation": "This fable recounts an encounter on the Mississippi River between an \"airy Frenchman\" and a Native American Indian. In family life: In family life, this fable encourages respect for individual preferences and habits among family members."

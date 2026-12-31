@@ -2,8 +2,8 @@
   "id": "fable_198",
   "number": 198,
   "title": "The Fox and the Cock",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Beware the dangers of deceit and the paramount importance of prudence and discernment.",
+  "theme": "Discernment",
+  "shortMoral": "Do not let a trapped deceiver talk you out of telling the truth.",
   "summary": "This fable recounts the tale of a cunning Fox caught in a farmer's trap, observed by a wary Cock.",
   "audioFile": "fable_198.mp3",
   "imageFile": "fable_198.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fox and the Cock\"?",
       "choices": [
-        "Beware of partnerships with the powerful who twist every rule to their own gain.",
-        "Reflect on the virtue of prudence and the necessity of discernment to guard against deceit and cunning.",
-        "Beware the dangers of deceit and the paramount importance of prudence and discernment."
+        "Be clear in your loyalty; mixing bites with kisses leaves no one trusting you.",
+        "Remember to give thanks for good fortune as readily as you look for someone to blame in loss.",
+        "Do not let a trapped deceiver talk you out of telling the truth."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Fox and the Cock\" is: “Beware the dangers of deceit and the paramount importance of prudence and discernment.” — The moral of \"The Fox and the Cock\" powerfully illustrates the perils of deceit and the paramount importance of prudence and discernment."
+      "explanation": "The moral of \"The Fox and the Cock\" is: “Do not let a trapped deceiver talk you out of telling the truth.” — The moral of \"The Fox and the Cock\" powerfully illustrates the perils of deceit and the paramount importance of prudence and discernment."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fox and the Cock\"?",
       "choices": [
         "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Unity & Friendship — working together for the common good.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
       "answerIndex": 2,
       "explanation": "This fable recounts the tale of a cunning Fox caught in a farmer's trap, observed by a wary Cock. In family life: A student can apply this fable by being wary of siblings or friends who use flattery or feigned distress to manipulate them."

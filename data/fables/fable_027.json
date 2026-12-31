@@ -3,7 +3,7 @@
   "number": 27,
   "title": "The Spendthrift and the Swallow",
   "theme": "Prudence",
-  "shortMoral": "Beware the dangers of imprudence, prodigality, and the refusal to take personal responsibility.",
+  "shortMoral": "One swallow does not make a summer.",
   "summary": "This fable recounts the unfortunate tale of a young man who, having squandered all his wealth and possessions save for his cloak, makes a critically rash decision.",
   "audioFile": "fable_027.mp3",
   "imageFile": "fable_027.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Spendthrift and the Swallow\"?",
       "choices": [
-        "Beware the dangers of imprudence, prodigality, and the refusal to take personal responsibility.",
-        "Chasing what we do not need often costs us the peace we already have.",
-        "Remember the importance of prudence and wisdom."
+        "A deeply rooted bad habit will not yield until the heart itself desires to change.",
+        "One swallow does not make a summer.",
+        "Appearances are deceptive; hidden wickedness is exposed in the end."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Spendthrift and the Swallow\" is: “Beware the dangers of imprudence, prodigality, and the refusal to take personal responsibility.” — This fable powerfully illustrates the dangers of imprudence, prodigality, and the refusal to take personal responsibility, offering several profound moral lessons when viewed through the lens of…"
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Spendthrift and the Swallow\" is: “One swallow does not make a summer.” — This fable powerfully illustrates the dangers of imprudence, prodigality, and the refusal to take personal responsibility, offering several profound moral lessons when viewed through the lens of…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Spendthrift and the Swallow\"?",
       "choices": [
         "Prudence — thinking ahead and weighing consequences before acting.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
       "answerIndex": 0,
       "explanation": "This fable recounts the unfortunate tale of a young man who, having squandered all his wealth and possessions save for his cloak, makes a critically rash decision. In family life: A student might receive an allowance or a monetary gift."

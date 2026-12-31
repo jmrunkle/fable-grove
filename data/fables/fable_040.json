@@ -2,8 +2,8 @@
   "id": "fable_040",
   "number": 40,
   "title": "The Fox And The Goat",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Beware of both the dangers of naive trust and the wickedness of calculated deception.",
+  "theme": "Prudence",
+  "shortMoral": "Never trust the advice of a trickster in distress.",
   "summary": "This fable recounts the tale of an unlikely pair, a cunning Fox and a simple-minded Goat, who embark on a journey together.",
   "audioFile": "fable_040.mp3",
   "imageFile": "fable_040.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fox And The Goat\"?",
       "choices": [
-        "Guard against pride, uncontrolled anger, and rashness, while commending humility, temperance, and discretion.",
-        "Thankfulness turns our eyes from what we lack to the blessings we hold.",
-        "Beware of both the dangers of naive trust and the wickedness of calculated deception."
+        "It is doubly bitter to be undone by something of our own making.",
+        "Making a loud noise does not make you fierce to those who know who you are.",
+        "Never trust the advice of a trickster in distress."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Fox And The Goat\" is: “Beware of both the dangers of naive trust and the wickedness of calculated deception.” — The moral of \"The Fox and the Goat\" profoundly warns against both the dangers of naive trust and the wickedness of calculated deception."
+      "explanation": "The moral of \"The Fox And The Goat\" is: “Never trust the advice of a trickster in distress.” — The moral of \"The Fox and the Goat\" profoundly warns against both the dangers of naive trust and the wickedness of calculated deception."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fox And The Goat\"?",
       "choices": [
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
       "answerIndex": 1,
       "explanation": "This fable recounts the tale of an unlikely pair, a cunning Fox and a simple-minded Goat, who embark on a journey together. In family life: A student can apply this fable by being prudent when dealing with siblings or other family members."

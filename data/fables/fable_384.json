@@ -3,7 +3,7 @@
   "number": 384,
   "title": "The Ape and the Bee",
   "theme": "Justice",
-  "shortMoral": "Reflect on the themes of respect for labor, property, and the just defense of what is good and valuable.",
+  "shortMoral": "Those who work hard to make something sweet have every right to defend it.",
   "summary": "This fable introduces us to an Ape, driven by a strong desire for the delicious honey stored within a bustling Bee-hive.",
   "audioFile": "fable_384.mp3",
   "imageFile": "fable_384.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Ape and the Bee\"?",
       "choices": [
-        "Chasing what we do not need often costs us the peace we already have.",
-        "Seek the critical importance of discernment and the danger of judging solely by appearances.",
-        "Reflect on the themes of respect for labor, property, and the just defense of what is good and valuable."
+        "A restless heart that always wishes for another season finds peace in none.",
+        "Malice biting at what is harder than itself only hurts itself.",
+        "Those who work hard to make something sweet have every right to defend it."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Ape and the Bee\" is: “Reflect on the themes of respect for labor, property, and the just defense of what is good and valuable.” — The core moral of \"The Ape and the Bee\" revolves around the themes of respect for labor, property, and the just defense of what is good and valuable."
+      "explanation": "The moral of \"The Ape and the Bee\" is: “Those who work hard to make something sweet have every right to defend it.” — The core moral of \"The Ape and the Bee\" revolves around the themes of respect for labor, property, and the just defense of what is good and valuable."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Ape and the Bee\"?",
       "choices": [
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
         "Unity & Friendship — working together for the common good.",
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "This fable introduces us to an Ape, driven by a strong desire for the delicious honey stored within a bustling Bee-hive. In family life: A student can apply this fable by learning to respect the property and efforts of their siblings or parents."
     }
   ]

@@ -3,7 +3,7 @@
   "number": 237,
   "title": "The Ass in the Lion's Skin",
   "theme": "Truth & Honesty",
-  "shortMoral": "Dishonesty and flattery break trust; sincerity endures.",
+  "shortMoral": "Fine clothes may disguise a fool, yet his true nature will soon show through.",
   "summary": "In this fable, Aesop tells of a donkey that discovers a lion's pelt left behind.",
   "audioFile": "fable_237.mp3",
   "imageFile": "fable_237.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Ass in the Lion's Skin\"?",
       "choices": [
-        "Dishonesty and flattery break trust; sincerity endures.",
-        "Nothing escapes the watchful eye of one who truly cares.",
-        "Recognize destructive consequences of avarice, presumption, and a lack of fraternal charity."
+        "Fine clothes may disguise a fool, yet his true nature will soon show through.",
+        "Wisdom keeps a healthy balance instead of swinging from one extreme to the other.",
+        "Nothing escapes the master's eye."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Ass in the Lion's Skin\" is: “Dishonesty and flattery break trust; sincerity endures.” — The moral of this fable is that fine clothes and expensive disguises may deceive the eyes, but a fool's words and actions will eventually reveal the truth."
+      "explanation": "The moral of \"The Ass in the Lion's Skin\" is: “Fine clothes may disguise a fool, yet his true nature will soon show through.” — The moral of this fable is that fine clothes and expensive disguises may deceive the eyes, but a fool's words and actions will eventually reveal the truth."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Ass in the Lion's Skin\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Contentment — valuing real, present blessings over greed or illusion.",
         "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "In this fable, Aesop tells of a donkey that discovers a lion's pelt left behind. As a student of the Classical Liberal Arts, you can apply this lesson to ensure your character matches your outward presentation:"
     }
   ]

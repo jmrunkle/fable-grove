@@ -3,7 +3,7 @@
   "number": 46,
   "title": "The Boy and his Mother",
   "theme": "Prudence",
-  "shortMoral": "The profound moral of underscores the critical importance of early moral formation, parental responsibility.",
+  "shortMoral": "Correct small faults early before they grow into great crimes.",
   "summary": "This fable recounts the tragic life of a boy who began his criminal career with a seemingly small act of theft.",
   "audioFile": "fable_046.mp3",
   "imageFile": "fable_046.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Boy and his Mother\"?",
       "choices": [
-        "The profound moral of underscores the critical importance of early moral formation, parental responsibility.",
-        "Resonates deeply with principles taught in classical philosophy and Christian theology.",
-        "Mutual loyalty and cooperation keep a community strong."
+        "Correct small faults early before they grow into great crimes.",
+        "Great strength without wisdom to guide it loses its way.",
+        "Boasting of lofty height forgets that the tallest targets draw the axe first."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Boy and his Mother\" is: “The profound moral of underscores the critical importance of early moral formation, parental responsibility.” — The profound moral of \"The Boy and his Mother\" underscores the critical importance of early moral formation, parental responsibility, and the dire consequences of unchecked vice."
+      "explanation": "The moral of \"The Boy and his Mother\" is: “Correct small faults early before they grow into great crimes.” — The profound moral of \"The Boy and his Mother\" underscores the critical importance of early moral formation, parental responsibility, and the dire consequences of unchecked vice."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Boy and his Mother\"?",
       "choices": [
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Perseverance — steady, faithful effort even when progress feels slow."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable recounts the tragic life of a boy who began his criminal career with a seemingly small act of theft. In family life: In a family setting, this fable teaches the critical importance of correcting even minor misbehaviors promptly and consistently."
     }
   ]

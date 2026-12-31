@@ -2,8 +2,8 @@
   "id": "fable_340",
   "number": 340,
   "title": "The Soldier and his Horses",
-  "theme": "Humility",
-  "shortMoral": "Beware of the human tendency to prioritize novelty and fleeting attractions over enduring worth and established goodness.",
+  "theme": "Gratitude",
+  "shortMoral": "Do not cast aside tried and faithful worth merely for the charm of something new.",
   "summary": "This fable recounts the tale of a cavalry officer who, despite owning an \"excellent horse,\" purchases another of lesser quality.",
   "audioFile": "fable_340.mp3",
   "imageFile": "fable_340.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Soldier and his Horses\"?",
       "choices": [
-        "Beware of the human tendency to prioritize novelty and fleeting attractions over enduring worth and established goodness.",
-        "Impresses upon us the vice of ingratitude and the folly of striking out at those who offer help.",
-        "Chasing what we do not need often costs us the peace we already have."
+        "Do not cast aside tried and faithful worth merely for the charm of something new.",
+        "For want of a nail, the shoe—and the whole battle—may be lost.",
+        "By helping one another, our strengths can cover each other's weaknesses."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Soldier and his Horses\" is: “Beware of the human tendency to prioritize novelty and fleeting attractions over enduring worth and established goodness.” — The moral of \"The Soldier and his Horses\" cautions against the human tendency to prioritize novelty and fleeting attractions over enduring worth and established goodness."
+      "explanation": "The moral of \"The Soldier and his Horses\" is: “Do not cast aside tried and faithful worth merely for the charm of something new.” — The moral of \"The Soldier and his Horses\" cautions against the human tendency to prioritize novelty and fleeting attractions over enduring worth and established goodness."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Soldier and his Horses\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Unity & Friendship — working together for the common good.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable recounts the tale of a cavalry officer who, despite owning an \"excellent horse,\" purchases another of lesser quality. In family life: In family life, we can apply this fable by appreciating and nurturing our long-standing relationships and traditions."
     }
   ]

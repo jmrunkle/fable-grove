@@ -2,8 +2,8 @@
   "id": "fable_364",
   "number": 364,
   "title": "The Bee and the Cuckoo",
-  "theme": "Discernment",
-  "shortMoral": "Strive to cultivate charity, humility, and an appreciation for diverse gifts, while warning against rash judgment and detraction.",
+  "theme": "Gratitude",
+  "shortMoral": "Every creature has its own honest voice; do not mock a song simply because it is simple.",
   "summary": "This fable recounts a brief interaction between a hardworking Bee and a Cuckoo.",
   "audioFile": "fable_364.mp3",
   "imageFile": "fable_364.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Bee and the Cuckoo\"?",
       "choices": [
-        "Chasing what we do not need often costs us the peace we already have.",
-        "Strive to cultivate charity, humility, and an appreciation for diverse gifts, while warning against rash judgment and detraction.",
-        "Beware of the human tendency to prioritize novelty and fleeting attractions over enduring worth and established goodness."
+        "Out of the frying pan into the fire; fleeing one danger rashly can land you in a worse one.",
+        "Every creature has its own honest voice; do not mock a song simply because it is simple.",
+        "False confidence born of mistaking another's strength for your own leads to ruin."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Bee and the Cuckoo\" is: “Strive to cultivate charity, humility, and an appreciation for diverse gifts, while warning against rash judgment and detraction.” — The moral of \"The Bee and the Cuckoo\" encourages us to cultivate charity, humility, and an appreciation for diverse gifts, while warning against rash judgment and detraction."
+      "explanation": "The moral of \"The Bee and the Cuckoo\" is: “Every creature has its own honest voice; do not mock a song simply because it is simple.” — The moral of \"The Bee and the Cuckoo\" encourages us to cultivate charity, humility, and an appreciation for diverse gifts, while warning against rash judgment and detraction."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Bee and the Cuckoo\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
         "Discernment — judging true worth instead of being fooled by appearances.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Prudence — thinking ahead and weighing consequences before acting."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable recounts a brief interaction between a hardworking Bee and a Cuckoo. In family life: A student can apply this fable by refraining from criticizing a sibling's simple interests or contributions."
     }
   ]

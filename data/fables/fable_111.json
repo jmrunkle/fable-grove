@@ -3,7 +3,7 @@
   "number": 111,
   "title": "The Goatherd and the She-Goat",
   "theme": "Truth & Honesty",
-  "shortMoral": "Dishonesty and flattery break trust; sincerity endures.",
+  "shortMoral": "Plain evidence speaks louder than any cover-up.",
   "summary": "This fable recounts the story of a young goatherd tasked with leading his flock home as evening falls.",
   "audioFile": "fable_111.mp3",
   "imageFile": "fable_111.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Goatherd and the She-Goat\"?",
       "choices": [
-        "Pride and foolish ambition to seem greater than we are end in ruin.",
-        "Dishonesty and flattery break trust; sincerity endures.",
-        "Take to heart profound moral insights, particularly concerning prudence, true freedom, and contentment."
+        "Plain evidence speaks louder than any cover-up.",
+        "Envy is so bitter it will gladly hurt itself just to bring worse harm on another.",
+        "When hardship is unavoidable, beware of trading a skilled hand for a clumsy one."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Goatherd and the She-Goat\" is: “Dishonesty and flattery break trust; sincerity endures.” — The core moral of \"The Goatherd and the She-Goat\" is that truth, especially concerning the consequences of our actions, cannot be hidden indefinitely."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Goatherd and the She-Goat\" is: “Plain evidence speaks louder than any cover-up.” — The core moral of \"The Goatherd and the She-Goat\" is that truth, especially concerning the consequences of our actions, cannot be hidden indefinitely."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Goatherd and the She-Goat\"?",
       "choices": [
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable recounts the story of a young goatherd tasked with leading his flock home as evening falls. In family life: Imagine a student accidentally breaking a family heirloom while playing carelessly indoors, perhaps a vase or a cherished ornament."
     }
   ]

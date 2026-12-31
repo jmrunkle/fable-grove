@@ -3,7 +3,7 @@
   "number": 206,
   "title": "The Bat and the Two Weasels",
   "theme": "Truth & Honesty",
-  "shortMoral": "Beware of inconstancy, deceit, and the lack of a firm identity.",
+  "shortMoral": "Clever double-talk may slip past danger once, yet it reveals an unsteady heart.",
   "summary": "This fable recounts the clever survival strategy of a Bat caught in precarious situations.",
   "audioFile": "fable_206.mp3",
   "imageFile": "fable_206.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Bat and the Two Weasels\"?",
       "choices": [
-        "Reflect on the dangers of vanity, superficiality, and pride, urging a focus on inner virtue over external adornment.",
-        "Beware of inconstancy, deceit, and the lack of a firm identity.",
-        "Recognize virtues of prudence, diligence, and foresight, while cautioning against the vices of negligence and procrastination."
+        "Distant appearances often promise far more worth than closer inspection reveals.",
+        "Familiarity breeds contempt.",
+        "Clever double-talk may slip past danger once, yet it reveals an unsteady heart."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Bat and the Two Weasels\" is: “Beware of inconstancy, deceit, and the lack of a firm identity.” — The moral of \"The Bat and the Two Weasels\" primarily cautions against the dangers of inconstancy, deceit, and the lack of a firm identity, though it can also be seen as an illustration of extreme…"
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Bat and the Two Weasels\" is: “Clever double-talk may slip past danger once, yet it reveals an unsteady heart.” — The moral of \"The Bat and the Two Weasels\" primarily cautions against the dangers of inconstancy, deceit, and the lack of a firm identity, though it can also be seen as an illustration of extreme…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Bat and the Two Weasels\"?",
       "choices": [
-        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Unity & Friendship — working together for the common good."
       ],
       "answerIndex": 1,
       "explanation": "This fable recounts the clever survival strategy of a Bat caught in precarious situations. In family life: A student might apply this fable by considering how they present themselves differently to various family members."

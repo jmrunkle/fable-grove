@@ -2,8 +2,8 @@
   "id": "fable_141",
   "number": 141,
   "title": "The Peach, the Apple, and the Blackberry",
-  "theme": "Humility",
-  "shortMoral": "Reflect on the dangers of pride and vanity, advocating instead for humility, fraternal charity, and unity.",
+  "theme": "Unity & Friendship",
+  "shortMoral": "Friends gain nothing by quarreling over who is the fairest.",
   "summary": "This fable introduces a lively dispute between a Peach and an Apple, two fruits renowned for their beauty and desirability.",
   "audioFile": "fable_141.mp3",
   "imageFile": "fable_141.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Peach, the Apple, and the Blackberry\"?",
       "choices": [
-        "Reflect on the dangers of pride and vanity, advocating instead for humility, fraternal charity, and unity.",
-        "Guard against hypocrisy, dishonesty, and the dereliction of duty.",
-        "The Tuna's final utterance reveals a profound moral failing: the sin of Schadenfreude, or a vengeful joy in another's suffering."
+        "Hard trials often strip away the chaff and bring out our purest worth.",
+        "Friends gain nothing by quarreling over who is the fairest.",
+        "Do not mock a small useful deed when you contribute nothing yourself."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Peach, the Apple, and the Blackberry\" is: “Reflect on the dangers of pride and vanity, advocating instead for humility, fraternal charity, and unity.” — The moral of \"The Peach, the Apple, and the Blackberry\" speaks to the dangers of pride and vanity, advocating instead for humility, fraternal charity, and unity."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Peach, the Apple, and the Blackberry\" is: “Friends gain nothing by quarreling over who is the fairest.” — The moral of \"The Peach, the Apple, and the Blackberry\" speaks to the dangers of pride and vanity, advocating instead for humility, fraternal charity, and unity."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Peach, the Apple, and the Blackberry\"?",
       "choices": [
+        "Perseverance — steady, faithful effort even when progress feels slow.",
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Unity & Friendship — working together for the common good."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable introduces a lively dispute between a Peach and an Apple, two fruits renowned for their beauty and desirability. In family life: A student might apply this fable when siblings are arguing over who is better at a particular task, sport, or academic subject, or who recei"
     }
   ]

@@ -3,7 +3,7 @@
   "number": 261,
   "title": "The Wolf and the Lion",
   "theme": "Truth & Honesty",
-  "shortMoral": "Guard against the vices of cowardice and deceit, contrasting them with the virtues of fortitude and truthfulness.",
+  "shortMoral": "Cowards invent clever excuses to hide when their courage fails.",
   "summary": "This fable introduces a Wolf and a Lion embarking on a shared adventure, highlighting a stark contrast in their characters.",
   "audioFile": "fable_261.mp3",
   "imageFile": "fable_261.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Wolf and the Lion\"?",
       "choices": [
-        "Guard against the vices of cowardice and deceit, contrasting them with the virtues of fortitude and truthfulness.",
-        "Mutual loyalty and cooperation keep a community strong.",
-        "Recognize futility and spiritual danger of avarice."
+        "Cowards invent clever excuses to hide when their courage fails.",
+        "Even a tamed fierce temper can turn on its friend once its appetite is roused.",
+        "No one is truly self-sufficient; we all depend on steadier guides than ourselves."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Wolf and the Lion\" is: “Guard against the vices of cowardice and deceit, contrasting them with the virtues of fortitude and truthfulness.” — The moral of \"The Wolf and the Lion\" powerfully exposes the vices of cowardice and deceit, contrasting them with the virtues of fortitude and truthfulness."
+      "explanation": "The moral of \"The Wolf and the Lion\" is: “Cowards invent clever excuses to hide when their courage fails.” — The moral of \"The Wolf and the Lion\" powerfully exposes the vices of cowardice and deceit, contrasting them with the virtues of fortitude and truthfulness."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Wolf and the Lion\"?",
       "choices": [
-        "Perseverance — steady, faithful effort even when progress feels slow.",
         "Unity & Friendship — working together for the common good.",
+        "Humility — knowing our true measure and resisting pride or vanity.",
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
       "answerIndex": 2,

@@ -2,8 +2,8 @@
   "id": "fable_061",
   "number": 61,
   "title": "The Stag and the Fawn",
-  "theme": "Discernment",
-  "shortMoral": "Reflect on the perennial human struggle between reason and passion.",
+  "theme": "Self-Control",
+  "shortMoral": "Good reasons mean little if fear rules you when the moment of trial arrives.",
   "summary": "This fable introduces us to a young Fawn who observes an older, more physically capable Stag.",
   "audioFile": "fable_061.mp3",
   "imageFile": "fable_061.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Stag and the Fawn\"?",
       "choices": [
-        "Reflect on the perennial human struggle between reason and passion.",
-        "Little by little, steady effort accomplishes what seems impossible.",
-        "Recognize vice of hypocrisy and the virtue of truthfulness, particularly the consistency between one's words and deeds."
+        "Good reasons mean little if fear rules you when the moment of trial arrives.",
+        "The greatest fools are often the most convinced of their own wisdom.",
+        "It is easy to despise what you cannot get."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Stag and the Fawn\" is: “Reflect on the perennial human struggle between reason and passion.” — The moral of \"The Stag and the Fawn\" speaks to the perennial human struggle between reason and passion, particularly the vice of cowardice and the difficulty of overcoming deeply ingrained fears…"
+      "explanation": "The moral of \"The Stag and the Fawn\" is: “Good reasons mean little if fear rules you when the moment of trial arrives.” — The moral of \"The Stag and the Fawn\" speaks to the perennial human struggle between reason and passion, particularly the vice of cowardice and the difficulty of overcoming deeply ingrained fears…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Stag and the Fawn\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
         "Discernment — judging true worth instead of being fooled by appearances.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
       "answerIndex": 1,
       "explanation": "This fable introduces us to a young Fawn who observes an older, more physically capable Stag. In family life: A student might know they should apologize to a sibling after an argument, or admit to a mistake they made, but an ingrained fear of parental…"

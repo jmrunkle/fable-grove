@@ -3,7 +3,7 @@
   "number": 385,
   "title": "The Farmer And His Dog",
   "theme": "Self-Control",
-  "shortMoral": "Seek the profound danger of rash judgment and the imperative to govern one's passions, especially anger, with prudence and reason.",
+  "shortMoral": "Never act in blind haste before knowing all the facts.",
   "summary": "This sobering fable recounts the tragic tale of a farmer whose rash judgment leads to an irreparable loss.",
   "audioFile": "fable_385.mp3",
   "imageFile": "fable_385.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Farmer And His Dog\"?",
       "choices": [
-        "Seek the profound danger of rash judgment and the imperative to govern one's passions, especially anger, with prudence and reason.",
-        "Guard against the virtues of prudence and humility.",
-        "Take heed of the intrinsic value of life, even amidst suffering."
+        "While two rivals fight over a prize, a third often runs off with it.",
+        "Treat others as you wish to be treated, or your own tricks will return upon you.",
+        "Never act in blind haste before knowing all the facts."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Farmer And His Dog\" is: “Seek the profound danger of rash judgment and the imperative to govern one's passions, especially anger, with prudence and reason.” — The core moral of \"The Farmer and His Dog\" is the profound danger of rash judgment and the imperative to govern one's passions, especially anger, with prudence and reason."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Farmer And His Dog\" is: “Never act in blind haste before knowing all the facts.” — The core moral of \"The Farmer and His Dog\" is the profound danger of rash judgment and the imperative to govern one's passions, especially anger, with prudence and reason."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Farmer And His Dog\"?",
       "choices": [
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This sobering fable recounts the tragic tale of a farmer whose rash judgment leads to an irreparable loss. In family life: A student can apply this fable by practicing patience and careful inquiry when disputes arise among siblings."
     }
   ]

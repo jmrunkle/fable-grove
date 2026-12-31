@@ -3,7 +3,7 @@
   "number": 105,
   "title": "The Falconer and the Partridge",
   "theme": "Unity & Friendship",
-  "shortMoral": "Reflect on the virtues of loyalty, fidelity, and the heinous nature of betrayal, particularly when motivated by self-interest.",
+  "shortMoral": "Traitors who offer to betray their own friends earn contempt even from their enemies.",
   "summary": "This fable recounts the tale of a Partridge, snared in a Falconer's net, who desperately seeks freedom.",
   "audioFile": "fable_105.mp3",
   "imageFile": "fable_105.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Falconer and the Partridge\"?",
       "choices": [
-        "Reflect on the virtues of loyalty, fidelity, and the heinous nature of betrayal, particularly when motivated by self-interest.",
-        "Reflect on the inescapable nature of divine providence and the perils of attempting to circumvent it through human fear or rashness.",
-        "Particularly with a goose characterized as \"affected, empty, vain,\" strongly condemns pride, pretense, and the lack of humility."
+        "Traitors who offer to betray their own friends earn contempt even from their enemies.",
+        "It is doubly bitter to be undone by something of our own making.",
+        "Sending an innocent neighbor into a trap for your own gain is the lowest treachery."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Falconer and the Partridge\" is: “Reflect on the virtues of loyalty, fidelity, and the heinous nature of betrayal, particularly when motivated by self-interest.” — The moral of \"The Falconer and the Partridge\" profoundly speaks to the virtues of loyalty, fidelity, and the heinous nature of betrayal, particularly when motivated by self-interest."
+      "explanation": "The moral of \"The Falconer and the Partridge\" is: “Traitors who offer to betray their own friends earn contempt even from their enemies.” — The moral of \"The Falconer and the Partridge\" profoundly speaks to the virtues of loyalty, fidelity, and the heinous nature of betrayal, particularly when motivated by self-interest."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Falconer and the Partridge\"?",

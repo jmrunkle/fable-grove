@@ -2,8 +2,8 @@
   "id": "fable_156",
   "number": 156,
   "title": "The Two Travellers",
-  "theme": "Justice",
-  "shortMoral": "Reflect on the virtues of justice, solidarity, and the consequences of selfishness.",
+  "theme": "Unity & Friendship",
+  "shortMoral": "If you will not share good fortune with a partner, do not expect them to share your trouble.",
   "summary": "This fable recounts the tale of two men journeying through a forest when one discovers an axe.",
   "audioFile": "fable_156.mp3",
   "imageFile": "fable_156.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Two Travellers\"?",
       "choices": [
-        "Recognize virtue of prudence and the necessity of finding a mean between extremes.",
-        "Recognize virtues of prudence and caution, while condemning the vices of avarice, presumption, and recklessness.",
-        "Reflect on the virtues of justice, solidarity, and the consequences of selfishness."
+        "Do not blame bad omens for mishaps caused by your own carelessness.",
+        "If you will not share good fortune with a partner, do not expect them to share your trouble.",
+        "A wise choice may look heavy at first, yet grow lighter with every mile."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Two Travellers\" is: “Reflect on the virtues of justice, solidarity, and the consequences of selfishness.” — The moral of \"The Two Travellers\" profoundly speaks to the virtues of justice, solidarity, and the consequences of selfishness, echoing timeless principles found in various classical and theological…"
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Two Travellers\" is: “If you will not share good fortune with a partner, do not expect them to share your trouble.” — The moral of \"The Two Travellers\" profoundly speaks to the virtues of justice, solidarity, and the consequences of selfishness, echoing timeless principles found in various classical and theological…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Two Travellers\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Unity & Friendship — working together for the common good."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts the tale of two men journeying through a forest when one discovers an axe. In family life: A student can apply this fable in family life by understanding the importance of sharing resources and responsibilities."
     }
   ]

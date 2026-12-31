@@ -3,7 +3,7 @@
   "number": 72,
   "title": "The Partridge and the Cocks",
   "theme": "Discernment",
-  "shortMoral": "Wisdom looks past outward show to what is genuinely good and useful.",
+  "shortMoral": "Do not take ill treatment personally from those who cannot even get along with their own kind.",
   "summary": "This fable tells the story of a Partridge whose wings were clipped by a man and placed among a group of aggressive Game-Cocks.",
   "audioFile": "fable_072.mp3",
   "imageFile": "fable_072.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Partridge and the Cocks\"?",
       "choices": [
-        "Wisdom looks past outward show to what is genuinely good and useful.",
-        "Unequivocally points to the paramount importance of prudence and personal responsibility.",
-        "Reflect on the dangers of vanity, hypocrisy, and prioritizing superficial appearances over truth and substance."
+        "Never give up your defenders on the promise of an enemy.",
+        "Do not take ill treatment personally from those who cannot even get along with their own kind.",
+        "False pride keeps people from admitting a trick, letting fraud fool the next victim too."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Partridge and the Cocks\" is: “Wisdom looks past outward show to what is genuinely good and useful.” — The central moral of \"The Partridge and the Cocks\" is that one should prudently discern the true source of ill-treatment or disrespect."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Partridge and the Cocks\" is: “Do not take ill treatment personally from those who cannot even get along with their own kind.” — The central moral of \"The Partridge and the Cocks\" is that one should prudently discern the true source of ill-treatment or disrespect."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Partridge and the Cocks\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
         "Unity & Friendship — working together for the common good.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable tells the story of a Partridge whose wings were clipped by a man and placed among a group of aggressive Game-Cocks. In family life: When a sibling or parent consistently responds with irritability or short temper to various family members, including yourself, it can be"
     }
   ]

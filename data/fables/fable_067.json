@@ -3,7 +3,7 @@
   "number": 67,
   "title": "The Harper",
   "theme": "Humility",
-  "shortMoral": "Recognize virtues of prudence, self-knowledge, and humility, while cautioning against the vices of vanity and presumption.",
+  "shortMoral": "Do not mistake praise in a small room for readiness on a grand stage.",
   "summary": "This fable introduces us to a musician, a harper, who possesses a pleasing talent for playing and singing in the intimate settings of wine-shops and small taverns.",
   "audioFile": "fable_067.mp3",
   "imageFile": "fable_067.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Harper\"?",
       "choices": [
-        "Take heed of unchecked greed, the dangers of disputes.",
-        "Recognize virtues of prudence, self-knowledge, and humility, while cautioning against the vices of vanity and presumption.",
-        "Vividly illustrates the vice of ingratitude and the lack of contentment."
+        "When hardship is unavoidable, beware of trading a skilled hand for a clumsy one.",
+        "By helping one another, our strengths can cover each other's weaknesses.",
+        "Do not mistake praise in a small room for readiness on a grand stage."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Harper\" is: “Recognize virtues of prudence, self-knowledge, and humility, while cautioning against the vices of vanity and presumption.” — The moral of \"The Harper\" deeply underscores the virtues of prudence, self-knowledge, and humility, while cautioning against the vices of vanity and presumption."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Harper\" is: “Do not mistake praise in a small room for readiness on a grand stage.” — The moral of \"The Harper\" deeply underscores the virtues of prudence, self-knowledge, and humility, while cautioning against the vices of vanity and presumption."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Harper\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable introduces us to a musician, a harper, who possesses a pleasing talent for playing and singing in the intimate settings of wine-shops and small taverns. In family life: A student might be very good at managing their personal chores and maintaining their own room, earni"
     }
   ]

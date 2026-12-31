@@ -3,7 +3,7 @@
   "number": 94,
   "title": "Hercules and the Wagoner",
   "theme": "Perseverance",
-  "shortMoral": "Recognize essential partnership between divine grace and human effort.",
+  "shortMoral": "Heaven helps those who help themselves.",
   "summary": "This fable recounts the tale of a Wagoner whose wain becomes hopelessly mired in a muddy lane.",
   "audioFile": "fable_094.mp3",
   "imageFile": "fable_094.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Hercules and the Wagoner\"?",
       "choices": [
-        "Recognize essential partnership between divine grace and human effort.",
-        "Particularly with a goose characterized as \"affected, empty, vain,\" strongly condemns pride, pretense, and the lack of humility.",
-        "Seek the paramount importance of prudence and foresight in discerning the lesser of two evils."
+        "Familiarity breeds contempt.",
+        "Treasure the plain, steadfast friend who stays green when winter strips away fair-weather beauty.",
+        "Heaven helps those who help themselves."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"Hercules and the Wagoner\" is: “Recognize essential partnership between divine grace and human effort.” — The core moral of \"Hercules and the Wagoner\" emphasizes the essential partnership between divine grace and human effort, advocating for diligence, personal responsibility, and the virtue of industry…"
+      "answerIndex": 2,
+      "explanation": "The moral of \"Hercules and the Wagoner\" is: “Heaven helps those who help themselves.” — The core moral of \"Hercules and the Wagoner\" emphasizes the essential partnership between divine grace and human effort, advocating for diligence, personal responsibility, and the virtue of industry…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Hercules and the Wagoner\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
         "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
         "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable recounts the tale of a Wagoner whose wain becomes hopelessly mired in a muddy lane. In family life: A student might face a challenging chore, like cleaning a very messy room."
     }
   ]

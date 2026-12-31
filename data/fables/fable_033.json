@@ -3,7 +3,7 @@
   "number": 33,
   "title": "The Lion In Love",
   "theme": "Self-Control",
-  "shortMoral": "Take heed of prudence, temperance, and the dangers of disarming oneself due to unbridled passion or misplaced trust.",
+  "shortMoral": "Foolish passion can disarm even the strongest.",
   "summary": "This fable tells the story of a mighty Lion who, smitten by the beauty of a forester's daughter, demands her hand in marriage.",
   "audioFile": "fable_033.mp3",
   "imageFile": "fable_033.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Lion In Love\"?",
       "choices": [
-        "Reflect on the virtues of loyalty, fidelity, and the heinous nature of betrayal, particularly when motivated by self-interest.",
-        "Take heed of prudence, temperance, and the dangers of disarming oneself due to unbridled passion or misplaced trust.",
-        "Guard against hypocrisy and highlights the nature of true virtue."
+        "Foolish passion can disarm even the strongest.",
+        "Envious slurs cannot erase true beauty; they only expose the malice of the critic.",
+        "It is doubly bitter to be undone by something of our own making."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Lion In Love\" is: “Take heed of prudence, temperance, and the dangers of disarming oneself due to unbridled passion or misplaced trust.” — The moral of \"The Lion In Love\" is a profound lesson in prudence, temperance, and the dangers of disarming oneself due to unbridled passion or misplaced trust."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Lion In Love\" is: “Foolish passion can disarm even the strongest.” — The moral of \"The Lion In Love\" is a profound lesson in prudence, temperance, and the dangers of disarming oneself due to unbridled passion or misplaced trust."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Lion In Love\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "This fable tells the story of a mighty Lion who, smitten by the beauty of a forester's daughter, demands her hand in marriage. In family life: A student might apply this fable by considering how they engage with family rules or advice."
     }
   ]

@@ -3,7 +3,7 @@
   "number": 199,
   "title": "The Gourd and the Pine",
   "theme": "Humility",
-  "shortMoral": "Reflect on the contrast between superficial.",
+  "shortMoral": "Easy, overnight showiness withers fast beside strength grown through patience.",
   "summary": "This fable introduces us to a young Gourd that, benefiting from a \"kindly season,\" quickly grows and climbs up a large, established Pine tree.",
   "audioFile": "fable_199.mp3",
   "imageFile": "fable_199.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Gourd and the Pine\"?",
       "choices": [
-        "Reflect on the contrast between superficial.",
-        "What is precious to one may hold no real value to another.",
-        "Seek the grave sin of hypocrisy—the disconnect between what one professes to believe or value and how one actually behaves."
+        "Neglect your faithful helpers in peace, and they will lack strength when trouble returns.",
+        "What looks tall and impressive on the outside may be hollow within.",
+        "Easy, overnight showiness withers fast beside strength grown through patience."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Gourd and the Pine\" is: “Reflect on the contrast between superficial.” — The core moral of \"The Gourd and the Pine\" lies in the contrast between superficial, fleeting success born of good fortune and the enduring strength forged through perseverance and humility."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Gourd and the Pine\" is: “Easy, overnight showiness withers fast beside strength grown through patience.” — The core moral of \"The Gourd and the Pine\" lies in the contrast between superficial, fleeting success born of good fortune and the enduring strength forged through perseverance and humility."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Gourd and the Pine\"?",
       "choices": [
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable introduces us to a young Gourd that, benefiting from a \"kindly season,\" quickly grows and climbs up a large, established Pine tree. In family life: A younger sibling might quickly pick up a new skill, like playing a video game or a sport, and boast about their immediat"
     }
   ]

@@ -3,7 +3,7 @@
   "number": 225,
   "title": "The Man and the Stone",
   "theme": "Unity & Friendship",
-  "shortMoral": "Remember the importance of active virtue, responsibility, and concern for the common good over passive existence.",
+  "shortMoral": "True character is shown by removing obstacles for others, not stepping past them.",
   "summary": "This fable recounts an incident where Aesop's master, Xanthus, sends him to observe the public bath.",
   "audioFile": "fable_225.mp3",
   "imageFile": "fable_225.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Man and the Stone\"?",
       "choices": [
-        "Remember the importance of active virtue, responsibility, and concern for the common good over passive existence.",
-        "Take heed of the virtues of humility, docility, and prudence, while cautioning against the vices of pride and presumption.",
-        "Beware the dangers of pride, avarice, and attachment to worldly goods."
+        "True character is shown by removing obstacles for others, not stepping past them.",
+        "Do not throw away good teaching and proven method before you have mastered your balance.",
+        "Bitter disputes leave the fighters with the shells while the arbitrator keeps the prize."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Man and the Stone\" is: “Remember the importance of active virtue, responsibility, and concern for the common good over passive existence.” — The core moral of \"The Man and the Stone\" emphasizes the importance of active virtue, responsibility, and concern for the common good over passive existence."
+      "explanation": "The moral of \"The Man and the Stone\" is: “True character is shown by removing obstacles for others, not stepping past them.” — The core moral of \"The Man and the Stone\" emphasizes the importance of active virtue, responsibility, and concern for the common good over passive existence."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Man and the Stone\"?",

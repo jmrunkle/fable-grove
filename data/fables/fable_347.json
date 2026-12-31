@@ -2,8 +2,8 @@
   "id": "fable_347",
   "number": 347,
   "title": "The Partial Judge",
-  "theme": "Discernment",
-  "shortMoral": "Wisdom looks past outward show to what is genuinely good and useful.",
+  "theme": "Justice",
+  "shortMoral": "Fair justice applies the same rule whether the loss is yours or your neighbor's.",
   "summary": "This fable recounts the encounter between a clever Farmer and a Lawyer, beginning with the Farmer expressing distress over an accident: his bull gored the Lawyer's ox.",
   "audioFile": "fable_347.mp3",
   "imageFile": "fable_347.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Partial Judge\"?",
       "choices": [
-        "Wisdom looks past outward show to what is genuinely good and useful.",
-        "Beware the dangers of pride and vainglory, contrasting them with the quiet dignity of humble, purposeful labor.",
-        "Reflect on the sin of hypocrisy and rash judgment, particularly the vice of condemning in others what one practices oneself."
+        "Fair justice applies the same rule whether the loss is yours or your neighbor's.",
+        "Physician, heal thyself; mend your own faults before claiming to cure others.",
+        "Restless complaining about a hard lot can trade it for one far worse."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Partial Judge\" is: “Wisdom looks past outward show to what is genuinely good and useful.” — The moral of \"The Partial Judge\" is a poignant critique of hypocrisy, self-interest, and the grave sin of partiality in judgment."
+      "explanation": "The moral of \"The Partial Judge\" is: “Fair justice applies the same rule whether the loss is yours or your neighbor's.” — The moral of \"The Partial Judge\" is a poignant critique of hypocrisy, self-interest, and the grave sin of partiality in judgment."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Partial Judge\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable recounts the encounter between a clever Farmer and a Lawyer, beginning with the Farmer expressing distress over an accident: his bull gored the Lawyer's ox. In family life: In a family, a parent might inadvertently demonstrate partiality when mediating a dispute betwee"
     }
   ]

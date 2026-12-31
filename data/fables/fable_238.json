@@ -3,7 +3,7 @@
   "number": 238,
   "title": "The Young Mouse, the Cock, and the Cat",
   "theme": "Discernment",
-  "shortMoral": "Seek the critical importance of discernment and the danger of judging solely by appearances.",
+  "shortMoral": "Do not judge by outward appearances.",
   "summary": "This fable recounts the tale of a young mouse's very first venture outside his familiar hole.",
   "audioFile": "fable_238.mp3",
   "imageFile": "fable_238.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Young Mouse, the Cock, and the Cat\"?",
       "choices": [
-        "Reflect on the vice of avarice and the proper use of material wealth.",
-        "Remember the importance of prudence, temperance, and the wise stewardship of one's resources.",
-        "Seek the critical importance of discernment and the danger of judging solely by appearances."
+        "Do not claim credit as a favor for deeds you only did for yourself.",
+        "Know your own limits before trying to copy the feats of the mighty.",
+        "Do not judge by outward appearances."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Young Mouse, the Cock, and the Cat\" is: “Seek the critical importance of discernment and the danger of judging solely by appearances.” — The central moral of \"The Young Mouse, the Cock, and the Cat\" is the critical importance of discernment and the danger of judging solely by appearances."
+      "explanation": "The moral of \"The Young Mouse, the Cock, and the Cat\" is: “Do not judge by outward appearances.” — The central moral of \"The Young Mouse, the Cock, and the Cat\" is the critical importance of discernment and the danger of judging solely by appearances."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Young Mouse, the Cock, and the Cat\"?",
       "choices": [
-        "Perseverance — steady, faithful effort even when progress feels slow.",
         "Discernment — judging true worth instead of being fooled by appearances.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
         "Unity & Friendship — working together for the common good."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable recounts the tale of a young mouse's very first venture outside his familiar hole. In family life: A student can apply this fable by exercising caution when choosing friends or activities, especially if a parent or older sibling expresses concern."
     }
   ]

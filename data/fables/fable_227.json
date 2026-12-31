@@ -2,8 +2,8 @@
   "id": "fable_227",
   "number": 227,
   "title": "The Owl and the Grasshopper",
-  "theme": "Humility",
-  "shortMoral": "Resonates with classical and theological wisdom concerning prudence, pride, and the dangers of flattery.",
+  "theme": "Discernment",
+  "shortMoral": "Sweet flattery from someone you have annoyed is often bait for a trap.",
   "summary": "This fable recounts the tale of a peaceful Owl, seeking to nap in the quiet of a summer afternoon, whose rest is repeatedly disrupted by a boisterous Grasshopper.",
   "audioFile": "fable_227.mp3",
   "imageFile": "fable_227.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Owl and the Grasshopper\"?",
       "choices": [
-        "Resonates with classical and theological wisdom concerning prudence, pride, and the dangers of flattery.",
-        "Mutual loyalty and cooperation keep a community strong.",
-        "Guard against pride, uncontrolled anger, and rashness, while commending humility, temperance, and discretion."
+        "Sweet flattery from someone you have annoyed is often bait for a trap.",
+        "Outward ornaments cannot supply the inner virtue that makes a person truly worthy.",
+        "True dignity does not stoop to answer every petty provocation."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Owl and the Grasshopper\" is: “Resonates with classical and theological wisdom concerning prudence, pride, and the dangers of flattery.” — The moral of \"The Owl and the Grasshopper\" deeply resonates with classical and theological wisdom concerning prudence, pride, and the dangers of flattery."
+      "explanation": "The moral of \"The Owl and the Grasshopper\" is: “Sweet flattery from someone you have annoyed is often bait for a trap.” — The moral of \"The Owl and the Grasshopper\" deeply resonates with classical and theological wisdom concerning prudence, pride, and the dangers of flattery."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Owl and the Grasshopper\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable recounts the tale of a peaceful Owl, seeking to nap in the quiet of a summer afternoon, whose rest is repeatedly disrupted by a boisterous Grasshopper. In family life: A student can apply this fable by considering how their actions impact the peace of their home."
     }
   ]

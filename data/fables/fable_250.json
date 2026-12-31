@@ -3,7 +3,7 @@
   "number": 250,
   "title": "The Bear and the Fox",
   "theme": "Truth & Honesty",
-  "shortMoral": "Guard against hypocrisy and highlights the nature of true virtue.",
+  "shortMoral": "Boasting of kindness to the dead means nothing if you harm the living.",
   "summary": "This fable presents a brief encounter between a Bear and a Fox. The Bear is heard boasting about a peculiar \"virtue\": his refusal to touch the dead body of a man, framing it as a profound respect for humankind.",
   "audioFile": "fable_250.mp3",
   "imageFile": "fable_250.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Bear and the Fox\"?",
       "choices": [
-        "Remember the importance of reason, prudence, and the dangers of rash judgment and impulsive anger.",
-        "Guard against hypocrisy and highlights the nature of true virtue.",
-        "Seek the paramount importance of prudence, discernment."
+        "Stick to your proper business and do not let flattery distract you from your task.",
+        "Distrust self-serving advice from those who want you to share their misfortune.",
+        "Boasting of kindness to the dead means nothing if you harm the living."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Bear and the Fox\" is: “Guard against hypocrisy and highlights the nature of true virtue.” — This fable powerfully critiques hypocrisy and highlights the nature of true virtue, which lies in genuine charity and active respect, especially towards the living."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Bear and the Fox\" is: “Boasting of kindness to the dead means nothing if you harm the living.” — This fable powerfully critiques hypocrisy and highlights the nature of true virtue, which lies in genuine charity and active respect, especially towards the living."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Bear and the Fox\"?",
       "choices": [
-        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Perseverance — steady, faithful effort even when progress feels slow."
       ],
       "answerIndex": 1,
       "explanation": "This fable presents a brief encounter between a Bear and a Fox. In family life: A student can apply this fable by ensuring their respect and helpfulness towards family members extend beyond mere words or easy compliance."

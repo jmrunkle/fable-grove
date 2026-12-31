@@ -2,8 +2,8 @@
   "id": "fable_054",
   "number": 54,
   "title": "The Viper and the File",
-  "theme": "Discernment",
-  "shortMoral": "Reflect on the futility and self-destructive nature of acting against reason, natural order, or unyielding virtue.",
+  "theme": "Self-Control",
+  "shortMoral": "Malice biting at what is harder than itself only hurts itself.",
   "summary": "In Aesop's Fable 54, \"The Viper and the File,\" a hungry Viper slithers into a blacksmith's shop, searching for a meal.",
   "audioFile": "fable_054.mp3",
   "imageFile": "fable_054.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Viper and the File\"?",
       "choices": [
-        "Take heed of prudence, humility, and the dangers of presumption.",
-        "Seek the absolute necessity of discretion and fidelity, and the dire consequences that befall those who betray a sacred trust.",
-        "Reflect on the futility and self-destructive nature of acting against reason, natural order, or unyielding virtue."
+        "Malice biting at what is harder than itself only hurts itself.",
+        "Crowds often cheer a clever imitation while booing the genuine thing.",
+        "True excellence leaves a sweet fragrance long after its prime has passed."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Viper and the File\" is: “Reflect on the futility and self-destructive nature of acting against reason, natural order, or unyielding virtue.” — The moral of \"The Viper and the File\" speaks to the futility and self-destructive nature of acting against reason, natural order, or unyielding virtue, particularly when motivated by malice…"
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Viper and the File\" is: “Malice biting at what is harder than itself only hurts itself.” — The moral of \"The Viper and the File\" speaks to the futility and self-destructive nature of acting against reason, natural order, or unyielding virtue, particularly when motivated by malice…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Viper and the File\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Unity & Friendship — working together for the common good.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Contentment — valuing real, present blessings over greed or illusion.",
         "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "In Aesop's Fable 54, \"The Viper and the File,\" a hungry Viper slithers into a blacksmith's shop, searching for a meal. In family life: A student might apply this fable by recognizing the futility of arguing or acting disrespectfully towards a parent's reasonable rules or decision"
     }
   ]

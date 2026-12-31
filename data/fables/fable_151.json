@@ -2,8 +2,8 @@
   "id": "fable_151",
   "number": 151,
   "title": "The Frog and the Mouse",
-  "theme": "Humility",
-  "shortMoral": "Beware the dangers of pride, contention, and a lack of foresight, urging a consideration for the common good over selfish ambition.",
+  "theme": "Unity & Friendship",
+  "shortMoral": "When small rivals fight for supremacy, both become easy prey for a larger foe.",
   "summary": "This fable recounts the tale of a Frog and a Mouse, who, having long been rivals for dominance over a humble marsh, decide to settle their dispute with a definitive combat.",
   "audioFile": "fable_151.mp3",
   "imageFile": "fable_151.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Frog and the Mouse\"?",
       "choices": [
-        "Reflect on the virtues of temperance and moderation, warning against the dangers of gluttony and excessive attachment to worldly goods.",
-        "Beware the dangers of pride, contention, and a lack of foresight, urging a consideration for the common good over selfish ambition.",
-        "Guard against the vices of cowardice, bullying, and injustice, particularly when directed at the vulnerable."
+        "A cruel master who starves and overloads his helper has only himself to blame for the breakdown.",
+        "When small rivals fight for supremacy, both become easy prey for a larger foe.",
+        "A clever showman does not make a wise leader."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Frog and the Mouse\" is: “Beware the dangers of pride, contention, and a lack of foresight, urging a consideration for the common good over selfish ambition.” — The tale of the Frog and the Mouse profoundly illuminates the dangers of pride, contention, and a lack of foresight, urging a consideration for the common good over selfish ambition."
+      "explanation": "The moral of \"The Frog and the Mouse\" is: “When small rivals fight for supremacy, both become easy prey for a larger foe.” — The tale of the Frog and the Mouse profoundly illuminates the dangers of pride, contention, and a lack of foresight, urging a consideration for the common good over selfish ambition."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Frog and the Mouse\"?",
       "choices": [
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Unity & Friendship — working together for the common good.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable recounts the tale of a Frog and a Mouse, who, having long been rivals for dominance over a humble marsh, decide to settle their dispute with a definitive combat. In in family life: This fable serves as a powerful reminder against sibling rivalries or marital disputes t"
     }
   ]

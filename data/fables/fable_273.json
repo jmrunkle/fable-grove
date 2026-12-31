@@ -3,7 +3,7 @@
   "number": 273,
   "title": "The Ass and his Master",
   "theme": "Justice",
-  "shortMoral": "Recognize interconnectedness of actions and consequences, particularly concerning justice, charity.",
+  "shortMoral": "A cruel master who starves and overloads his helper has only himself to blame for the breakdown.",
   "summary": "This fable tells the story of a diligent Ass, long-serving and loyal to a severe Master who consistently overworked and underfed him.",
   "audioFile": "fable_273.mp3",
   "imageFile": "fable_273.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Ass and his Master\"?",
       "choices": [
-        "Recognize destructive consequences of avarice, presumption, and a lack of fraternal charity.",
-        "Recognize interconnectedness of actions and consequences, particularly concerning justice, charity.",
-        "Reflect on the often-bitter irony of contributing, even unknowingly, to one's own downfall or the means of one's suffering."
+        "Neglect your faithful helpers in peace, and they will lack strength when trouble returns.",
+        "A cruel master who starves and overloads his helper has only himself to blame for the breakdown.",
+        "Too many thoughtless visitors can drain away all you saved for hard days."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Ass and his Master\" is: “Recognize interconnectedness of actions and consequences, particularly concerning justice, charity.” — The moral of \"The Ass and his Master\" profoundly illuminates the interconnectedness of actions and consequences, particularly concerning justice, charity, and the destructive nature of avarice."
+      "explanation": "The moral of \"The Ass and his Master\" is: “A cruel master who starves and overloads his helper has only himself to blame for the breakdown.” — The moral of \"The Ass and his Master\" profoundly illuminates the interconnectedness of actions and consequences, particularly concerning justice, charity, and the destructive nature of avarice."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Ass and his Master\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
         "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Unity & Friendship — working together for the common good."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable tells the story of a diligent Ass, long-serving and loyal to a severe Master who consistently overworked and underfed him. In family life: In a family setting, this fable reminds us that overworking or unfairly burdening a family member, whether a parent, sibling, or c"
     }
   ]

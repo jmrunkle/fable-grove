@@ -2,8 +2,8 @@
   "id": "fable_166",
   "number": 166,
   "title": "The Fox and the Wolf",
-  "theme": "Contentment",
-  "shortMoral": "Chasing what we do not need often costs us the peace we already have.",
+  "theme": "Justice",
+  "shortMoral": "Treachery driven by envy brings the same doom down on the traitor.",
   "summary": "This fable recounts the tale of a reclusive Wolf who, having amassed a supply of food, retreats to his cave to enjoy it in solitude.",
   "audioFile": "fable_166.mp3",
   "imageFile": "fable_166.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fox and the Wolf\"?",
       "choices": [
-        "Chasing what we do not need often costs us the peace we already have.",
-        "Recognize virtues of prudence and caution, while condemning the vices of avarice, presumption, and recklessness.",
-        "Take heed of pride, lack of empathy, and hasty judgment, advocating instead for compassion and humility."
+        "Beware lest you lose the substance by grasping at the shadow.",
+        "A fine mind is worth far more than a fine coat.",
+        "Treachery driven by envy brings the same doom down on the traitor."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Fox and the Wolf\" is: “Chasing what we do not need often costs us the peace we already have.” — The primary moral of \"The Fox and the Wolf\" is that treachery born of envy and malice ultimately recoils upon the perpetrator."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Fox and the Wolf\" is: “Treachery driven by envy brings the same doom down on the traitor.” — The primary moral of \"The Fox and the Wolf\" is that treachery born of envy and malice ultimately recoils upon the perpetrator."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fox and the Wolf\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable recounts the tale of a reclusive Wolf who, having amassed a supply of food, retreats to his cave to enjoy it in solitude. In family life: A student can apply this fable by understanding the dangers of sibling rivalry fueled by envy."
     }
   ]

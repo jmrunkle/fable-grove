@@ -2,8 +2,8 @@
   "id": "fable_345",
   "number": 345,
   "title": "The Philosopher among the Tombs",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Dishonesty and flattery break trust; sincerity endures.",
+  "theme": "Humility",
+  "shortMoral": "True nobility lies in the virtue of the mind, not in title or birth.",
   "summary": "In this fable, a wise philosopher is seen meditating in a graveyard, comparing the skeletal remains of two men who occupied opposite ends of the social hierarchy: a powerful duke and a lowly beggar.",
   "audioFile": "fable_345.mp3",
   "imageFile": "fable_345.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Philosopher among the Tombs\"?",
       "choices": [
-        "Beware of pride, vanity, and a lack of self-knowledge, advocating instead for humility and prudence.",
-        "Dishonesty and flattery break trust; sincerity endures.",
-        "Recognize preeminence of true human connection and spiritual wealth over material possessions and superficial judgments."
+        "Beware of polite inquiries from enemies hoping for your downfall.",
+        "True nobility lies in the virtue of the mind, not in title or birth.",
+        "Selfish superstition cannot bend the order of nature to serve a petty whim."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Philosopher among the Tombs\" is: “Dishonesty and flattery break trust; sincerity endures.” — The moral of this fable is that true excellence is found in the virtue of the soul and the cultivation of the mind, not in social status or ancestry."
+      "explanation": "The moral of \"The Philosopher among the Tombs\" is: “True nobility lies in the virtue of the mind, not in title or birth.” — The moral of this fable is that true excellence is found in the virtue of the soul and the cultivation of the mind, not in social status or ancestry."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Philosopher among the Tombs\"?",
       "choices": [
         "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
       "answerIndex": 1,
       "explanation": "In this fable, a wise philosopher is seen meditating in a graveyard, comparing the skeletal remains of two men who occupied opposite ends of the social hierarchy: a powerful duke… As a student of the Classical Liberal Arts, you can apply this philosopher's wisdom to stay humble a"

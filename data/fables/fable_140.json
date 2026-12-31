@@ -3,7 +3,7 @@
   "number": 140,
   "title": "The Horse and the Laden Ass",
   "theme": "Unity & Friendship",
-  "shortMoral": "Take to heart charity, solidarity, and the grave consequences of pride and selfishness.",
+  "shortMoral": "Refusing to share a neighbor's burden can leave you carrying the whole load alone.",
   "summary": "This fable recounts the journey of two animals belonging to the same master: a well-fed, indolent Horse and a heavily-laden Ass.",
   "audioFile": "fable_140.mp3",
   "imageFile": "fable_140.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Horse and the Laden Ass\"?",
       "choices": [
-        "Look before you leap.",
-        "Take to heart charity, solidarity, and the grave consequences of pride and selfishness.",
-        "Beware the dangers of self-deception, vanity, and subjective bias."
+        "Refusing to share a neighbor's burden can leave you carrying the whole load alone.",
+        "Making a loud noise does not make you fierce to those who know who you are.",
+        "Betrayal by a trusted guardian is far worse than an attack by an open foe."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Horse and the Laden Ass\" is: “Take to heart charity, solidarity, and the grave consequences of pride and selfishness.” — The moral of \"The Horse and the Laden Ass\" resounds with timeless truths about charity, solidarity, and the grave consequences of pride and selfishness."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Horse and the Laden Ass\" is: “Refusing to share a neighbor's burden can leave you carrying the whole load alone.” — The moral of \"The Horse and the Laden Ass\" resounds with timeless truths about charity, solidarity, and the grave consequences of pride and selfishness."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Horse and the Laden Ass\"?",
       "choices": [
-        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
         "Unity & Friendship — working together for the common good.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
       "answerIndex": 1,
       "explanation": "This fable recounts the journey of two animals belonging to the same master: a well-fed, indolent Horse and a heavily-laden Ass. In family life: In a family, a student (like the Horse) might be asked to help a younger sibling (the Ass) with their chores or homework, especially if"

@@ -3,7 +3,7 @@
   "number": 211,
   "title": "The Sea and the Rivers",
   "theme": "Self-Control",
-  "shortMoral": "Take to heart profound lessons on the virtues of prudence and temperance, and the dangers of their absence.",
+  "shortMoral": "Foolish wagers made in excess take sharp wit to untangle in the light of day.",
   "summary": "This fable recounts the tale of Xanthus, a philosopher who, in a state of intoxication, makes a reckless wager with one of his students.",
   "audioFile": "fable_211.mp3",
   "imageFile": "fable_211.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Sea and the Rivers\"?",
       "choices": [
-        "Practice for diligence, purposeful labor, and the continual refinement of one's abilities.",
-        "Take to heart profound lessons on the virtues of prudence and temperance, and the dangers of their absence.",
-        "Wisdom looks past outward show to what is genuinely good and useful."
+        "Do not judge by outward appearances.",
+        "When the powerful judge themselves, the weak are made the scapegoat.",
+        "Foolish wagers made in excess take sharp wit to untangle in the light of day."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Sea and the Rivers\" is: “Take to heart profound lessons on the virtues of prudence and temperance, and the dangers of their absence.” — This fable offers profound lessons on the virtues of prudence and temperance, and the dangers of their absence."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Sea and the Rivers\" is: “Foolish wagers made in excess take sharp wit to untangle in the light of day.” — This fable offers profound lessons on the virtues of prudence and temperance, and the dangers of their absence."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Sea and the Rivers\"?",
       "choices": [
         "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
       "answerIndex": 0,
       "explanation": "This fable recounts the tale of Xanthus, a philosopher who, in a state of intoxication, makes a reckless wager with one of his students. In family life: A teenager, eager to impress their parents or siblings, might make a grand promise like, \"I'll clean the entire house and do ev"

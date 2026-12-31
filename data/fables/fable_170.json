@@ -2,8 +2,8 @@
   "id": "fable_170",
   "number": 170,
   "title": "The Lion and the Elephant",
-  "theme": "Humility",
-  "shortMoral": "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
+  "theme": "Contentment",
+  "shortMoral": "Even the mighty have small weaknesses; knowing we share human frailty brings peace.",
   "summary": "This fable introduces us to a powerful Lion, the king of the beasts, who finds himself in a state of profound distress.",
   "audioFile": "fable_170.mp3",
   "imageFile": "fable_170.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Lion and the Elephant\"?",
       "choices": [
-        "Seek the condemnation of deceit, hypocrisy, and the grave harm they inflict.",
-        "Reflect on the virtue of prudence and the danger of ungrateful discontent.",
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth."
+        "Honor faithful service in old age instead of punishing the weakness earned in your care.",
+        "Even the mighty have small weaknesses; knowing we share human frailty brings peace.",
+        "What feels like an annoyance may be a grateful friend saving you from hidden danger."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Lion and the Elephant\" is: “Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.” — The core moral of \"The Lion and the Elephant\" is that even the strongest and most formidable among us possess vulnerabilities, and that recognizing this universal truth can lead to humility…"
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Lion and the Elephant\" is: “Even the mighty have small weaknesses; knowing we share human frailty brings peace.” — The core moral of \"The Lion and the Elephant\" is that even the strongest and most formidable among us possess vulnerabilities, and that recognizing this universal truth can lead to humility…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Lion and the Elephant\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
         "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
       "answerIndex": 2,
       "explanation": "This fable introduces us to a powerful Lion, the king of the beasts, who finds himself in a state of profound distress. In family life: A student might be very good at many things, like sports or academics, but feels deeply ashamed or frustrated by a small imperfection, such as a"

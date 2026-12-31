@@ -3,7 +3,7 @@
   "number": 129,
   "title": "The Hart and the Vine",
   "theme": "Gratitude",
-  "shortMoral": "Thankfulness turns our eyes from what we lack to the blessings we hold.",
+  "shortMoral": "Never bite the hand—or strip the shelter—that protected you.",
   "summary": "This fable recounts the unfortunate demise of a Hart (a male deer) that was being fiercely hunted.",
   "audioFile": "fable_129.mp3",
   "imageFile": "fable_129.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Hart and the Vine\"?",
       "choices": [
-        "Reflect on the profound contemplation of mortality and the preparation for our inevitable end.",
-        "Thankfulness turns our eyes from what we lack to the blessings we hold.",
-        "Recognize virtues of diligence, prudence, and self-reliance."
+        "Much ado about nothing; loud promises often produce tiny results.",
+        "Our greatest troubles often come from the quarter we least expect.",
+        "Never bite the hand—or strip the shelter—that protected you."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Hart and the Vine\" is: “Thankfulness turns our eyes from what we lack to the blessings we hold.” — The moral of \"The Hart and the Vine\" is a profound lesson on the virtues of gratitude, justice, and prudence, and the dire consequences of their absence, particularly the vice of ingratitude."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Hart and the Vine\" is: “Never bite the hand—or strip the shelter—that protected you.” — The moral of \"The Hart and the Vine\" is a profound lesson on the virtues of gratitude, justice, and prudence, and the dire consequences of their absence, particularly the vice of ingratitude."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Hart and the Vine\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Unity & Friendship — working together for the common good.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts the unfortunate demise of a Hart (a male deer) that was being fiercely hunted. This fable provides timeless lessons that can be applied to various aspects of our lives, encouraging virtues like gratitude, justice, and prudence."
     }
   ]

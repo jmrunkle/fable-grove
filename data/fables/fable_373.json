@@ -2,8 +2,8 @@
   "id": "fable_373",
   "number": 373,
   "title": "Aesop and the Poultry",
-  "theme": "Truth & Honesty",
-  "shortMoral": "The moral of Aesop's observation is a timeless warning against hypocrisy and the vice of boastfulness.",
+  "theme": "Perseverance",
+  "shortMoral": "Many people crow loudly yet scratch very poorly when it is time to work.",
   "summary": "In this short fable, Aesop, while enslaved, is observed by his curious neighbors intently watching some poultry in an enclosure.",
   "audioFile": "fable_373.mp3",
   "imageFile": "fable_373.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Aesop and the Poultry\"?",
       "choices": [
-        "Reflect on themes of justice, prudence, and the dangers of unbridled generosity when faced with ill-will.",
-        "The moral of Aesop's observation is a timeless warning against hypocrisy and the vice of boastfulness.",
-        "Reflect on the virtues of humility and prudence, and the vices of presumption and ill-considered counsel."
+        "Partners bound together move smoothly only through mutual patience and give-and-take.",
+        "Polishing the outside cannot make up for stealing the nourishment within.",
+        "Many people crow loudly yet scratch very poorly when it is time to work."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"Aesop and the Poultry\" is: “The moral of Aesop's observation is a timeless warning against hypocrisy and the vice of boastfulness.” — The moral of Aesop's observation is a timeless warning against hypocrisy and the vice of boastfulness, urging us towards genuine diligence and truthfulness in our words and deeds."
+      "answerIndex": 2,
+      "explanation": "The moral of \"Aesop and the Poultry\" is: “Many people crow loudly yet scratch very poorly when it is time to work.” — The moral of Aesop's observation is a timeless warning against hypocrisy and the vice of boastfulness, urging us towards genuine diligence and truthfulness in our words and deeds."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Aesop and the Poultry\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "In this short fable, Aesop, while enslaved, is observed by his curious neighbors intently watching some poultry in an enclosure.."
     }
   ]

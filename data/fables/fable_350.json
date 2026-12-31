@@ -3,7 +3,7 @@
   "number": 350,
   "title": "The Conceited Owl",
   "theme": "Humility",
-  "shortMoral": "Beware of pride, vanity, and a lack of self-knowledge, advocating instead for humility and prudence.",
+  "shortMoral": "Vanity makes us blind to our own plainness until the world laughs us back to reality.",
   "summary": "This fable introduces a young Owl who, upon seeing his reflection in a crystal fountain, becomes deeply enamored with his own perceived beauty.",
   "audioFile": "fable_350.mp3",
   "imageFile": "fable_350.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Conceited Owl\"?",
       "choices": [
-        "Beware of pride, vanity, and a lack of self-knowledge, advocating instead for humility and prudence.",
-        "Wisdom looks past outward show to what is genuinely good and useful.",
-        "Take heed of integrity, vigilance, and the steadfast adherence to duty, even in the face of temptation."
+        "When the powerful judge themselves, the weak are made the scapegoat.",
+        "Vanity makes us blind to our own plainness until the world laughs us back to reality.",
+        "Stop grumbling over what you lack when others endure far heavier limits."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Conceited Owl\" is: “Beware of pride, vanity, and a lack of self-knowledge, advocating instead for humility and prudence.” — The core moral of \"The Conceited Owl\" warns against the dangers of pride, vanity, and a lack of self-knowledge, advocating instead for humility and prudence."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Conceited Owl\" is: “Vanity makes us blind to our own plainness until the world laughs us back to reality.” — The core moral of \"The Conceited Owl\" warns against the dangers of pride, vanity, and a lack of self-knowledge, advocating instead for humility and prudence."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Conceited Owl\"?",
       "choices": [
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable introduces a young Owl who, upon seeing his reflection in a crystal fountain, becomes deeply enamored with his own perceived beauty.."
     }
   ]

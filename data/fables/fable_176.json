@@ -2,8 +2,8 @@
   "id": "fable_176",
   "number": 176,
   "title": "The Cats and the Mice",
-  "theme": "Discernment",
-  "shortMoral": "Beware of superficial solutions, misplaced priorities, and imprudent planning that can, ironically, exacerbate existing problems.",
+  "theme": "Humility",
+  "shortMoral": "Vain badges of rank can become a fatal hindrance in danger.",
   "summary": "This fable recounts a long and brutal war between the Cats and the Mice, in which the Mice consistently suffer defeat.",
   "audioFile": "fable_176.mp3",
   "imageFile": "fable_176.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Cats and the Mice\"?",
       "choices": [
-        "Reflect on the dangers of pride and the necessity of prudence, discernment, and humility.",
-        "Beware of superficial solutions, misplaced priorities, and imprudent planning that can, ironically, exacerbate existing problems.",
-        "Recognize immense value and delicate nature of a good name, emphasizing the profound and often irreversible damage caused by its loss."
+        "Vain badges of rank can become a fatal hindrance in danger.",
+        "Sending an innocent neighbor into a trap for your own gain is the lowest treachery.",
+        "Only a guilty conscience bristles at a general call to do better."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Cats and the Mice\" is: “Beware of superficial solutions, misplaced priorities, and imprudent planning that can, ironically, exacerbate existing problems.” — The primary moral of \"The Cats and the Mice\" warns against the dangers of superficial solutions, misplaced priorities, and imprudent planning that can, ironically, exacerbate existing problems."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Cats and the Mice\" is: “Vain badges of rank can become a fatal hindrance in danger.” — The primary moral of \"The Cats and the Mice\" warns against the dangers of superficial solutions, misplaced priorities, and imprudent planning that can, ironically, exacerbate existing problems."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Cats and the Mice\"?",
       "choices": [
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Unity & Friendship — working together for the common good."
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable recounts a long and brutal war between the Cats and the Mice, in which the Mice consistently suffer defeat. In family life: A teenager wants to improve their academic performance, but instead of dedicating more time to studying or asking for help, they spend hours…"
     }
   ]

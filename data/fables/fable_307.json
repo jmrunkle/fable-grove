@@ -2,8 +2,8 @@
   "id": "fable_307",
   "number": 307,
   "title": "The Chameleon",
-  "theme": "Prudence",
-  "shortMoral": "Reflect on the virtues of intellectual humility, prudence, and charity, and the avoidance of rash judgment and pride.",
+  "theme": "Humility",
+  "shortMoral": "Be humble in debate, for two honest witnesses can see different sides of the same truth.",
   "summary": "This fable introduces two travelers who become embroiled in a heated argument over the color of a chameleon they each claim to have seen.",
   "audioFile": "fable_307.mp3",
   "imageFile": "fable_307.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Chameleon\"?",
       "choices": [
-        "Recognize virtues of prudence, humility, and the respect for the labor and property of others.",
-        "Reflect on the virtues of intellectual humility, prudence, and charity, and the avoidance of rash judgment and pride.",
-        "Recognize preeminence of true human connection and spiritual wealth over material possessions and superficial judgments."
+        "Putting your trust in hollow idols brings only frustration.",
+        "Be humble in debate, for two honest witnesses can see different sides of the same truth.",
+        "Beware of fair-weather friends who vanish when hard seasons come."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Chameleon\" is: “Reflect on the virtues of intellectual humility, prudence, and charity, and the avoidance of rash judgment and pride.” — The core moral of \"The Chameleon\" lies in the virtues of intellectual humility, prudence, and charity, and the avoidance of rash judgment and pride."
+      "explanation": "The moral of \"The Chameleon\" is: “Be humble in debate, for two honest witnesses can see different sides of the same truth.” — The core moral of \"The Chameleon\" lies in the virtues of intellectual humility, prudence, and charity, and the avoidance of rash judgment and pride."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Chameleon\"?",
       "choices": [
-        "Humility — knowing our true measure and resisting pride or vanity.",
         "Prudence — thinking ahead and weighing consequences before acting.",
-        "Unity & Friendship — working together for the common good."
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable introduces two travelers who become embroiled in a heated argument over the color of a chameleon they each claim to have seen. In family life: A student might apply this fable when there's a dispute with a sibling or parent about a household chore or a shared item."
     }
   ]

@@ -3,7 +3,7 @@
   "number": 113,
   "title": "The Lion and the Frog",
   "theme": "Self-Control",
-  "shortMoral": "Beware the dangers of unchecked fear, disproportionate anger.",
+  "shortMoral": "Do not let sudden fear or wounded pride turn into cruelty toward the small.",
   "summary": "This fable introduces a powerful Lion, the undisputed king of the beasts, who is startled by an unusual and frightening hollow sound.",
   "audioFile": "fable_113.mp3",
   "imageFile": "fable_113.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Lion and the Frog\"?",
       "choices": [
-        "Reflect on the virtues of diligence, prudence, and responsibility, while cautioning against the vice of sloth, often termed acedia.",
-        "Beware the dangers of unchecked fear, disproportionate anger.",
-        "Beware of undue familiarity, particularly when it leads to a loss of proper reverence, prudent caution."
+        "Do not throw away quiet safety chasing an untested freedom you cannot survive.",
+        "Do not let sudden fear or wounded pride turn into cruelty toward the small.",
+        "Sometimes it is wiser to bear a familiar trouble than invite a hungrier swarm."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Lion and the Frog\" is: “Beware the dangers of unchecked fear, disproportionate anger.” — The tale of the Lion and the Frog illuminates the dangers of unchecked fear, disproportionate anger, and the vice of pride that often leads to cruelty towards the seemingly weak."
+      "explanation": "The moral of \"The Lion and the Frog\" is: “Do not let sudden fear or wounded pride turn into cruelty toward the small.” — The tale of the Lion and the Frog illuminates the dangers of unchecked fear, disproportionate anger, and the vice of pride that often leads to cruelty towards the seemingly weak."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Lion and the Frog\"?",
       "choices": [
+        "Perseverance — steady, faithful effort even when progress feels slow.",
         "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable introduces a powerful Lion, the undisputed king of the beasts, who is startled by an unusual and frightening hollow sound. In in family life: Imagine a student who hears their younger sibling making a loud, unusual noise from another room."
     }
   ]

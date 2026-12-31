@@ -3,7 +3,7 @@
   "number": 59,
   "title": "The Bull and the Goat",
   "theme": "Self-Control",
-  "shortMoral": "Recognize cardinal virtue of prudence, especially in discerning and prioritizing dangers.",
+  "shortMoral": "Ignore petty insults when a far greater danger demands your focus.",
   "summary": "This fable recounts the tale of a powerful Bull who finds himself in mortal peril, pursued by a ferocious Lion.",
   "audioFile": "fable_059.mp3",
   "imageFile": "fable_059.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Bull and the Goat\"?",
       "choices": [
-        "Seek the profound virtue of sacrificial love, particularly parental duty, and the deep joy found in self-giving.",
-        "Recognize virtue of prudence and the superior value of quality, diligent care over hasty quantity.",
-        "Recognize cardinal virtue of prudence, especially in discerning and prioritizing dangers."
+        "Boasting of your birth means nothing where true worth is tested.",
+        "Vain badges of rank can become a fatal hindrance in danger.",
+        "Ignore petty insults when a far greater danger demands your focus."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Bull and the Goat\" is: “Recognize cardinal virtue of prudence, especially in discerning and prioritizing dangers.” — The core moral of \"The Bull and the Goat\" emphasizes the cardinal virtue of prudence, especially in discerning and prioritizing dangers, coupled with the necessity of patience and temperance in…"
+      "explanation": "The moral of \"The Bull and the Goat\" is: “Ignore petty insults when a far greater danger demands your focus.” — The core moral of \"The Bull and the Goat\" emphasizes the cardinal virtue of prudence, especially in discerning and prioritizing dangers, coupled with the necessity of patience and temperance in…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Bull and the Goat\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason."
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable recounts the tale of a powerful Bull who finds himself in mortal peril, pursued by a ferocious Lion. In family life: Imagine a family preparing for a major move to a new city (the \"Lion\" of significant upheaval)."
     }
   ]

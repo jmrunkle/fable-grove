@@ -2,8 +2,8 @@
   "id": "fable_039",
   "number": 39,
   "title": "The Lioness and the Fox",
-  "theme": "Perseverance",
-  "shortMoral": "Little by little, steady effort accomplishes what seems impossible.",
+  "theme": "Discernment",
+  "shortMoral": "Quality matters more than quantity.",
   "summary": "This fable recounts a conversation between a boastful Fox and a dignified Lioness.",
   "audioFile": "fable_039.mp3",
   "imageFile": "fable_039.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Lioness and the Fox\"?",
       "choices": [
-        "Reflect on the tension between individual necessity and the common good.",
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
-        "Little by little, steady effort accomplishes what seems impossible."
+        "Beware of calling in a mighty cure that does more damage than the small pest.",
+        "Quality matters more than quantity.",
+        "True excellence leaves a sweet fragrance long after its prime has passed."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Lioness and the Fox\" is: “Little by little, steady effort accomplishes what seems impossible.” — The moral of \"The Lioness and the Fox\" lies in recognizing and valuing inherent quality and worth above mere numerical abundance or superficial appearance."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Lioness and the Fox\" is: “Quality matters more than quantity.” — The moral of \"The Lioness and the Fox\" lies in recognizing and valuing inherent quality and worth above mere numerical abundance or superficial appearance."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Lioness and the Fox\"?",
       "choices": [
-        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
         "Unity & Friendship — working together for the common good.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts a conversation between a boastful Fox and a dignified Lioness. In family life: In a family setting, this fable reminds us to prioritize quality time and relationships over mere quantity."
     }
   ]

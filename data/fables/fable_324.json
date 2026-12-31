@@ -2,8 +2,8 @@
   "id": "fable_324",
   "number": 324,
   "title": "The Elephant and the Assembly of Animals",
-  "theme": "Humility",
-  "shortMoral": "Resonates deeply with core principles of classical and Christian thought.",
+  "theme": "Truth & Honesty",
+  "shortMoral": "Only a guilty conscience bristles at a general call to do better.",
   "summary": "This fable recounts the tale of a wise Elephant, who, observing numerous moral failings and vices among the animal kingdom, convenes an assembly to address these issues.",
   "audioFile": "fable_324.mp3",
   "imageFile": "fable_324.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Elephant and the Assembly of Animals\"?",
       "choices": [
-        "Resonates deeply with core principles of classical and Christian thought.",
-        "Guard against ingratitude, impatience, and the folly of seeking change without prudence.",
-        "Dishonesty and flattery break trust; sincerity endures."
+        "Beware lest you lose the substance by grasping at the shadow.",
+        "Only a guilty conscience bristles at a general call to do better.",
+        "Self-help is the best help; if you want a job done well, do it yourself."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Elephant and the Assembly of Animals\" is: “Resonates deeply with core principles of classical and Christian thought.” — The moral of this fable resonates deeply with core principles of classical and Christian thought, highlighting the importance of humility, self-knowledge, and the reception of truth."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Elephant and the Assembly of Animals\" is: “Only a guilty conscience bristles at a general call to do better.” — The moral of this fable resonates deeply with core principles of classical and Christian thought, highlighting the importance of humility, self-knowledge, and the reception of truth."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Elephant and the Assembly of Animals\"?",
       "choices": [
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
         "Contentment — valuing real, present blessings over greed or illusion.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable recounts the tale of a wise Elephant, who, observing numerous moral failings and vices among the animal kingdom, convenes an assembly to address these issues. In family life: A student can apply this fable when a parent or guardian offers correction or guidance about t"
     }
   ]

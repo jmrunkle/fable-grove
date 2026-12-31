@@ -3,7 +3,7 @@
   "number": 372,
   "title": "The Sheep and the Bramble",
   "theme": "Prudence",
-  "shortMoral": "Beware of seeking immediate, ill-considered comfort or solutions, which can lead to unforeseen losses and entrapment.",
+  "shortMoral": "An easy shelter chosen without thought may take a steep toll when you try to leave.",
   "summary": "This fable tells the story of a Sheep caught in a severe storm, seeking immediate refuge.",
   "audioFile": "fable_372.mp3",
   "imageFile": "fable_372.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Sheep and the Bramble\"?",
       "choices": [
-        "Reflect on the virtue of prudence and the necessity of discernment to guard against deceit and cunning.",
-        "Dishonesty and flattery break trust; sincerity endures.",
-        "Beware of seeking immediate, ill-considered comfort or solutions, which can lead to unforeseen losses and entrapment."
+        "An easy shelter chosen without thought may take a steep toll when you try to leave.",
+        "In union there is strength.",
+        "Insatiable greed traps those who are never satisfied with enough."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Sheep and the Bramble\" is: “Beware of seeking immediate, ill-considered comfort or solutions, which can lead to unforeseen losses and entrapment.” — The core moral of \"The Sheep and the Bramble\" cautions against the dangers of seeking immediate, ill-considered comfort or solutions, which can lead to unforeseen losses and entrapment."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Sheep and the Bramble\" is: “An easy shelter chosen without thought may take a steep toll when you try to leave.” — The core moral of \"The Sheep and the Bramble\" cautions against the dangers of seeking immediate, ill-considered comfort or solutions, which can lead to unforeseen losses and entrapment."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Sheep and the Bramble\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "This fable tells the story of a Sheep caught in a severe storm, seeking immediate refuge. In family life: A student might be tempted to avoid a difficult conversation with a parent or sibling (the \"storm\") by withdrawing into their room and spending…"
     }
   ]

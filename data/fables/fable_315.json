@@ -3,7 +3,7 @@
   "number": 315,
   "title": "The Lion and the Council of Beasts",
   "theme": "Humility",
-  "shortMoral": "Reflect on the dangers of rash judgment, vainglory, and the inherent difficulties in achieving true justice when human sinfulness.",
+  "shortMoral": "We would keep quieter about others' faults if we had to list our own first.",
   "summary": "This fable presents a common dilemma in governance: how to fairly distribute burdens, specifically taxation.",
   "audioFile": "fable_315.mp3",
   "imageFile": "fable_315.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Lion and the Council of Beasts\"?",
       "choices": [
-        "Beware of deceitful counsel born of self-interest and envy, while affirming the virtue of truthfulness and prudent discernment.",
-        "Reflect on the dangers of rash judgment, vainglory, and the inherent difficulties in achieving true justice when human sinfulness.",
-        "Recognize concept of Divine Providence, gratitude, and the wisdom of trusting in a higher plan."
+        "Preying carelessly on another can turn the hunter into the victim.",
+        "We would keep quieter about others' faults if we had to list our own first.",
+        "Disguise and greed leave you rejected by both old friends and new."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Lion and the Council of Beasts\" is: “Reflect on the dangers of rash judgment, vainglory, and the inherent difficulties in achieving true justice when human sinfulness.” — The moral of \"The Lion and the Council of Beasts\" profoundly speaks to the dangers of rash judgment, vainglory, and the inherent difficulties in achieving true justice when human…"
+      "explanation": "The moral of \"The Lion and the Council of Beasts\" is: “We would keep quieter about others' faults if we had to list our own first.” — The moral of \"The Lion and the Council of Beasts\" profoundly speaks to the dangers of rash judgment, vainglory, and the inherent difficulties in achieving true justice when human…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Lion and the Council of Beasts\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
+        "Contentment — valuing real, present blessings over greed or illusion.",
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Unity & Friendship — working together for the common good."
       ],
       "answerIndex": 1,
       "explanation": "This fable presents a common dilemma in governance: how to fairly distribute burdens, specifically taxation.."

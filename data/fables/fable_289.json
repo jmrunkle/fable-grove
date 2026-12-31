@@ -3,7 +3,7 @@
   "number": 289,
   "title": "The Lion and the Snake",
   "theme": "Humility",
-  "shortMoral": "Beware the dangers of pride, contempt, and the unjust abuse of power, reminding us that humility and respect are crucial.",
+  "shortMoral": "Even the lowliest creature can strike back when trampled by arrogant pride.",
   "summary": "This fable recounts the tale of a powerful Lion, hungry and unsuccessful in his hunt.",
   "audioFile": "fable_289.mp3",
   "imageFile": "fable_289.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Lion and the Snake\"?",
       "choices": [
-        "The Tuna's final utterance reveals a profound moral failing: the sin of Schadenfreude, or a vengeful joy in another's suffering.",
-        "Beware the dangers of pride, contempt, and the unjust abuse of power, reminding us that humility and respect are crucial.",
-        "The enduring moral of centers on the profound value of diligent labor, wisdom."
+        "Please all, and you will please none.",
+        "Even the lowliest creature can strike back when trampled by arrogant pride.",
+        "When the powerful judge themselves, the weak are made the scapegoat."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Lion and the Snake\" is: “Beware the dangers of pride, contempt, and the unjust abuse of power, reminding us that humility and respect are crucial.” — The moral of \"The Lion and the Snake\" powerfully illustrates the dangers of pride, contempt, and the unjust abuse of power, reminding us that humility and respect are crucial, regardless of one's…"
+      "explanation": "The moral of \"The Lion and the Snake\" is: “Even the lowliest creature can strike back when trampled by arrogant pride.” — The moral of \"The Lion and the Snake\" powerfully illustrates the dangers of pride, contempt, and the unjust abuse of power, reminding us that humility and respect are crucial, regardless of one's…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Lion and the Snake\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Unity & Friendship — working together for the common good.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable recounts the tale of a powerful Lion, hungry and unsuccessful in his hunt. In family life: A student might apply this fable by reconsidering how they treat younger siblings or even pets."
     }
   ]

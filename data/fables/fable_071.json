@@ -2,8 +2,8 @@
   "id": "fable_071",
   "number": 71,
   "title": "The Tuna And The Dolphin",
-  "theme": "Prudence",
-  "shortMoral": "The Tuna's final utterance reveals a profound moral failing: the sin of Schadenfreude, or a vengeful joy in another's suffering.",
+  "theme": "Self-Control",
+  "shortMoral": "Taking pleasure in an enemy's ruin does not lighten your own disaster.",
   "summary": "This fable recounts the desperate flight of a Tuna from a pursuing Dolphin.",
   "audioFile": "fable_071.mp3",
   "imageFile": "fable_071.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Tuna And The Dolphin\"?",
       "choices": [
-        "The Tuna's final utterance reveals a profound moral failing: the sin of Schadenfreude, or a vengeful joy in another's suffering.",
-        "True strength protects what is right instead of twisting excuses for gain.",
-        "Recognize virtues of prudence, humility, and the respect for the labor and property of others."
+        "Actions speak louder than words.",
+        "Taking pleasure in an enemy's ruin does not lighten your own disaster.",
+        "You are judged by the company you keep."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Tuna And The Dolphin\" is: “The Tuna's final utterance reveals a profound moral failing: the sin of Schadenfreude, or a vengeful joy in another's suffering.” — The Tuna's final utterance reveals a profound moral failing: the sin of Schadenfreude, or a vengeful joy in another's suffering, even when one is suffering alongside them."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Tuna And The Dolphin\" is: “Taking pleasure in an enemy's ruin does not lighten your own disaster.” — The Tuna's final utterance reveals a profound moral failing: the sin of Schadenfreude, or a vengeful joy in another's suffering, even when one is suffering alongside them."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Tuna And The Dolphin\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts the desperate flight of a Tuna from a pursuing Dolphin. In family life: A student might apply this fable when experiencing sibling rivalry."
     }
   ]

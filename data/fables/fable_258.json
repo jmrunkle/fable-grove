@@ -3,7 +3,7 @@
   "number": 258,
   "title": "The Horse and the Groom",
   "theme": "Truth & Honesty",
-  "shortMoral": "Guard against hypocrisy, dishonesty, and the dereliction of duty.",
+  "shortMoral": "Polishing the outside cannot make up for stealing the nourishment within.",
   "summary": "This fable tells the story of a dishonest Groom who was entrusted with the care of a Horse.",
   "audioFile": "fable_258.mp3",
   "imageFile": "fable_258.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Horse and the Groom\"?",
       "choices": [
-        "Guard against hypocrisy, dishonesty, and the dereliction of duty.",
-        "Do not envy others’ gifts while ignoring your own unique blessings.",
-        "Champions the virtue of practical wisdom and the inherent value of utility."
+        "Misfortune tests the sincerity of friends.",
+        "Polishing the outside cannot make up for stealing the nourishment within.",
+        "Self-help is the best help; if you want a job done well, do it yourself."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Horse and the Groom\" is: “Guard against hypocrisy, dishonesty, and the dereliction of duty.” — The moral of \"The Horse and the Groom\" profoundly condemns hypocrisy, dishonesty, and the dereliction of duty, emphasizing that true well-being and virtue stem from substance, not mere appearance."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Horse and the Groom\" is: “Polishing the outside cannot make up for stealing the nourishment within.” — The moral of \"The Horse and the Groom\" profoundly condemns hypocrisy, dishonesty, and the dereliction of duty, emphasizing that true well-being and virtue stem from substance, not mere appearance."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Horse and the Groom\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
         "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable tells the story of a dishonest Groom who was entrusted with the care of a Horse. In family life: A student can apply this fable by ensuring they fulfill their responsibilities at home with genuine effort rather than merely appearing to do so."
     }
   ]

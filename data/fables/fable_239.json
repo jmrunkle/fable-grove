@@ -3,7 +3,7 @@
   "number": 239,
   "title": "The Maid and the Pail of Milk",
   "theme": "Prudence",
-  "shortMoral": "Practicing foresight and wise deliberation helps us avoid careless traps.",
+  "shortMoral": "Do not count your chickens before they are hatched.",
   "summary": "\"The Maid and the Pail of Milk\" tells the story of Dolly, a diligent milkmaid, who receives a pail of fresh milk as a reward.",
   "audioFile": "fable_239.mp3",
   "imageFile": "fable_239.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Maid and the Pail of Milk\"?",
       "choices": [
-        "Reflect on the tension between individual necessity and the common good.",
-        "Practicing foresight and wise deliberation helps us avoid careless traps.",
-        "Recognize interconnectedness of actions and consequences, particularly concerning justice, charity."
+        "Let well enough alone, lest a hasty change bring a worse master.",
+        "Do not count your chickens before they are hatched.",
+        "Do not throw away quiet safety chasing an untested freedom you cannot survive."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Maid and the Pail of Milk\" is: “Practicing foresight and wise deliberation helps us avoid careless traps.” — The core moral of \"The Maid and the Pail of Milk\" is a cautionary tale against presumption, particularly about future events, and the vital necessity of prudence in managing present realities."
+      "explanation": "The moral of \"The Maid and the Pail of Milk\" is: “Do not count your chickens before they are hatched.” — The core moral of \"The Maid and the Pail of Milk\" is a cautionary tale against presumption, particularly about future events, and the vital necessity of prudence in managing present realities."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Maid and the Pail of Milk\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Prudence — thinking ahead and weighing consequences before acting."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "\"The Maid and the Pail of Milk\" tells the story of Dolly, a diligent milkmaid, who receives a pail of fresh milk as a reward. In family life: A student might be tasked with cleaning their room before they can play video games."
     }
   ]

@@ -3,7 +3,7 @@
   "number": 178,
   "title": "The Ploughman and Fortune",
   "theme": "Gratitude",
-  "shortMoral": "Thankfulness turns our eyes from what we lack to the blessings we hold.",
+  "shortMoral": "Remember to give thanks for good fortune as readily as you look for someone to blame in loss.",
   "summary": "This fable introduces a countryman diligently working his land with a plough.",
   "audioFile": "fable_178.mp3",
   "imageFile": "fable_178.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Ploughman and Fortune\"?",
       "choices": [
-        "False alarms destroy trust when real danger finally arrives.",
-        "Thankfulness turns our eyes from what we lack to the blessings we hold.",
-        "Reflect on the dangers of self-deception, the betrayal of vows."
+        "Appearances are deceptive; hidden wickedness is exposed in the end.",
+        "Remember to give thanks for good fortune as readily as you look for someone to blame in loss.",
+        "Even the lowliest creature can strike back when trampled by arrogant pride."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Ploughman and Fortune\" is: “Thankfulness turns our eyes from what we lack to the blessings we hold.” — The core moral of \"The Ploughman and Fortune\" is a critique of human ingratitude and our often-hypocritical response to prosperity versus adversity."
+      "explanation": "The moral of \"The Ploughman and Fortune\" is: “Remember to give thanks for good fortune as readily as you look for someone to blame in loss.” — The core moral of \"The Ploughman and Fortune\" is a critique of human ingratitude and our often-hypocritical response to prosperity versus adversity."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Ploughman and Fortune\"?",
       "choices": [
         "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Unity & Friendship — working together for the common good.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Perseverance — steady, faithful effort even when progress feels slow."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable introduces a countryman diligently working his land with a plough. In in family life: A student might receive a new gadget or an unexpected gift from their parents."
     }
   ]

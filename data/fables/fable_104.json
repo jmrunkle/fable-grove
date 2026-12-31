@@ -3,7 +3,7 @@
   "number": 104,
   "title": "The Mole and her Dam",
   "theme": "Humility",
-  "shortMoral": "Reflect on the virtues of humility and truthfulness, while warning against the vice of pride and vainglory.",
+  "shortMoral": "Pretending to talents you do not possess only exposes what you lack.",
   "summary": "This fable introduces a young Mole who, despite her species' natural limitations, claims to experience vivid sensory phenomena.",
   "audioFile": "fable_104.mp3",
   "imageFile": "fable_104.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Mole and her Dam\"?",
       "choices": [
-        "Reflect on the inescapable nature of divine providence and the perils of attempting to circumvent it through human fear or rashness.",
-        "Reflect on the perils of disordered affection, partiality, and imprudence.",
-        "Reflect on the virtues of humility and truthfulness, while warning against the vice of pride and vainglory."
+        "He who has many friends has no true friend.",
+        "Clever wordplay does not hide guilt when two partners share a theft.",
+        "Pretending to talents you do not possess only exposes what you lack."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Mole and her Dam\" is: “Reflect on the virtues of humility and truthfulness, while warning against the vice of pride and vainglory.” — The moral of \"The Mole and her Dam\" primarily speaks to the virtues of humility and truthfulness, while warning against the vice of pride and vainglory."
+      "explanation": "The moral of \"The Mole and her Dam\" is: “Pretending to talents you do not possess only exposes what you lack.” — The moral of \"The Mole and her Dam\" primarily speaks to the virtues of humility and truthfulness, while warning against the vice of pride and vainglory."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Mole and her Dam\"?",

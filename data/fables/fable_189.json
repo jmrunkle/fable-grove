@@ -3,7 +3,7 @@
   "number": 189,
   "title": "The Gardener and his Dog",
   "theme": "Gratitude",
-  "shortMoral": "Impresses upon us the vice of ingratitude and the folly of striking out at those who offer help.",
+  "shortMoral": "Biting the hand that pulls you from danger drives away your only rescue.",
   "summary": "This fable tells the story of a Gardener's Dog, who, while playing carelessly near a well, falls in.",
   "audioFile": "fable_189.mp3",
   "imageFile": "fable_189.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Gardener and his Dog\"?",
       "choices": [
-        "Beware the dangers of pride, contention, and a lack of foresight, urging a consideration for the common good over selfish ambition.",
-        "Impresses upon us the vice of ingratitude and the folly of striking out at those who offer help.",
-        "Remember the importance of cultivating one's unique talents and making genuine, original contributions."
+        "Biting the hand that pulls you from danger drives away your only rescue.",
+        "Vanity makes us easy prey for anyone who praises our voice to steal our prize.",
+        "Traitors who offer to betray their own friends earn contempt even from their enemies."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Gardener and his Dog\" is: “Impresses upon us the vice of ingratitude and the folly of striking out at those who offer help.” — The moral of \"The Gardener and his Dog\" deeply impresses upon us the vice of ingratitude and the folly of striking out at those who offer help."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Gardener and his Dog\" is: “Biting the hand that pulls you from danger drives away your only rescue.” — The moral of \"The Gardener and his Dog\" deeply impresses upon us the vice of ingratitude and the folly of striking out at those who offer help."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Gardener and his Dog\"?",
       "choices": [
+        "Perseverance — steady, faithful effort even when progress feels slow.",
         "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable tells the story of a Gardener's Dog, who, while playing carelessly near a well, falls in. In family life: A student might, in a moment of frustration or perceived injustice, lash out at a parent or guardian who is trying to help them, perhaps with…"
     }
   ]

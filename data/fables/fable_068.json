@@ -3,7 +3,7 @@
   "number": 68,
   "title": "The River Fish and the Sea Fish",
   "theme": "Humility",
-  "shortMoral": "Reflect on the vices of pride and vainglory, contrasting them with the virtue of humility and an understanding of true worth.",
+  "shortMoral": "Boasting of your birth means nothing where true worth is tested.",
   "summary": "This fable introduces us to a large, boastful Pike, a freshwater fish, who is unexpectedly swept out into the vast sea.",
   "audioFile": "fable_068.mp3",
   "imageFile": "fable_068.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The River Fish and the Sea Fish\"?",
       "choices": [
-        "Remember the importance of prudence, temperance, and the wise stewardship of one's resources.",
-        "Dishonesty and flattery break trust; sincerity endures.",
-        "Reflect on the vices of pride and vainglory, contrasting them with the virtue of humility and an understanding of true worth."
+        "Boasting of your birth means nothing where true worth is tested.",
+        "Sweet flattery from someone you have annoyed is often bait for a trap.",
+        "Gentle patience and skill can master strength that brute force would break."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The River Fish and the Sea Fish\" is: “Reflect on the vices of pride and vainglory, contrasting them with the virtue of humility and an understanding of true worth.” — The core moral of \"The River Fish and the Sea Fish\" centers on the vices of pride and vainglory, contrasting them with the virtue of humility and an understanding of true worth."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The River Fish and the Sea Fish\" is: “Boasting of your birth means nothing where true worth is tested.” — The core moral of \"The River Fish and the Sea Fish\" centers on the vices of pride and vainglory, contrasting them with the virtue of humility and an understanding of true worth."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The River Fish and the Sea Fish\"?",
       "choices": [
-        "Contentment — valuing real, present blessings over greed or illusion.",
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable introduces us to a large, boastful Pike, a freshwater fish, who is unexpectedly swept out into the vast sea. In family life: A student might apply this fable by reconsidering how they compare themselves to siblings or cousins."
     }
   ]

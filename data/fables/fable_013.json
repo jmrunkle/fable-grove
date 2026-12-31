@@ -3,7 +3,7 @@
   "number": 13,
   "title": "The Hawk and the Nightingale",
   "theme": "Prudence",
-  "shortMoral": "Do not trade a certain good in hand for an uncertain promise.",
+  "shortMoral": "A bird in the hand is worth two in the bush.",
   "summary": "This fable recounts the encounter between a hungry Hawk and a Nightingale he has captured.",
   "audioFile": "fable_013.mp3",
   "imageFile": "fable_013.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Hawk and the Nightingale\"?",
       "choices": [
-        "Points to the necessity of temperance and the dangers of avarice.",
-        "Do not trade a certain good in hand for an uncertain promise.",
-        "Beware of the vice of gluttony and unrestrained desire, illustrating how such excesses inevitably lead to self-destruction."
+        "A bird in the hand is worth two in the bush.",
+        "We easily see our neighbors' faults while remaining blind to our own.",
+        "There are always two sides to a story, depending on who tells it."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Hawk and the Nightingale\" is: “Do not trade a certain good in hand for an uncertain promise.” — The central moral of \"The Hawk and the Nightingale\" is the practical wisdom of valuing a present, certain good over a future, uncertain, or less essential one."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Hawk and the Nightingale\" is: “A bird in the hand is worth two in the bush.” — The central moral of \"The Hawk and the Nightingale\" is the practical wisdom of valuing a present, certain good over a future, uncertain, or less essential one."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Hawk and the Nightingale\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Prudence — thinking ahead and weighing consequences before acting."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts the encounter between a hungry Hawk and a Nightingale he has captured. In in family life: A student might apply this fable by prioritizing family responsibilities and needs over personal desires or fleeting pleasures."
     }
   ]

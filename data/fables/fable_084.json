@@ -2,8 +2,8 @@
   "id": "fable_084",
   "number": 84,
   "title": "The Dove And The Ant",
-  "theme": "Justice",
-  "shortMoral": "Recognize virtues of charity, gratitude, and mutual assistance, resonating deeply with Christian and classical teachings.",
+  "theme": "Gratitude",
+  "shortMoral": "One good turn deserves another.",
   "summary": "This fable introduces us to an Ant who, while attempting to drink from a river, accidentally falls in and is swept away by the current.",
   "audioFile": "fable_084.mp3",
   "imageFile": "fable_084.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Dove And The Ant\"?",
       "choices": [
-        "Diligence and patience succeed where overconfidence or laziness fail.",
-        "Recognize virtues of charity, gratitude, and mutual assistance, resonating deeply with Christian and classical teachings.",
-        "Recognize virtues of prudence and justice, or rather, the dire consequences when they are absent."
+        "Example is the best teacher; practice what you preach.",
+        "One good turn deserves another.",
+        "Industry is itself a treasure."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Dove And The Ant\" is: “Recognize virtues of charity, gratitude, and mutual assistance, resonating deeply with Christian and classical teachings.” — The moral of \"The Dove and the Ant\" profoundly emphasizes the virtues of charity, gratitude, and mutual assistance, resonating deeply with Christian and classical teachings."
+      "explanation": "The moral of \"The Dove And The Ant\" is: “One good turn deserves another.” — The moral of \"The Dove and the Ant\" profoundly emphasizes the virtues of charity, gratitude, and mutual assistance, resonating deeply with Christian and classical teachings."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Dove And The Ant\"?",
       "choices": [
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Unity & Friendship — working together for the common good.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable introduces us to an Ant who, while attempting to drink from a river, accidentally falls in and is swept away by the current. In in family life: A student can apply this fable by actively looking for opportunities to help family members, remembering past kindnesses."
     }
   ]

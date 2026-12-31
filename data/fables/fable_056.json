@@ -3,7 +3,7 @@
   "number": 56,
   "title": "Fortune and the Boy",
   "theme": "Prudence",
-  "shortMoral": "Unequivocally points to the paramount importance of prudence and personal responsibility.",
+  "shortMoral": "We often blame luck for troubles caused by our own carelessness.",
   "summary": "This fable recounts the tale of a young boy who, weary from his play, falls into a deep slumber perilously close to the precipice of a deep well.",
   "audioFile": "fable_056.mp3",
   "imageFile": "fable_056.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Fortune and the Boy\"?",
       "choices": [
-        "Challenges our natural human desire for justice, particularly regarding the distribution of earthly goods.",
-        "A small, safe blessing is better than dangerous wealth.",
-        "Unequivocally points to the paramount importance of prudence and personal responsibility."
+        "Remember to give thanks for good fortune as readily as you look for someone to blame in loss.",
+        "Good humor laughs off a small embarrassment and disarms mockery.",
+        "We often blame luck for troubles caused by our own carelessness."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"Fortune and the Boy\" is: “Unequivocally points to the paramount importance of prudence and personal responsibility.” — The moral of \"Fortune and the Boy\" unequivocally points to the paramount importance of prudence and personal responsibility, reminding us that our own carelessness often underlies the misfortunes we…"
+      "explanation": "The moral of \"Fortune and the Boy\" is: “We often blame luck for troubles caused by our own carelessness.” — The moral of \"Fortune and the Boy\" unequivocally points to the paramount importance of prudence and personal responsibility, reminding us that our own carelessness often underlies the misfortunes we…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Fortune and the Boy\"?",

@@ -3,7 +3,7 @@
   "number": 30,
   "title": "The Jackdaw and the Pigeons",
   "theme": "Truth & Honesty",
-  "shortMoral": "Guard against deceit, hypocrisy, and the dangers of abandoning one's true identity and community out of envy.",
+  "shortMoral": "Disguise and greed leave you rejected by both old friends and new.",
   "summary": "This fable tells the story of a Jackdaw who, observing the prosperous and harmonious life of some Pigeons in a dovecote, grew envious and desired to join them.",
   "audioFile": "fable_030.mp3",
   "imageFile": "fable_030.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Jackdaw and the Pigeons\"?",
       "choices": [
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
-        "Wisdom looks past outward show to what is genuinely good and useful.",
-        "Guard against deceit, hypocrisy, and the dangers of abandoning one's true identity and community out of envy."
+        "Yield to every conflicting demand, and you will be left with nothing.",
+        "Outward ornaments cannot supply the inner virtue that makes a person truly worthy.",
+        "Disguise and greed leave you rejected by both old friends and new."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Jackdaw and the Pigeons\" is: “Guard against deceit, hypocrisy, and the dangers of abandoning one's true identity and community out of envy.” — The fable of \"The Jackdaw and the Pigeons\" serves as a profound warning against deceit, hypocrisy, and the dangers of abandoning one's true identity and community out of envy."
+      "explanation": "The moral of \"The Jackdaw and the Pigeons\" is: “Disguise and greed leave you rejected by both old friends and new.” — The fable of \"The Jackdaw and the Pigeons\" serves as a profound warning against deceit, hypocrisy, and the dangers of abandoning one's true identity and community out of envy."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Jackdaw and the Pigeons\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Unity & Friendship — working together for the common good.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable tells the story of a Jackdaw who, observing the prosperous and harmonious life of some Pigeons in a dovecote, grew envious and desired to join them. In family life: A student might be tempted to pretend to be from a wealthier or \"cooler\" family when speaking with frien"
     }
   ]

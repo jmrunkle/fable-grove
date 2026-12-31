@@ -3,7 +3,7 @@
   "number": 301,
   "title": "The Proud Lady and the Caterpillar",
   "theme": "Humility",
-  "shortMoral": "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
+  "shortMoral": "Pride in fine dress is hollow when it scorns the humble hands that made it.",
   "summary": "In this fable, the encounter between Celia and the Caterpillar serves as a sharp critique of vanity and hypocrisy.",
   "audioFile": "fable_301.mp3",
   "imageFile": "fable_301.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Proud Lady and the Caterpillar\"?",
       "choices": [
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
-        "Recognize destructive and self-defeating nature of envy, especially when directed at genuine beauty, virtue, or excellence.",
-        "Recognize destructive power of envy, revealing it to be a vice often more pernicious than covetousness itself."
+        "Those who are mistreated see little reason to fight for the master who oppresses them.",
+        "Pride in fine dress is hollow when it scorns the humble hands that made it.",
+        "We are often frightened more by the echo of our own fears than by any real enemy."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Proud Lady and the Caterpillar\" is: “Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.” — The moral of this fable is that pride based on outward appearance is empty, especially when that beauty is borrowed from the very creatures we despise."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Proud Lady and the Caterpillar\" is: “Pride in fine dress is hollow when it scorns the humble hands that made it.” — The moral of this fable is that pride based on outward appearance is empty, especially when that beauty is borrowed from the very creatures we despise."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Proud Lady and the Caterpillar\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
         "Humility — knowing our true measure and resisting pride or vanity."
       ],
       "answerIndex": 2,

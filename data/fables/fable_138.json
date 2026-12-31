@@ -3,7 +3,7 @@
   "number": 138,
   "title": "The Sick Stag",
   "theme": "Prudence",
-  "shortMoral": "Remember the importance of prudence, temperance, and the wise stewardship of one's resources.",
+  "shortMoral": "Too many thoughtless visitors can drain away all you saved for hard days.",
   "summary": "This fable recounts the unfortunate end of an aging Stag whose body had grown stiff with time.",
   "audioFile": "fable_138.mp3",
   "imageFile": "fable_138.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Sick Stag\"?",
       "choices": [
-        "Remember the importance of prudence, temperance, and the wise stewardship of one's resources.",
-        "Reflect on the often-bitter irony of contributing, even unknowingly, to one's own downfall or the means of one's suffering.",
-        "Recognize destructive and self-defeating nature of envy, especially when directed at genuine beauty, virtue, or excellence."
+        "Do not judge by outward appearances.",
+        "Too many thoughtless visitors can drain away all you saved for hard days.",
+        "People often tune out plain truth yet lean in eagerly for a good story."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Sick Stag\" is: “Remember the importance of prudence, temperance, and the wise stewardship of one's resources.” — The moral of \"The Sick Stag\" primarily highlights the critical importance of prudence, temperance, and the wise stewardship of one's resources, especially when facing vulnerability, and cautions…"
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Sick Stag\" is: “Too many thoughtless visitors can drain away all you saved for hard days.” — The moral of \"The Sick Stag\" primarily highlights the critical importance of prudence, temperance, and the wise stewardship of one's resources, especially when facing vulnerability, and cautions…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Sick Stag\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
         "Prudence — thinking ahead and weighing consequences before acting."
       ],
       "answerIndex": 2,

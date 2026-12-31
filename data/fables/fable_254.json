@@ -3,7 +3,7 @@
   "number": 254,
   "title": "The Old Man, His Son, and the Ass",
   "theme": "Discernment",
-  "shortMoral": "Wisdom looks past outward show to what is genuinely good and useful.",
+  "shortMoral": "Please all, and you will please none.",
   "summary": "This fable recounts the journey of an Old Man and his young Son, who are taking their Ass to market to sell it.",
   "audioFile": "fable_254.mp3",
   "imageFile": "fable_254.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Old Man, His Son, and the Ass\"?",
       "choices": [
-        "Recognize virtues of humility and self-knowledge, contrasting them with the vices of pride and vanity.",
-        "Guard against pride and extols the virtues of prudence and humility, especially when one lacks the power to back up arrogant claims.",
-        "Wisdom looks past outward show to what is genuinely good and useful."
+        "Stay safely out of reach when a sly foe comes bearing sweet compliments.",
+        "Please all, and you will please none.",
+        "Those who work hard to make something sweet have every right to defend it."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Old Man, His Son, and the Ass\" is: “Wisdom looks past outward show to what is genuinely good and useful.” — The core moral of \"The Old Man, His Son, and the Ass\" is that one who attempts to please everyone will ultimately please no one, and in doing so, will lose his own judgment, purpose, and resources."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Old Man, His Son, and the Ass\" is: “Please all, and you will please none.” — The core moral of \"The Old Man, His Son, and the Ass\" is that one who attempts to please everyone will ultimately please no one, and in doing so, will lose his own judgment, purpose, and resources."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Old Man, His Son, and the Ass\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
         "Discernment — judging true worth instead of being fooled by appearances."
       ],
       "answerIndex": 2,

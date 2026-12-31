@@ -2,8 +2,8 @@
   "id": "fable_293",
   "number": 293,
   "title": "The Owls, the Bats, and the Sun",
-  "theme": "Gratitude",
-  "shortMoral": "Thankfulness turns our eyes from what we lack to the blessings we hold.",
+  "theme": "Self-Control",
+  "shortMoral": "The best answer to envious critics is simply to keep shining.",
   "summary": "This fable recounts the gathering of owls, bats, and other nocturnal birds in a shaded spot, where they engage in the unseemly practice of slandering their neighbors.",
   "audioFile": "fable_293.mp3",
   "imageFile": "fable_293.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Owls, the Bats, and the Sun\"?",
       "choices": [
-        "Beware of the vice of gluttony and unrestrained desire, illustrating how such excesses inevitably lead to self-destruction.",
-        "Thankfulness turns our eyes from what we lack to the blessings we hold.",
-        "Guard against the vices of cowardice, bullying, and injustice, particularly when directed at the vulnerable."
+        "The best answer to envious critics is simply to keep shining.",
+        "When the powerful quarrel, the weak and innocent suffer most.",
+        "Telling tall tales to look important will sink you when the facts come out."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Owls, the Bats, and the Sun\" is: “Thankfulness turns our eyes from what we lack to the blessings we hold.” — The core moral of \"The Owls, the Bats, and the Sun\" is found in the futility and danger of speaking ill of those who are good and powerful, particularly when one benefits from their benevolence."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Owls, the Bats, and the Sun\" is: “The best answer to envious critics is simply to keep shining.” — The core moral of \"The Owls, the Bats, and the Sun\" is found in the futility and danger of speaking ill of those who are good and powerful, particularly when one benefits from their benevolence."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Owls, the Bats, and the Sun\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
         "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable recounts the gathering of owls, bats, and other nocturnal birds in a shaded spot, where they engage in the unseemly practice of slandering their neighbors. In in family life: A common application arises when children or teenagers complain about parental guidance, rules"
     }
   ]

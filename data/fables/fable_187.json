@@ -3,7 +3,7 @@
   "number": 187,
   "title": "The Horse and the Lion",
   "theme": "Discernment",
-  "shortMoral": "Seek the paramount importance of prudence, discernment.",
+  "shortMoral": "Meet a disguised enemy's scheme with watchful wits of your own.",
   "summary": "This fable recounts the tale of an aging Lion, whose formidable strength had waned with time, making it difficult for him to hunt prey by chase.",
   "audioFile": "fable_187.mp3",
   "imageFile": "fable_187.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Horse and the Lion\"?",
       "choices": [
-        "Reflect on the dangers of presumption, the importance of prudence.",
-        "Recognize essential virtues of mutual aid, solidarity, and charity.",
-        "Seek the paramount importance of prudence, discernment."
+        "Meet a disguised enemy's scheme with watchful wits of your own.",
+        "Making a loud noise does not make you fierce to those who know who you are.",
+        "It is easy to be brave from a safe distance."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Horse and the Lion\" is: “Seek the paramount importance of prudence, discernment.” — The core moral of \"The Horse and the Lion\" is the paramount importance of prudence, discernment, and healthy skepticism when encountering those who present themselves benignly but harbor malicious…"
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Horse and the Lion\" is: “Meet a disguised enemy's scheme with watchful wits of your own.” — The core moral of \"The Horse and the Lion\" is the paramount importance of prudence, discernment, and healthy skepticism when encountering those who present themselves benignly but harbor malicious…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Horse and the Lion\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
         "Discernment — judging true worth instead of being fooled by appearances.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
       "answerIndex": 1,
       "explanation": "This fable recounts the tale of an aging Lion, whose formidable strength had waned with time, making it difficult for him to hunt prey by chase. In family life: A student might encounter a situation where an older sibling or relative consistently offers \"help\" with school project"

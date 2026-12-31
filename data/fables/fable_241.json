@@ -2,8 +2,8 @@
   "id": "fable_241",
   "number": 241,
   "title": "Hercules and Pallas",
-  "theme": "Unity & Friendship",
-  "shortMoral": "Mutual loyalty and cooperation keep a community strong.",
+  "theme": "Self-Control",
+  "shortMoral": "Strife grows larger the more you strike it; leave it alone and it shrinks away.",
   "summary": "This fable introduces Hercules, a hero known for his immense strength and direct action, on a journey where he encounters a peculiar monster.",
   "audioFile": "fable_241.mp3",
   "imageFile": "fable_241.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Hercules and Pallas\"?",
       "choices": [
-        "Better a humble meal in peace than a feast lived in fear.",
-        "Mutual loyalty and cooperation keep a community strong.",
-        "Reflect on the virtues of humility and truthfulness, while warning against the vice of pride and vainglory."
+        "Strife grows larger the more you strike it; leave it alone and it shrinks away.",
+        "Listen to experienced counsel before snapping at a glittering lure.",
+        "Envy is so bitter it will gladly hurt itself just to bring worse harm on another."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"Hercules and Pallas\" is: “Mutual loyalty and cooperation keep a community strong.” — The core moral of \"Hercules and Pallas\" is that attempting to overcome strife, contention, or discord through direct, aggressive confrontation often only serves to escalate and magnify the problem."
+      "answerIndex": 0,
+      "explanation": "The moral of \"Hercules and Pallas\" is: “Strife grows larger the more you strike it; leave it alone and it shrinks away.” — The core moral of \"Hercules and Pallas\" is that attempting to overcome strife, contention, or discord through direct, aggressive confrontation often only serves to escalate and magnify the problem."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Hercules and Pallas\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable introduces Hercules, a hero known for his immense strength and direct action, on a journey where he encounters a peculiar monster. In family life: In family dynamics, small disagreements can often escalate into full-blown arguments if everyone insists on having the las"
     }
   ]

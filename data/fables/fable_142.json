@@ -3,7 +3,7 @@
   "number": 142,
   "title": "The Drunken Husband",
   "theme": "Self-Control",
-  "shortMoral": "Recognize stubborn persistence of vice, the overwhelming power of ingrained habit.",
+  "shortMoral": "A deeply rooted bad habit will not yield until the heart itself desires to change.",
   "summary": "This fable recounts the desperate attempt of a wife to cure her husband of his inveterate drunkenness.",
   "audioFile": "fable_142.mp3",
   "imageFile": "fable_142.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Drunken Husband\"?",
       "choices": [
-        "Take heed of the virtue of prudent silence and discretion, particularly in a world prone to misunderstanding or depravity.",
-        "Reflect on the virtues of intellectual humility, prudence, and charity, and the avoidance of rash judgment and pride.",
-        "Recognize stubborn persistence of vice, the overwhelming power of ingrained habit."
+        "A deeply rooted bad habit will not yield until the heart itself desires to change.",
+        "Easy times puff us up with pride, while hardship reminds us who we really are.",
+        "Our greatest troubles often come from the quarter we least expect."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Drunken Husband\" is: “Recognize stubborn persistence of vice, the overwhelming power of ingrained habit.” — The moral of \"The Drunken Husband\" powerfully illustrates the stubborn persistence of vice, the overwhelming power of ingrained habit, and the futility of external interventions when there is no…"
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Drunken Husband\" is: “A deeply rooted bad habit will not yield until the heart itself desires to change.” — The moral of \"The Drunken Husband\" powerfully illustrates the stubborn persistence of vice, the overwhelming power of ingrained habit, and the futility of external interventions when there is no…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Drunken Husband\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable recounts the desperate attempt of a wife to cure her husband of his inveterate drunkenness. In family life: A student might encounter a family member who consistently displays a difficult habit, such as procrastination with chores, excessive screen time…"
     }
   ]

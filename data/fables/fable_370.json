@@ -2,8 +2,8 @@
   "id": "fable_370",
   "number": 370,
   "title": "The Monster in the Sun",
-  "theme": "Prudence",
-  "shortMoral": "Seek the necessity of intellectual humility, prudence, and diligent verification, warning against rash judgment and intellectual pride.",
+  "theme": "Discernment",
+  "shortMoral": "Check your own glass before announcing a grand discovery to the world.",
   "summary": "This fable recounts the story of an Astronomer diligently observing the Sun through his telescope, seeking to map its spots.",
   "audioFile": "fable_370.mp3",
   "imageFile": "fable_370.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Monster in the Sun\"?",
       "choices": [
-        "Reflect on the profound difficulty, if not impossibility.",
-        "Remember the importance of cultivating one's unique talents and making genuine, original contributions.",
-        "Seek the necessity of intellectual humility, prudence, and diligent verification, warning against rash judgment and intellectual pride."
+        "A sudden bribe from a stranger is proof enough to double your guard.",
+        "No one is truly self-sufficient; we all depend on steadier guides than ourselves.",
+        "Check your own glass before announcing a grand discovery to the world."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Monster in the Sun\" is: “Seek the necessity of intellectual humility, prudence, and diligent verification, warning against rash judgment and intellectual pride.” — The core moral of \"The Monster in the Sun\" is the necessity of intellectual humility, prudence, and diligent verification, warning against rash judgment and intellectual pride."
+      "explanation": "The moral of \"The Monster in the Sun\" is: “Check your own glass before announcing a grand discovery to the world.” — The core moral of \"The Monster in the Sun\" is the necessity of intellectual humility, prudence, and diligent verification, warning against rash judgment and intellectual pride."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Monster in the Sun\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others."
       ],
       "answerIndex": 1,
       "explanation": "This fable recounts the story of an Astronomer diligently observing the Sun through his telescope, seeking to map its spots. In family life: A student might observe a sibling whispering with a parent and immediately conclude they are talking negatively about them, leading to hurt"

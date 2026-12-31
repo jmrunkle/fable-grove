@@ -2,8 +2,8 @@
   "id": "fable_023",
   "number": 23,
   "title": "The Lion And The Mouse",
-  "theme": "Justice",
-  "shortMoral": "The enduring moral of underscores several profound virtues: mercy, gratitude.",
+  "theme": "Gratitude",
+  "shortMoral": "No act of kindness, no matter how small, is ever wasted.",
   "summary": "This fable recounts the tale of a powerful Lion, the king of the jungle, who, after a strenuous chase, falls asleep.",
   "audioFile": "fable_023.mp3",
   "imageFile": "fable_023.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Lion And The Mouse\"?",
       "choices": [
-        "The enduring moral of underscores several profound virtues: mercy, gratitude.",
-        "Beware of vanity, covetousness, and the uncritical admiration of superficial appearances.",
-        "Reflect on the virtues of intellectual humility, prudence, and charity, and the avoidance of rash judgment and pride."
+        "No act of kindness, no matter how small, is ever wasted.",
+        "Shortcuts taken to dodge duty often bring a harder burden than before.",
+        "Gentle patience and skill can master strength that brute force would break."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Lion And The Mouse\" is: “The enduring moral of underscores several profound virtues: mercy, gratitude.” — The enduring moral of \"The Lion and the Mouse\" underscores several profound virtues: mercy, gratitude, and the recognition that even the humblest among us can provide immense aid."
+      "explanation": "The moral of \"The Lion And The Mouse\" is: “No act of kindness, no matter how small, is ever wasted.” — The enduring moral of \"The Lion and the Mouse\" underscores several profound virtues: mercy, gratitude, and the recognition that even the humblest among us can provide immense aid."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Lion And The Mouse\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Perseverance — steady, faithful effort even when progress feels slow."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable recounts the tale of a powerful Lion, the king of the jungle, who, after a strenuous chase, falls asleep. In in family life: A student might be the \"Lion\" when interacting with a younger sibling who looks up to them, or even a grandparent who needs help with technology"
     }
   ]

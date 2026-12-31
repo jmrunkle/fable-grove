@@ -3,7 +3,7 @@
   "number": 197,
   "title": "The Fox and the Ass",
   "theme": "Truth & Honesty",
-  "shortMoral": "Dishonesty and flattery break trust; sincerity endures.",
+  "shortMoral": "A disguise may fool the eye until careless words give you away.",
   "summary": "This fable tells the story of an Ass who stumbles upon a discarded Lion's skin.",
   "audioFile": "fable_197.mp3",
   "imageFile": "fable_197.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fox and the Ass\"?",
       "choices": [
-        "Wisdom looks past outward show to what is genuinely good and useful.",
-        "Dishonesty and flattery break trust; sincerity endures.",
-        "Take to heart timeless warnings against the destructive power of pride, contention, and the folly of escalating trivial disputes."
+        "If you will not share good fortune with a partner, do not expect them to share your trouble.",
+        "A disguise may fool the eye until careless words give you away.",
+        "Do not trust someone to solve your problem who cannot even guard his own house."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Fox and the Ass\" is: “Dishonesty and flattery break trust; sincerity endures.” — The moral of \"The Fox and the Ass\" emphasizes the folly of pretense and the enduring truth that one's genuine character cannot be hidden indefinitely by superficial disguises."
+      "explanation": "The moral of \"The Fox and the Ass\" is: “A disguise may fool the eye until careless words give you away.” — The moral of \"The Fox and the Ass\" emphasizes the folly of pretense and the enduring truth that one's genuine character cannot be hidden indefinitely by superficial disguises."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fox and the Ass\"?",
       "choices": [
+        "Humility — knowing our true measure and resisting pride or vanity.",
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable tells the story of an Ass who stumbles upon a discarded Lion's skin. This fable offers enduring lessons relevant to living a virtuous and truthful life, applicable in various contexts:"
     }
   ]

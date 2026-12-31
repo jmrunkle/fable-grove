@@ -3,7 +3,7 @@
   "number": 194,
   "title": "Aesop and His Fellow Servants",
   "theme": "Prudence",
-  "shortMoral": "Recognize virtues of prudence, foresight, and the wisdom of embracing a temporary, diminishing burden for long-term benefit.",
+  "shortMoral": "A wise choice may look heavy at first, yet grow lighter with every mile.",
   "summary": "This fable recounts an incident from Aesop's life when he was a servant to a merchant.",
   "audioFile": "fable_194.mp3",
   "imageFile": "fable_194.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Aesop and His Fellow Servants\"?",
       "choices": [
-        "Reflect on the vices of pride and presumption, and the virtue of prudence.",
-        "Recognize virtues of prudence, foresight, and the wisdom of embracing a temporary, diminishing burden for long-term benefit.",
-        "Every member of a community depends on the others for the common good."
+        "Malicious slander against another can recoil fatally upon the slanderer.",
+        "Boasting of lofty height forgets that the tallest targets draw the axe first.",
+        "A wise choice may look heavy at first, yet grow lighter with every mile."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"Aesop and His Fellow Servants\" is: “Recognize virtues of prudence, foresight, and the wisdom of embracing a temporary, diminishing burden for long-term benefit.” — The moral of \"Aesop and His Fellow Servants\" profoundly illustrates the virtues of prudence, foresight, and the wisdom of embracing a temporary, diminishing burden for long-term benefit."
+      "answerIndex": 2,
+      "explanation": "The moral of \"Aesop and His Fellow Servants\" is: “A wise choice may look heavy at first, yet grow lighter with every mile.” — The moral of \"Aesop and His Fellow Servants\" profoundly illustrates the virtues of prudence, foresight, and the wisdom of embracing a temporary, diminishing burden for long-term benefit."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Aesop and His Fellow Servants\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
         "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Prudence — thinking ahead and weighing consequences before acting."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts an incident from Aesop's life when he was a servant to a merchant. In family life: A student can apply this fable by choosing to undertake an initially demanding but ultimately rewarding task."
     }
   ]

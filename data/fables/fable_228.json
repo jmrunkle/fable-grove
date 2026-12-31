@@ -3,7 +3,7 @@
   "number": 228,
   "title": "The Dog and the Sheep",
   "theme": "Justice",
-  "shortMoral": "True strength protects what is right instead of twisting excuses for gain.",
+  "shortMoral": "When judge and witnesses conspire together, innocence gets no fair hearing.",
   "summary": "This fable recounts a grave act of injustice, wherein a Dog files a lawsuit against a Sheep for an alleged debt.",
   "audioFile": "fable_228.mp3",
   "imageFile": "fable_228.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Dog and the Sheep\"?",
       "choices": [
-        "True strength protects what is right instead of twisting excuses for gain.",
-        "Thankfulness turns our eyes from what we lack to the blessings we hold.",
-        "Resonates deeply with classical and Christian ethical principles concerning prudence, the preservation of life."
+        "Never linger to chat with dangerous company.",
+        "When judge and witnesses conspire together, innocence gets no fair hearing.",
+        "Judge people by their deeds, not by their tears."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Dog and the Sheep\" is: “True strength protects what is right instead of twisting excuses for gain.” — The moral of \"The Dog and the Sheep\" is a profound condemnation of injustice, false witness, and the perversion of judicial authority, all of which conspire to oppress the innocent and weak."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Dog and the Sheep\" is: “When judge and witnesses conspire together, innocence gets no fair hearing.” — The moral of \"The Dog and the Sheep\" is a profound condemnation of injustice, false witness, and the perversion of judicial authority, all of which conspire to oppress the innocent and weak."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Dog and the Sheep\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable recounts a grave act of injustice, wherein a Dog files a lawsuit against a Sheep for an alleged debt. This fable, despite its ancient origins, holds timeless lessons for fostering a just and charitable environment in our daily lives."
     }
   ]

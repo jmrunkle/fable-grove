@@ -2,8 +2,8 @@
   "id": "fable_365",
   "number": 365,
   "title": "The Spaniel and the Mastiff",
-  "theme": "Discernment",
-  "shortMoral": "Seek the profound importance of choosing one's companions wisely, for our associations significantly impact our reputation, safety.",
+  "theme": "Prudence",
+  "shortMoral": "Choose your companions wisely, for bad company brings trouble upon the innocent too.",
   "summary": "This fable recounts the tale of Tray, a good-natured Spaniel, who encounters Tiger, a surly Mastiff, while traveling.",
   "audioFile": "fable_365.mp3",
   "imageFile": "fable_365.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Spaniel and the Mastiff\"?",
       "choices": [
-        "Recognize devastating consequences of calumny, deceit, and the unchecked spread of fear.",
-        "Seek the profound importance of choosing one's companions wisely, for our associations significantly impact our reputation, safety.",
-        "Recognize immense value and delicate nature of a good name, emphasizing the profound and often irreversible damage caused by its loss."
+        "Choose your companions wisely, for bad company brings trouble upon the innocent too.",
+        "Arguing loudly over who deserves the highest seat only proves who is the bigger fool.",
+        "What is bred in the bone will out; outward change cannot alter inner nature."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Spaniel and the Mastiff\" is: “Seek the profound importance of choosing one's companions wisely, for our associations significantly impact our reputation, safety.” — The central moral of \"The Spaniel and the Mastiff\" is the profound importance of choosing one's companions wisely, for our associations significantly impact our reputation, safety, and moral…"
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Spaniel and the Mastiff\" is: “Choose your companions wisely, for bad company brings trouble upon the innocent too.” — The central moral of \"The Spaniel and the Mastiff\" is the profound importance of choosing one's companions wisely, for our associations significantly impact our reputation, safety, and moral…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Spaniel and the Mastiff\"?",
       "choices": [
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable recounts the tale of Tray, a good-natured Spaniel, who encounters Tiger, a surly Mastiff, while traveling. In family life: A student can apply this fable by carefully choosing friends they bring home or spend time with outside the home."
     }
   ]

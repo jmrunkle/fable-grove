@@ -3,7 +3,7 @@
   "number": 7,
   "title": "The Peacock’s Complaint",
   "theme": "Gratitude",
-  "shortMoral": "Do not envy others’ gifts while ignoring your own unique blessings.",
+  "shortMoral": "No one can have every gift; appreciate the unique blessings you already hold.",
   "summary": "This fable recounts the tale of a beautiful Peacock who, despite his magnificent plumage, was deeply unhappy with his own voice.",
   "audioFile": "fable_007.mp3",
   "imageFile": "fable_007.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Peacock’s Complaint\"?",
       "choices": [
-        "True strength protects what is right instead of twisting excuses for gain.",
-        "Do not envy others’ gifts while ignoring your own unique blessings.",
-        "Reflect on the dire consequences of imprudence, gullibility, and the failure to discern true character."
+        "Quiet steadiness gathers lasting strength, while noisy pride soon runs shallow.",
+        "A bad reputation follows you even when you speak the truth.",
+        "No one can have every gift; appreciate the unique blessings you already hold."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Peacock’s Complaint\" is: “Do not envy others’ gifts while ignoring your own unique blessings.” — The moral of this fable centers on the vices of envy and ingratitude, and the virtue of accepting and appreciating one's unique gifts."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Peacock’s Complaint\" is: “No one can have every gift; appreciate the unique blessings you already hold.” — The moral of this fable centers on the vices of envy and ingratitude, and the virtue of accepting and appreciating one's unique gifts."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Peacock’s Complaint\"?",
       "choices": [
-        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
         "Unity & Friendship — working together for the common good.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Perseverance — steady, faithful effort even when progress feels slow."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "This fable recounts the tale of a beautiful Peacock who, despite his magnificent plumage, was deeply unhappy with his own voice. In family life: In a family, it's common for siblings to have different strengths and talents."
     }
   ]

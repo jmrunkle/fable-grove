@@ -3,7 +3,7 @@
   "number": 280,
   "title": "The Goose and the Swans",
   "theme": "Humility",
-  "shortMoral": "Particularly with a goose characterized as \"affected, empty, vain,\" strongly condemns pride, pretense, and the lack of humility.",
+  "shortMoral": "Putting on grand airs cannot turn empty vanity into true grace.",
   "summary": "This fable introduces us to a particular Goose, described as \"affected, empty, vain.\" Such a goose, observing the elegant Swans gliding gracefully upon the water.",
   "audioFile": "fable_280.mp3",
   "imageFile": "fable_280.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Goose and the Swans\"?",
       "choices": [
-        "Dishonesty and flattery break trust; sincerity endures.",
-        "Recognize concept of Divine Providence, gratitude, and the wisdom of trusting in a higher plan.",
-        "Particularly with a goose characterized as \"affected, empty, vain,\" strongly condemns pride, pretense, and the lack of humility."
+        "Putting on grand airs cannot turn empty vanity into true grace.",
+        "Refusing to help a companion in need may cost you their help when you need it most.",
+        "Question inviting advice when the adviser stands to profit from your step."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Goose and the Swans\" is: “Particularly with a goose characterized as \"affected, empty, vain,\" strongly condemns pride, pretense, and the lack of humility.” — The moral of \"The Goose and the Swans,\" particularly with a goose characterized as \"affected, empty, vain,\" strongly condemns pride, pretense, and the lack of humility."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Goose and the Swans\" is: “Putting on grand airs cannot turn empty vanity into true grace.” — The moral of \"The Goose and the Swans,\" particularly with a goose characterized as \"affected, empty, vain,\" strongly condemns pride, pretense, and the lack of humility."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Goose and the Swans\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
         "Humility — knowing our true measure and resisting pride or vanity."
       ],
       "answerIndex": 2,

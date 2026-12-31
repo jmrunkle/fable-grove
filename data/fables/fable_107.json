@@ -2,8 +2,8 @@
   "id": "fable_107",
   "number": 107,
   "title": "Jupiter and the Ass",
-  "theme": "Gratitude",
-  "shortMoral": "Reflect on the virtue of prudence and the danger of ungrateful discontent.",
+  "theme": "Contentment",
+  "shortMoral": "Restless complaining about a hard lot can trade it for one far worse.",
   "summary": "This fable recounts the story of an Ass who works for a gardener, carrying heavy burdens day after day.",
   "audioFile": "fable_107.mp3",
   "imageFile": "fable_107.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Jupiter and the Ass\"?",
       "choices": [
-        "Reflect on the virtue of prudence and the danger of ungrateful discontent.",
-        "Guard against deceit, hypocrisy, and the dangers of abandoning one's true identity and community out of envy.",
-        "Beware the dangers of both deception and uncritical credulity, highlighting how human pride can inadvertently perpetuate injustice."
+        "Restless complaining about a hard lot can trade it for one far worse.",
+        "Resist tempting bait when the doorway looks too much like a trap.",
+        "It is wise to part with what you prize if doing so saves your life."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"Jupiter and the Ass\" is: “Reflect on the virtue of prudence and the danger of ungrateful discontent.” — The core moral of \"Jupiter and the Ass\" lies in the virtue of prudence and the danger of ungrateful discontent."
+      "explanation": "The moral of \"Jupiter and the Ass\" is: “Restless complaining about a hard lot can trade it for one far worse.” — The core moral of \"Jupiter and the Ass\" lies in the virtue of prudence and the danger of ungrateful discontent."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Jupiter and the Ass\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Unity & Friendship — working together for the common good."
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts the story of an Ass who works for a gardener, carrying heavy burdens day after day. In in family life: A student might complain about their assigned household chores, such as doing the dishes daily or regularly tidying their room."
     }
   ]

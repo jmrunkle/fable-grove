@@ -3,7 +3,7 @@
   "number": 32,
   "title": "The Sick Kite",
   "theme": "Justice",
-  "shortMoral": "No kindness, however small, is ever truly wasted.",
+  "shortMoral": "Do not wait until disaster strikes to repent of a life of wrongdoing.",
   "summary": "This fable tells the story of a Kite who has fallen gravely ill and, in his desperation, asks his mother to go to all the temples in the land to offer prayers and promises for his recovery.",
   "audioFile": "fable_032.mp3",
   "imageFile": "fable_032.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Sick Kite\"?",
       "choices": [
-        "Wisdom looks past outward show to what is genuinely good and useful.",
-        "No kindness, however small, is ever truly wasted.",
-        "About gratitude, justice, and recognizing the diverse and interdependent roles within a community."
+        "Do not wait until disaster strikes to repent of a life of wrongdoing.",
+        "By helping one another, our strengths can cover each other's weaknesses.",
+        "The true measure of any skill is the real good it produces for others."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Sick Kite\" is: “No kindness, however small, is ever truly wasted.” — The moral of \"The Sick Kite\" profoundly illustrates the consequences of unrepentant sin and hypocrisy, particularly in one's approach to the divine."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Sick Kite\" is: “Do not wait until disaster strikes to repent of a life of wrongdoing.” — The moral of \"The Sick Kite\" profoundly illustrates the consequences of unrepentant sin and hypocrisy, particularly in one's approach to the divine."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Sick Kite\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable tells the story of a Kite who has fallen gravely ill and, in his desperation, asks his mother to go to all the temples in the land to offer prayers and promises for… In in family life: A student might habitually neglect their chores, disrespect their parents' rules, or"
     }
   ]

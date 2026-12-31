@@ -3,7 +3,7 @@
   "number": 114,
   "title": "The Oxen and the Butchers",
   "theme": "Prudence",
-  "shortMoral": "Seek the paramount importance of prudence and foresight in discerning the lesser of two evils.",
+  "shortMoral": "When hardship is unavoidable, beware of trading a skilled hand for a clumsy one.",
   "summary": "In this fable, a community of Oxen, weary of being led to slaughter by Butchers, convenes a meeting.",
   "audioFile": "fable_114.mp3",
   "imageFile": "fable_114.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Oxen and the Butchers\"?",
       "choices": [
-        "Seek the paramount importance of prudence and foresight in discerning the lesser of two evils.",
-        "Recognize interconnectedness of actions and consequences, particularly concerning justice, charity.",
-        "Take to heart the wisdom that prudence and industry are vital for a well-ordered life."
+        "Sending an innocent neighbor into a trap for your own gain is the lowest treachery.",
+        "When hardship is unavoidable, beware of trading a skilled hand for a clumsy one.",
+        "Beware lest you lose the substance by grasping at the shadow."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Oxen and the Butchers\" is: “Seek the paramount importance of prudence and foresight in discerning the lesser of two evils.” — The core moral of \"The Oxen and the Butchers\" is the paramount importance of prudence and foresight in discerning the lesser of two evils, especially when confronted with an inevitable reality."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Oxen and the Butchers\" is: “When hardship is unavoidable, beware of trading a skilled hand for a clumsy one.” — The core moral of \"The Oxen and the Butchers\" is the paramount importance of prudence and foresight in discerning the lesser of two evils, especially when confronted with an inevitable reality."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Oxen and the Butchers\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Unity & Friendship — working together for the common good."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "In this fable, a community of Oxen, weary of being led to slaughter by Butchers, convenes a meeting. In family life: A student might dislike a particular family rule, such as a strict curfew or a specific chore schedule."
     }
   ]

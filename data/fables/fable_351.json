@@ -3,7 +3,7 @@
   "number": 351,
   "title": "The Owl and the Nightingale",
   "theme": "Humility",
-  "shortMoral": "Guard against intellectual pride, pedantry.",
+  "shortMoral": "Stiff pedantry cannot measure the beauty of a genuine gift.",
   "summary": "This fable introduces us to a solemn Owl, who, having spent many years among dusty old manuscripts, has come to believe himself profoundly learned.",
   "audioFile": "fable_351.mp3",
   "imageFile": "fable_351.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Owl and the Nightingale\"?",
       "choices": [
-        "Guard against intellectual pride, pedantry.",
-        "Recognize destructive power of envy, revealing it to be a vice often more pernicious than covetousness itself.",
-        "Seek the admonition against idle criticism, especially from those who themselves contribute nothing of worth."
+        "Modest gifts used with discretion beat great powers wasted in anger.",
+        "You are judged by the company you keep.",
+        "Stiff pedantry cannot measure the beauty of a genuine gift."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Owl and the Nightingale\" is: “Guard against intellectual pride, pedantry.” — The core moral of \"The Owl and the Nightingale\" condemns intellectual pride, pedantry, and the arrogance of dismissing genuine beauty or wisdom simply because it does not fit one's self-important…"
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Owl and the Nightingale\" is: “Stiff pedantry cannot measure the beauty of a genuine gift.” — The core moral of \"The Owl and the Nightingale\" condemns intellectual pride, pedantry, and the arrogance of dismissing genuine beauty or wisdom simply because it does not fit one's self-important…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Owl and the Nightingale\"?",
       "choices": [
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
         "Contentment — valuing real, present blessings over greed or illusion.",
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable introduces us to a solemn Owl, who, having spent many years among dusty old manuscripts, has come to believe himself profoundly learned. In family life: In a family, this fable teaches us to avoid intellectual snobbery or the dismissal of siblings' or parents' talents"
     }
   ]

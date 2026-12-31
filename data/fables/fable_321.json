@@ -3,7 +3,7 @@
   "number": 321,
   "title": "The Mice and the Trap",
   "theme": "Self-Control",
-  "shortMoral": "Seek the paramount importance of prudence and temperance in avoiding temptation and its destructive consequences.",
+  "shortMoral": "Resist tempting bait when the doorway looks too much like a trap.",
   "summary": "This fable recounts the tale of a group of mice encountering a tempting piece of toasted bacon inside a small room, which is in fact a trap.",
   "audioFile": "fable_321.mp3",
   "imageFile": "fable_321.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Mice and the Trap\"?",
       "choices": [
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
-        "Wisdom looks past outward show to what is genuinely good and useful.",
-        "Seek the paramount importance of prudence and temperance in avoiding temptation and its destructive consequences."
+        "Foolish ambition to rise above your nature can end in a hard fall.",
+        "Resist tempting bait when the doorway looks too much like a trap.",
+        "Do not take ill treatment personally from those who cannot even get along with their own kind."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Mice and the Trap\" is: “Seek the paramount importance of prudence and temperance in avoiding temptation and its destructive consequences.” — The core moral of \"The Mice and the Trap\" is the paramount importance of prudence and temperance in avoiding temptation and its destructive consequences, highlighting the dangers of unchecked desire."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Mice and the Trap\" is: “Resist tempting bait when the doorway looks too much like a trap.” — The core moral of \"The Mice and the Trap\" is the paramount importance of prudence and temperance in avoiding temptation and its destructive consequences, highlighting the dangers of unchecked desire."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Mice and the Trap\"?",
       "choices": [
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Unity & Friendship — working together for the common good.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason."
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable recounts the tale of a group of mice encountering a tempting piece of toasted bacon inside a small room, which is in fact a trap. In family life: A student can apply this fable by exercising prudence in their choices at home."
     }
   ]

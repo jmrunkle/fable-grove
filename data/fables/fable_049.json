@@ -2,8 +2,8 @@
   "id": "fable_049",
   "number": 49,
   "title": "The Sheep-Biter",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Reflect on the gravity of betrayal, particularly when committed by one entrusted with care and kindness.",
+  "theme": "Justice",
+  "shortMoral": "Betrayal by a trusted guardian is far worse than an attack by an open foe.",
   "summary": "This fable recounts the story of a Shepherd who, placing immense faith in his Dog, often left his flock solely in its care.",
   "audioFile": "fable_049.mp3",
   "imageFile": "fable_049.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Sheep-Biter\"?",
       "choices": [
-        "Recognize principle of retributive justice, where evil intent and actions inherently lead to negative consequences for the perpetrator.",
-        "Reflect on the gravity of betrayal, particularly when committed by one entrusted with care and kindness.",
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth."
+        "Believe not every idle threat spoken in haste.",
+        "Betrayal by a trusted guardian is far worse than an attack by an open foe.",
+        "Resist tempting bait when the doorway looks too much like a trap."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Sheep-Biter\" is: “Reflect on the gravity of betrayal, particularly when committed by one entrusted with care and kindness.” — The moral of \"The Sheep-Biter\" profoundly speaks to the gravity of betrayal, particularly when committed by one entrusted with care and kindness."
+      "explanation": "The moral of \"The Sheep-Biter\" is: “Betrayal by a trusted guardian is far worse than an attack by an open foe.” — The moral of \"The Sheep-Biter\" profoundly speaks to the gravity of betrayal, particularly when committed by one entrusted with care and kindness."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Sheep-Biter\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Unity & Friendship — working together for the common good."
       ],
       "answerIndex": 1,
       "explanation": "This fable recounts the story of a Shepherd who, placing immense faith in his Dog, often left his flock solely in its care. In family life: A student can apply this fable by reflecting on the trust placed in them by their parents."

@@ -3,7 +3,7 @@
   "number": 378,
   "title": "The Old Trout, the Young Trout, and the Gudgeon",
   "theme": "Prudence",
-  "shortMoral": "Recognize cardinal virtue of prudence, the necessity of wise counsel, and the peril of rashness.",
+  "shortMoral": "Listen to experienced counsel before snapping at a glittering lure.",
   "summary": "This fable introduces a scene by a river where a cunning fisherman dangles an artificial fly.",
   "audioFile": "fable_378.mp3",
   "imageFile": "fable_378.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Old Trout, the Young Trout, and the Gudgeon\"?",
       "choices": [
-        "Reflect on the virtues of diligence, prudence, and responsibility, while cautioning against the vice of sloth, often termed acedia.",
-        "Recognize cardinal virtue of prudence, the necessity of wise counsel, and the peril of rashness.",
-        "Wisdom looks past outward show to what is genuinely good and useful."
+        "Listen to experienced counsel before snapping at a glittering lure.",
+        "Harm hatch, harm catch; treachery binds the plotter to the same ruin.",
+        "True brilliance endures the light of day, while false show shines only in the dark."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Old Trout, the Young Trout, and the Gudgeon\" is: “Recognize cardinal virtue of prudence, the necessity of wise counsel, and the peril of rashness.” — The moral of this fable underscores the cardinal virtue of prudence, the necessity of wise counsel, and the peril of rashness."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Old Trout, the Young Trout, and the Gudgeon\" is: “Listen to experienced counsel before snapping at a glittering lure.” — The moral of this fable underscores the cardinal virtue of prudence, the necessity of wise counsel, and the peril of rashness."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Old Trout, the Young Trout, and the Gudgeon\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
         "Prudence — thinking ahead and weighing consequences before acting.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Unity & Friendship — working together for the common good."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable introduces a scene by a river where a cunning fisherman dangles an artificial fly. In family life: A student is eager to join a popular online trend or app that their friends are using."
     }
   ]

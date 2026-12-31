@@ -3,7 +3,7 @@
   "number": 306,
   "title": "The Lion and the Ass",
   "theme": "Self-Control",
-  "shortMoral": "Reflect on the virtue of prudence, magnanimity, and self-control when faced with ignoble provocation.",
+  "shortMoral": "Consider the source of an insult before wasting your anger on it.",
   "summary": "This fable recounts the tale of a conceited Ass who, with unseemly boldness, began to utter contemptuous insults against a majestic Lion.",
   "audioFile": "fable_306.mp3",
   "imageFile": "fable_306.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Lion and the Ass\"?",
       "choices": [
-        "Pride and foolish ambition to seem greater than we are end in ruin.",
-        "Reflect on the profound contemplation of mortality and the preparation for our inevitable end.",
-        "Reflect on the virtue of prudence, magnanimity, and self-control when faced with ignoble provocation."
+        "A wise leader finds a useful place for every person's unique talent.",
+        "Consider the source of an insult before wasting your anger on it.",
+        "Busy flattery and self-serving show cannot buy genuine favor."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Lion and the Ass\" is: “Reflect on the virtue of prudence, magnanimity, and self-control when faced with ignoble provocation.” — The moral of \"The Lion and the Ass\" lies in the virtue of prudence, magnanimity, and self-control when faced with ignoble provocation."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Lion and the Ass\" is: “Consider the source of an insult before wasting your anger on it.” — The moral of \"The Lion and the Ass\" lies in the virtue of prudence, magnanimity, and self-control when faced with ignoble provocation."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Lion and the Ass\"?",
       "choices": [
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason."
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable recounts the tale of a conceited Ass who, with unseemly boldness, began to utter contemptuous insults against a majestic Lion. In in family life: Imagine an older sibling trying to focus on homework, and a younger sibling constantly making annoying noises or saying sil"
     }
   ]

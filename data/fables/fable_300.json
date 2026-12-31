@@ -2,8 +2,8 @@
   "id": "fable_300",
   "number": 300,
   "title": "The Cormorant and the Fishes",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Guard against deception and the folly of credulity, emphasizing the critical importance of prudence.",
+  "theme": "Prudence",
+  "shortMoral": "Never trust a hungry predator who offers to carry you to safety.",
   "summary": "This fable recounts the tale of an aging Cormorant, whose failing eyesight prevents him from hunting fish effectively.",
   "audioFile": "fable_300.mp3",
   "imageFile": "fable_300.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Cormorant and the Fishes\"?",
       "choices": [
-        "Beware the dangers of pride and vainglory, contrasting them with the quiet dignity of humble, purposeful labor.",
-        "Choose protectors carefully, lest you invite a worse tyrant than the one you feared.",
-        "Guard against deception and the folly of credulity, emphasizing the critical importance of prudence."
+        "Judge people by their deeds, not by their tears.",
+        "By helping one another, our strengths can cover each other's weaknesses.",
+        "Never trust a hungry predator who offers to carry you to safety."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Cormorant and the Fishes\" is: “Guard against deception and the folly of credulity, emphasizing the critical importance of prudence.” — This fable serves as a powerful cautionary tale against the sin of deception and the folly of credulity, emphasizing the critical importance of prudence."
+      "explanation": "The moral of \"The Cormorant and the Fishes\" is: “Never trust a hungry predator who offers to carry you to safety.” — This fable serves as a powerful cautionary tale against the sin of deception and the folly of credulity, emphasizing the critical importance of prudence."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Cormorant and the Fishes\"?",
       "choices": [
         "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Unity & Friendship — working together for the common good.",
         "Prudence — thinking ahead and weighing consequences before acting."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable recounts the tale of an aging Cormorant, whose failing eyesight prevents him from hunting fish effectively. In in family life: Children and even adults can sometimes be too trusting or, conversely, manipulative."
     }
   ]

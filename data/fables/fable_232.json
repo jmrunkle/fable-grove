@@ -3,7 +3,7 @@
   "number": 232,
   "title": "The Young Men And The Cook",
   "theme": "Truth & Honesty",
-  "shortMoral": "Guard against theft, deception, and complicity in sin, demonstrating that evasive language cannot hide moral culpability.",
+  "shortMoral": "Clever wordplay does not hide guilt when two partners share a theft.",
   "summary": "This fable recounts the tale of two young men who enter a cook's shop with the pretense of purchasing meat.",
   "audioFile": "fable_232.mp3",
   "imageFile": "fable_232.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Young Men And The Cook\"?",
       "choices": [
-        "Recognize paramount importance of unity, concord, and fraternal charity.",
-        "Beware of the grave perils of unchecked passion, particularly the desire for revenge.",
-        "Guard against theft, deception, and complicity in sin, demonstrating that evasive language cannot hide moral culpability."
+        "True excellence leaves a sweet fragrance long after its prime has passed.",
+        "Clever wordplay does not hide guilt when two partners share a theft.",
+        "Yield to every conflicting demand, and you will be left with nothing."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Young Men And The Cook\" is: “Guard against theft, deception, and complicity in sin, demonstrating that evasive language cannot hide moral culpability.” — The moral of \"The Young Men and the Cook\" powerfully condemns theft, deception, and complicity in sin, demonstrating that evasive language cannot hide moral culpability."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Young Men And The Cook\" is: “Clever wordplay does not hide guilt when two partners share a theft.” — The moral of \"The Young Men and the Cook\" powerfully condemns theft, deception, and complicity in sin, demonstrating that evasive language cannot hide moral culpability."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Young Men And The Cook\"?",
       "choices": [
         "Discernment — judging true worth instead of being fooled by appearances.",
-        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Unity & Friendship — working together for the common good.",
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
       "answerIndex": 2,

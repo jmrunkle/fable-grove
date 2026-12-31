@@ -3,7 +3,7 @@
   "number": 22,
   "title": "The Mischievous Dog",
   "theme": "Humility",
-  "shortMoral": "Seek the profound distinction between true honor and false pride, emphasizing the virtue of humility and the vice of vainglory.",
+  "shortMoral": "Notoriety is often mistaken for fame.",
   "summary": "This fable introduces a dog notorious for its disruptive and aggressive behavior, causing trouble for many people.",
   "audioFile": "fable_022.mp3",
   "imageFile": "fable_022.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Mischievous Dog\"?",
       "choices": [
-        "Chasing what we do not need often costs us the peace we already have.",
-        "Recognize destructive power of envy, revealing it to be a vice often more pernicious than covetousness itself.",
-        "Seek the profound distinction between true honor and false pride, emphasizing the virtue of humility and the vice of vainglory."
+        "Stay safely out of reach when a sly foe comes bearing sweet compliments.",
+        "Notoriety is often mistaken for fame.",
+        "A wise leader finds a useful place for every person's unique talent."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Mischievous Dog\" is: “Seek the profound distinction between true honor and false pride, emphasizing the virtue of humility and the vice of vainglory.” — The core moral of \"The Mischievous Dog\" is the profound distinction between true honor and false pride, emphasizing the virtue of humility and the vice of vainglory."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Mischievous Dog\" is: “Notoriety is often mistaken for fame.” — The core moral of \"The Mischievous Dog\" is the profound distinction between true honor and false pride, emphasizing the virtue of humility and the vice of vainglory."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Mischievous Dog\"?",
       "choices": [
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable introduces a dog notorious for its disruptive and aggressive behavior, causing trouble for many people. In family life: Imagine a teenager who consistently breaks curfew, leading their parents to ground them or restrict phone use."
     }
   ]

@@ -3,7 +3,7 @@
   "number": 284,
   "title": "The Ox and the Fly",
   "theme": "Humility",
-  "shortMoral": "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
+  "shortMoral": "Don't flatter yourself that the great even noticed your arrival or departure.",
   "summary": "This fable tells the tale of a small gnat, which, after perching for some time on the horn of a large, stately ox, asks the ox if its departure would be a welcome relief.",
   "audioFile": "fable_284.mp3",
   "imageFile": "fable_284.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Ox and the Fly\"?",
       "choices": [
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
-        "True strength protects what is right instead of twisting excuses for gain.",
-        "Guard against the vices of cowardice and deceit, contrasting them with the virtues of fortitude and truthfulness."
+        "Insatiable greed traps those who are never satisfied with enough.",
+        "Life, love, and mortality often follow paths beyond human control.",
+        "Don't flatter yourself that the great even noticed your arrival or departure."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Ox and the Fly\" is: “Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.” — The moral of \"The Ox and the Fly\" is a poignant lesson in humility and a warning against the sin of vanity and presumption."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Ox and the Fly\" is: “Don't flatter yourself that the great even noticed your arrival or departure.” — The moral of \"The Ox and the Fly\" is a poignant lesson in humility and a warning against the sin of vanity and presumption."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Ox and the Fly\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Unity & Friendship — working together for the common good.",
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
       "answerIndex": 1,
       "explanation": "This fable tells the tale of a small gnat, which, after perching for some time on the horn of a large, stately ox, asks the ox if its departure would be a welcome relief. In family life: A student might, after helping with a minor chore like setting the table, complain loudly abo"

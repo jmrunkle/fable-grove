@@ -3,7 +3,7 @@
   "number": 303,
   "title": "The Fowler and the Birds",
   "theme": "Discernment",
-  "shortMoral": "Wisdom looks past outward show to what is genuinely good and useful.",
+  "shortMoral": "Judge people by their deeds, not by their tears.",
   "summary": "This fable tells the story of a fowler, a bird catcher, who, in the act of killing birds he had captured, accidentally wounds his own hand.",
   "audioFile": "fable_303.mp3",
   "imageFile": "fable_303.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fowler and the Birds\"?",
       "choices": [
-        "Once deceived, do not trust a danger merely because it wears a new disguise.",
-        "Wisdom looks past outward show to what is genuinely good and useful.",
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth."
+        "Familiarity breeds contempt.",
+        "Judge people by their deeds, not by their tears.",
+        "Useful ability outshines vain display."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Fowler and the Birds\" is: “Wisdom looks past outward show to what is genuinely good and useful.” — The moral of \"The Fowler and the Birds\" powerfully underscores the virtue of prudence and the necessity of judging people by their actions rather than by deceptive appearances or self-serving…"
+      "explanation": "The moral of \"The Fowler and the Birds\" is: “Judge people by their deeds, not by their tears.” — The moral of \"The Fowler and the Birds\" powerfully underscores the virtue of prudence and the necessity of judging people by their actions rather than by deceptive appearances or self-serving…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fowler and the Birds\"?",
       "choices": [
+        "Unity & Friendship — working together for the common good.",
         "Discernment — judging true worth instead of being fooled by appearances.",
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable tells the story of a fowler, a bird catcher, who, in the act of killing birds he had captured, accidentally wounds his own hand. In family life: A student can apply this fable by learning to discern genuine remorse from superficial apologies within the family."
     }
   ]

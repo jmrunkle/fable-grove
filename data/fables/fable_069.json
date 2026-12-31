@@ -2,8 +2,8 @@
   "id": "fable_069",
   "number": 69,
   "title": "The Horse and the Stag",
-  "theme": "Justice",
-  "shortMoral": "Beware of the grave perils of unchecked passion, particularly the desire for revenge.",
+  "theme": "Self-Control",
+  "shortMoral": "Revenge bought at the price of freedom is far too costly.",
   "summary": "This fable recounts the tale of a proud Horse who, in his desire for revenge, sacrifices his most precious possession: his liberty.",
   "audioFile": "fable_069.mp3",
   "imageFile": "fable_069.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Horse and the Stag\"?",
       "choices": [
-        "Beware of the grave perils of unchecked passion, particularly the desire for revenge.",
-        "Recognize futility and spiritual danger of avarice.",
-        "Champions the virtue of practical wisdom and the inherent value of utility."
+        "Revenge bought at the price of freedom is far too costly.",
+        "A narrow view magnifies small flaws while missing the grandeur of the whole.",
+        "Do not mock a small useful deed when you contribute nothing yourself."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Horse and the Stag\" is: “Beware of the grave perils of unchecked passion, particularly the desire for revenge.” — The core moral of \"The Horse and the Stag\" warns against the grave perils of unchecked passion, particularly the desire for revenge, and the imprudence of sacrificing long-term freedom for…"
+      "explanation": "The moral of \"The Horse and the Stag\" is: “Revenge bought at the price of freedom is far too costly.” — The core moral of \"The Horse and the Stag\" warns against the grave perils of unchecked passion, particularly the desire for revenge, and the imprudence of sacrificing long-term freedom for…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Horse and the Stag\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason."
+        "Unity & Friendship — working together for the common good."
       ],
       "answerIndex": 0,
       "explanation": "This fable recounts the tale of a proud Horse who, in his desire for revenge, sacrifices his most precious possession: his liberty. In family life: A student might feel deeply wronged by a sibling who damaged a cherished toy."

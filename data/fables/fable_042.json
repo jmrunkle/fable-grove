@@ -2,8 +2,8 @@
   "id": "fable_042",
   "number": 42,
   "title": "Caesar and the Slave",
-  "theme": "Perseverance",
-  "shortMoral": "Remember the importance of sincere intention, authentic service, and the futility of actions driven by self-serving pretense.",
+  "theme": "Truth & Honesty",
+  "shortMoral": "Busy flattery and self-serving show cannot buy genuine favor.",
   "summary": "This fable recounts the encounter between the Roman Emperor Tiberius Caesar and a particular slave during a visit to his country estate.",
   "audioFile": "fable_042.mp3",
   "imageFile": "fable_042.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Caesar and the Slave\"?",
       "choices": [
-        "Recognize destructive power of envy, revealing it to be a vice often more pernicious than covetousness itself.",
-        "Beware the dangers of making a great display or grand promises that lead to insignificant results.",
-        "Remember the importance of sincere intention, authentic service, and the futility of actions driven by self-serving pretense."
+        "We are often frightened more by the echo of our own fears than by any real enemy.",
+        "When two cunning enemies begin plotting together, the innocent must be doubly on guard.",
+        "Busy flattery and self-serving show cannot buy genuine favor."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"Caesar and the Slave\" is: “Remember the importance of sincere intention, authentic service, and the futility of actions driven by self-serving pretense.” — The moral of \"Caesar and the Slave\" strongly emphasizes the critical importance of sincere intention, authentic service, and the futility of actions driven by self-serving pretense."
+      "explanation": "The moral of \"Caesar and the Slave\" is: “Busy flattery and self-serving show cannot buy genuine favor.” — The moral of \"Caesar and the Slave\" strongly emphasizes the critical importance of sincere intention, authentic service, and the futility of actions driven by self-serving pretense."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Caesar and the Slave\"?",
       "choices": [
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Unity & Friendship — working together for the common good.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts the encounter between the Roman Emperor Tiberius Caesar and a particular slave during a visit to his country estate. In family life: A student can apply this fable by performing chores and contributing to family life out of genuine helpfulness and a sense of s"
     }
   ]

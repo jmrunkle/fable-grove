@@ -3,7 +3,7 @@
   "number": 106,
   "title": "The Eagle and the Fox",
   "theme": "Justice",
-  "shortMoral": "Beware of the abuse of power and the injustice of harming the innocent or vulnerable.",
+  "shortMoral": "Never wrong the weak, for even the humble can find a way to answer back.",
   "summary": "This fable recounts the tragic tale of an Eagle and a Fox. The Eagle, a powerful predator, spies a Fox's cub basking innocently in the sun.",
   "audioFile": "fable_106.mp3",
   "imageFile": "fable_106.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Eagle and the Fox\"?",
       "choices": [
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
+        "A disguise may fool the eye until careless words give you away.",
         "Quiet, diligent labor outlasts empty boasting.",
-        "Beware of the abuse of power and the injustice of harming the innocent or vulnerable."
+        "Never wrong the weak, for even the humble can find a way to answer back."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Eagle and the Fox\" is: “Beware of the abuse of power and the injustice of harming the innocent or vulnerable.” — The primary moral of this fable cautions against the abuse of power and the injustice of harming the innocent or vulnerable, for even the seemingly weak can find means to retaliate."
+      "explanation": "The moral of \"The Eagle and the Fox\" is: “Never wrong the weak, for even the humble can find a way to answer back.” — The primary moral of this fable cautions against the abuse of power and the injustice of harming the innocent or vulnerable, for even the seemingly weak can find means to retaliate."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Eagle and the Fox\"?",

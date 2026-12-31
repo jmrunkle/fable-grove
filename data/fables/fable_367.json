@@ -3,7 +3,7 @@
   "number": 367,
   "title": "The Blind Hercules",
   "theme": "Discernment",
-  "shortMoral": "Reflect on the indispensable need for wisdom, prudence, and proper guidance to direct one's strength, talents.",
+  "shortMoral": "Great strength without wisdom to guide it loses its way.",
   "summary": "This fable, though brief in its explicit text, draws its profound meaning from its evocative title.",
   "audioFile": "fable_367.mp3",
   "imageFile": "fable_367.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Blind Hercules\"?",
       "choices": [
-        "Beware the dangers of two principal vices: intemperate desire, specifically gluttony, and the subsequent sin of vainglory or lying.",
-        "Slow and steady wins the race.",
-        "Reflect on the indispensable need for wisdom, prudence, and proper guidance to direct one's strength, talents."
+        "Great strength without wisdom to guide it loses its way.",
+        "In shared wrongdoing, the slow and weak often pay while the nimble escape.",
+        "Any excuse will serve a tyrant."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Blind Hercules\" is: “Reflect on the indispensable need for wisdom, prudence, and proper guidance to direct one's strength, talents.” — The moral of \"The Blind Hercules\" centers on the indispensable need for wisdom, prudence, and proper guidance to direct one's strength, talents, and resources effectively and virtuously."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Blind Hercules\" is: “Great strength without wisdom to guide it loses its way.” — The moral of \"The Blind Hercules\" centers on the indispensable need for wisdom, prudence, and proper guidance to direct one's strength, talents, and resources effectively and virtuously."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Blind Hercules\"?",
       "choices": [
+        "Prudence — thinking ahead and weighing consequences before acting.",
         "Discernment — judging true worth instead of being fooled by appearances.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable, though brief in its explicit text, draws its profound meaning from its evocative title, \"The Blind Hercules.\" It describes a man possessing the legendary might of… In family life: A child might be endowed with immense energy and a strong will (the \"might\" of Hercules)"
     }
   ]

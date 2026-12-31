@@ -3,7 +3,7 @@
   "number": 230,
   "title": "The Satyr and the Traveller",
   "theme": "Truth & Honesty",
-  "shortMoral": "The enduring moral of is a powerful warning against inconsistency and perceived duplicity.",
+  "shortMoral": "Never trust someone who blows hot and cold with the same breath.",
   "summary": "This fable introduces a compassionate Satyr who encounters a Traveller suffering from the bitter cold of winter.",
   "audioFile": "fable_230.mp3",
   "imageFile": "fable_230.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Satyr and the Traveller\"?",
       "choices": [
-        "Recognize supreme value of prudence, temperance, and patience over mere physical strength or impulsive action.",
-        "The enduring moral of is a powerful warning against inconsistency and perceived duplicity.",
-        "Take to heart timeless warnings against the destructive power of pride, contention, and the folly of escalating trivial disputes."
+        "Do not let a trapped deceiver talk you out of telling the truth.",
+        "Never trust someone who blows hot and cold with the same breath.",
+        "The fruits of honest work belong to those who can prove their skill by doing it."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Satyr and the Traveller\" is: “The enduring moral of is a powerful warning against inconsistency and perceived duplicity.” — The enduring moral of \"The Satyr and the Traveller\" is a powerful warning against inconsistency and perceived duplicity, highlighting how such behavior can breed distrust and alienation."
+      "explanation": "The moral of \"The Satyr and the Traveller\" is: “Never trust someone who blows hot and cold with the same breath.” — The enduring moral of \"The Satyr and the Traveller\" is a powerful warning against inconsistency and perceived duplicity, highlighting how such behavior can breed distrust and alienation."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Satyr and the Traveller\"?",
       "choices": [
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Unity & Friendship — working together for the common good.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
       "answerIndex": 0,
       "explanation": "This fable introduces a compassionate Satyr who encounters a Traveller suffering from the bitter cold of winter. In in family life: A student can apply this fable by striving for consistency and clear communication within their family."

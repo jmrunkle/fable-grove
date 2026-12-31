@@ -3,7 +3,7 @@
   "number": 14,
   "title": "The Belly and the Members",
   "theme": "Unity & Friendship",
-  "shortMoral": "Every member of a community depends on the others for the common good.",
+  "shortMoral": "Every member of a body depends on the others for the common good.",
   "summary": "This fable recounts the tale of the various parts of the human body—the Hands, Mouth, Legs, and others—who grew resentful of the Belly.",
   "audioFile": "fable_014.mp3",
   "imageFile": "fable_014.webp",
@@ -21,12 +21,12 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Belly and the Members\"?",
       "choices": [
-        "Resonates deeply with classical and theological virtues, emphasizing justice, liberality, and the proper disposition of the heart.",
-        "Chasing what we do not need often costs us the peace we already have.",
-        "Every member of a community depends on the others for the common good."
+        "True strength resists the greedy bully while showing generosity to the humble.",
+        "It is best to prepare today for the days of necessity.",
+        "Every member of a body depends on the others for the common good."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Belly and the Members\" is: “Every member of a community depends on the others for the common good.” — The core moral of \"The Belly and the Members\" is the absolute necessity of interdependence, unity, and the proper functioning of all parts for the common good of the whole."
+      "explanation": "The moral of \"The Belly and the Members\" is: “Every member of a body depends on the others for the common good.” — The core moral of \"The Belly and the Members\" is the absolute necessity of interdependence, unity, and the proper functioning of all parts for the common good of the whole."
     },
     {
       "question": "Why did the hands, mouth, and teeth stop working for the Belly?",

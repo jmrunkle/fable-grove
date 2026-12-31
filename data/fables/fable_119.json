@@ -2,8 +2,8 @@
   "id": "fable_119",
   "number": 119,
   "title": "The Sow and the Wolf",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Dishonesty and flattery break trust; sincerity endures.",
+  "theme": "Discernment",
+  "shortMoral": "Kind words from an enemy are best met with polite distance.",
   "summary": "This fable introduces a mother Sow who has just given birth to a litter of pigs, resting protectively with them in her sty.",
   "audioFile": "fable_119.mp3",
   "imageFile": "fable_119.webp",
@@ -21,17 +21,17 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Sow and the Wolf\"?",
       "choices": [
-        "Dishonesty and flattery break trust; sincerity endures.",
-        "A tyrant can always invent an excuse to harm the innocent.",
-        "The enduring moral of is that benevolence, patience, and persuasion are ultimately more potent and successful than aggression."
+        "Kind words from an enemy are best met with polite distance.",
+        "Once deceived, stay watchful even when an old danger wears a new disguise.",
+        "Those who work hard to make something sweet have every right to defend it."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Sow and the Wolf\" is: “Dishonesty and flattery break trust; sincerity endures.” — The moral of \"The Sow and the Wolf\" is primarily about prudence, discernment, and guarding against deceitful malice, especially when the innocent are at stake."
+      "explanation": "The moral of \"The Sow and the Wolf\" is: “Kind words from an enemy are best met with polite distance.” — The moral of \"The Sow and the Wolf\" is primarily about prudence, discernment, and guarding against deceitful malice, especially when the innocent are at stake."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Sow and the Wolf\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
         "Gratitude — appreciating our own gifts instead of complaining or envying others.",
         "Perseverance — steady, faithful effort even when progress feels slow."
       ],

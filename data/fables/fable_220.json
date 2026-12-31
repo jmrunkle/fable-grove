@@ -2,8 +2,8 @@
   "id": "fable_220",
   "number": 220,
   "title": "The Fox and the Hedgehog",
-  "theme": "Discernment",
-  "shortMoral": "Wisdom looks past outward show to what is genuinely good and useful.",
+  "theme": "Prudence",
+  "shortMoral": "Sometimes it is wiser to bear a familiar trouble than invite a hungrier swarm.",
   "summary": "This fable recounts the unfortunate predicament of a Fox who, after a strenuous swim and being caught in an eddy, finds himself stranded and exhausted on a riverbank.",
   "audioFile": "fable_220.mp3",
   "imageFile": "fable_220.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fox and the Hedgehog\"?",
       "choices": [
-        "Recognize virtues of prudence, foresight, and the wisdom of embracing a temporary, diminishing burden for long-term benefit.",
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
-        "Wisdom looks past outward show to what is genuinely good and useful."
+        "Prejudice trying to scrub away nature only causes needless harm.",
+        "Sometimes it is wiser to bear a familiar trouble than invite a hungrier swarm.",
+        "Distant appearances often promise far more worth than closer inspection reveals."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Fox and the Hedgehog\" is: “Wisdom looks past outward show to what is genuinely good and useful.” — The moral of \"The Fox and the Hedgehog\" profoundly illustrates the virtue of prudence, particularly in discerning the lesser of two evils and understanding the potential unintended consequences of…"
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Fox and the Hedgehog\" is: “Sometimes it is wiser to bear a familiar trouble than invite a hungrier swarm.” — The moral of \"The Fox and the Hedgehog\" profoundly illustrates the virtue of prudence, particularly in discerning the lesser of two evils and understanding the potential unintended consequences of…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fox and the Hedgehog\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
       "answerIndex": 0,
       "explanation": "This fable recounts the unfortunate predicament of a Fox who, after a strenuous swim and being caught in an eddy, finds himself stranded and exhausted on a riverbank. In family life: A student might apply this fable when dealing with a long-standing family dynamic or a minor anno"

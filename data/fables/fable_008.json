@@ -3,7 +3,7 @@
   "number": 8,
   "title": "The Cat and the Mice",
   "theme": "Prudence",
-  "shortMoral": "Once deceived, do not trust a danger merely because it wears a new disguise.",
+  "shortMoral": "Once deceived, stay watchful even when an old danger wears a new disguise.",
   "summary": "This fable describes a perilous situation for a community of mice that had overrun a house.",
   "audioFile": "fable_008.mp3",
   "imageFile": "fable_008.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Cat and the Mice\"?",
       "choices": [
-        "Beware of the grave sin of superstition, the misuse of power, and the profound lack of prudence and proper ordering of one's desires.",
-        "Once deceived, do not trust a danger merely because it wears a new disguise.",
-        "Seek the condemnation of deceit, hypocrisy, and the grave harm they inflict."
+        "A disguise may fool the eye until careless words give you away.",
+        "Once deceived, stay watchful even when an old danger wears a new disguise.",
+        "The same trick will not work in every circumstance."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Cat and the Mice\" is: “Once deceived, do not trust a danger merely because it wears a new disguise.” — The primary moral of this fable centers on the necessity of prudence and vigilance against deception, especially when confronting a known danger that merely changes its appearance or tactics."
+      "explanation": "The moral of \"The Cat and the Mice\" is: “Once deceived, stay watchful even when an old danger wears a new disguise.” — The primary moral of this fable centers on the necessity of prudence and vigilance against deception, especially when confronting a known danger that merely changes its appearance or tactics."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Cat and the Mice\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Perseverance — steady, faithful effort even when progress feels slow."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "This fable describes a perilous situation for a community of mice that had overrun a house.."
     }
   ]

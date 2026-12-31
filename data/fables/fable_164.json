@@ -3,7 +3,7 @@
   "number": 164,
   "title": "The Bear And The Bee-Hives",
   "theme": "Self-Control",
-  "shortMoral": "Beware of avarice, injustice, and especially uncontrolled wrath, which often lead to self-inflicted harm.",
+  "shortMoral": "Blind rage over a sting only turns a small hurt into self-inflicted ruin.",
   "summary": "This fable recounts the story of a hungry Bear who stumbles upon a garden filled with Bee-Hives.",
   "audioFile": "fable_164.mp3",
   "imageFile": "fable_164.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Bear And The Bee-Hives\"?",
       "choices": [
-        "Guard against disloyalty, opportunism, and the attempt to serve two masters.",
-        "Beware of avarice, injustice, and especially uncontrolled wrath, which often lead to self-inflicted harm.",
-        "Take to heart profound moral insights, particularly concerning prudence, true freedom, and contentment."
+        "When hardship is unavoidable, beware of trading a skilled hand for a clumsy one.",
+        "Wealth unused might as well not exist.",
+        "Blind rage over a sting only turns a small hurt into self-inflicted ruin."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Bear And The Bee-Hives\" is: “Beware of avarice, injustice, and especially uncontrolled wrath, which often lead to self-inflicted harm.” — The core moral of \"The Bear And The Bee-Hives\" warns against the dangers of avarice, injustice, and especially uncontrolled wrath, which often lead to self-inflicted harm."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Bear And The Bee-Hives\" is: “Blind rage over a sting only turns a small hurt into self-inflicted ruin.” — The core moral of \"The Bear And The Bee-Hives\" warns against the dangers of avarice, injustice, and especially uncontrolled wrath, which often lead to self-inflicted harm."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Bear And The Bee-Hives\"?",
       "choices": [
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Unity & Friendship — working together for the common good.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts the story of a hungry Bear who stumbles upon a garden filled with Bee-Hives. In family life: A student might encounter this fable's lesson when dealing with shared resources or sibling conflicts."
     }
   ]

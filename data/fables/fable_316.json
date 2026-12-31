@@ -2,8 +2,8 @@
   "id": "fable_316",
   "number": 316,
   "title": "The Fox, the Weasel, and the Rabbit",
-  "theme": "Justice",
-  "shortMoral": "Recognize profound danger of evil counsel and malicious collaboration, particularly when it targets the innocent and vulnerable.",
+  "theme": "Prudence",
+  "shortMoral": "When two cunning enemies begin plotting together, the innocent must be doubly on guard.",
   "summary": "This fable recounts the tragic fate of a timid Rabbit who lives securely in his underground burrow, safe from the lurking Fox.",
   "audioFile": "fable_316.mp3",
   "imageFile": "fable_316.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fox, the Weasel, and the Rabbit\"?",
       "choices": [
-        "Recognize profound danger of evil counsel and malicious collaboration, particularly when it targets the innocent and vulnerable.",
-        "Seek the admonition against idle criticism, especially from those who themselves contribute nothing of worth.",
-        "Take heed of pride, lack of empathy, and hasty judgment, advocating instead for compassion and humility."
+        "Trying to force too much too fast can ruin a steady blessing.",
+        "Do not mock a small useful deed when you contribute nothing yourself.",
+        "When two cunning enemies begin plotting together, the innocent must be doubly on guard."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Fox, the Weasel, and the Rabbit\" is: “Recognize profound danger of evil counsel and malicious collaboration, particularly when it targets the innocent and vulnerable.” — The moral of \"The Fox, the Weasel, and the Rabbit\" illuminates the profound danger of evil counsel and malicious collaboration, particularly when it targets the innocent and vulnerable."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Fox, the Weasel, and the Rabbit\" is: “When two cunning enemies begin plotting together, the innocent must be doubly on guard.” — The moral of \"The Fox, the Weasel, and the Rabbit\" illuminates the profound danger of evil counsel and malicious collaboration, particularly when it targets the innocent and vulnerable."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fox, the Weasel, and the Rabbit\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Humility — knowing our true measure and resisting pride or vanity.",
         "Perseverance — steady, faithful effort even when progress feels slow."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable recounts the tragic fate of a timid Rabbit who lives securely in his underground burrow, safe from the lurking Fox. In family life: A student can apply this fable by recognizing the dangers of \"ganging up\" with a sibling or other family member to deceive or exploit ano"
     }
   ]

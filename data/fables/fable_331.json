@@ -2,8 +2,8 @@
   "id": "fable_331",
   "number": 331,
   "title": "The Bee and the Spider",
-  "theme": "Humility",
-  "shortMoral": "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
+  "theme": "Discernment",
+  "shortMoral": "The true measure of any skill is the real good it produces for others.",
   "summary": "This fable recounts a heated argument between a Bee and a Spider over which of them possesses superior artistic skill.",
   "audioFile": "fable_331.mp3",
   "imageFile": "fable_331.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Bee and the Spider\"?",
       "choices": [
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
-        "Seek the paramount importance of prudence and foresight in discerning the lesser of two evils.",
-        "Recognize vice of hypocrisy and malice, underscoring the virtue of discernment."
+        "Trying to force too much too fast can ruin a steady blessing.",
+        "The true measure of any skill is the real good it produces for others.",
+        "Biting the hand that pulls you from danger drives away your only rescue."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Bee and the Spider\" is: “Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.” — The core moral of \"The Bee and the Spider\" is that the true measure of worth, skill, or art lies not in its intricate construction, self-sufficiency, or the pride of its maker, but in its utility…"
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Bee and the Spider\" is: “The true measure of any skill is the real good it produces for others.” — The core moral of \"The Bee and the Spider\" is that the true measure of worth, skill, or art lies not in its intricate construction, self-sufficiency, or the pride of its maker, but in its utility…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Bee and the Spider\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Unity & Friendship — working together for the common good.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "This fable recounts a heated argument between a Bee and a Spider over which of them possesses superior artistic skill. In family life: A student can apply this fable by prioritizing helpful actions over self-serving accomplishments."
     }
   ]

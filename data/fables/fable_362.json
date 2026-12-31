@@ -3,7 +3,7 @@
   "number": 362,
   "title": "Honour, Prudence, and Pleasure",
   "theme": "Self-Control",
-  "shortMoral": "Remember the importance of temperance and the proper ordering of one's passions under the guidance of reason and virtue.",
+  "shortMoral": "Pleasure is a good guest on occasion, but a ruinous master of the household.",
   "summary": "This fable introduces three personified virtues—Honour, Prudence, and Pleasure—who decide to live together and manage a common household.",
   "audioFile": "fable_362.mp3",
   "imageFile": "fable_362.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Honour, Prudence, and Pleasure\"?",
       "choices": [
-        "A calm plan succeeds where brute force fails.",
-        "Reflect on the perils of disordered affection, partiality, and imprudence.",
-        "Remember the importance of temperance and the proper ordering of one's passions under the guidance of reason and virtue."
+        "Pleasure is a good guest on occasion, but a ruinous master of the household.",
+        "The tongue can build the finest good or cause the deepest harm.",
+        "Better to bend than to break."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"Honour, Prudence, and Pleasure\" is: “Remember the importance of temperance and the proper ordering of one's passions under the guidance of reason and virtue.” — The moral of this fable underscores the critical importance of temperance and the proper ordering of one's passions under the guidance of reason and virtue."
+      "answerIndex": 0,
+      "explanation": "The moral of \"Honour, Prudence, and Pleasure\" is: “Pleasure is a good guest on occasion, but a ruinous master of the household.” — The moral of this fable underscores the critical importance of temperance and the proper ordering of one's passions under the guidance of reason and virtue."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Honour, Prudence, and Pleasure\"?",
       "choices": [
-        "Perseverance — steady, faithful effort even when progress feels slow.",
         "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
         "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable introduces three personified virtues—Honour, Prudence, and Pleasure—who decide to live together and manage a common household. In family life: A student can apply this fable to how they manage their time and resources within the family."
     }
   ]

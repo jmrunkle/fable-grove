@@ -2,8 +2,8 @@
   "id": "fable_309",
   "number": 309,
   "title": "The Sorceress",
-  "theme": "Contentment",
-  "shortMoral": "Beware of the grave sin of superstition, the misuse of power, and the profound lack of prudence and proper ordering of one's desires.",
+  "theme": "Prudence",
+  "shortMoral": "Selfish superstition cannot bend the order of nature to serve a petty whim.",
   "summary": "This fable recounts the tale of an \"ill-natured Sorceress\" who, under the cloak of night, enters a dark wood to practice her fearful arts.",
   "audioFile": "fable_309.mp3",
   "imageFile": "fable_309.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Sorceress\"?",
       "choices": [
-        "Beware of the grave sin of superstition, the misuse of power, and the profound lack of prudence and proper ordering of one's desires.",
-        "Reflect on the mysterious and often paradoxical interplay of life, love, and death.",
-        "Recognize vice of uncontrolled anger and the virtue of temperance in the face of minor provocations."
+        "A bow kept always strung will snap; timely rest renews our strength.",
+        "Selfish superstition cannot bend the order of nature to serve a petty whim.",
+        "Do not mistake praise in a small room for readiness on a grand stage."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Sorceress\" is: “Beware of the grave sin of superstition, the misuse of power, and the profound lack of prudence and proper ordering of one's desires.” — The moral of \"The Sorceress\" primarily warns against the grave sin of superstition, the misuse of power, and the profound lack of prudence and proper ordering of one's desires."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Sorceress\" is: “Selfish superstition cannot bend the order of nature to serve a petty whim.” — The moral of \"The Sorceress\" primarily warns against the grave sin of superstition, the misuse of power, and the profound lack of prudence and proper ordering of one's desires."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Sorceress\"?",
       "choices": [
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Prudence — thinking ahead and weighing consequences before acting."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts the tale of an \"ill-natured Sorceress\" who, under the cloak of night, enters a dark wood to practice her fearful arts. In family life: A student might apply this fable by considering how they react to minor inconveniences or desires within the family."
     }
   ]

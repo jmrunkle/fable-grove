@@ -2,8 +2,8 @@
   "id": "fable_233",
   "number": 233,
   "title": "Travellers by the Sea-Side.",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Reflect on the dangers of presumption, the importance of prudence.",
+  "theme": "Discernment",
+  "shortMoral": "Things that look grand from afar often shrink to nothing up close.",
   "summary": "This fable introduces a group of Travellers journeying by the sea, who observe a large object in the distance through a hazy atmosphere.",
   "audioFile": "fable_233.mp3",
   "imageFile": "fable_233.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Travellers by the Sea-Side.\"?",
       "choices": [
-        "Recognize principle that those who inflict harm without cause may justly receive similar treatment.",
-        "About the dangers of rash judgment, the importance of empathy, and the profound influence of consequences on behavior.",
-        "Reflect on the dangers of presumption, the importance of prudence."
+        "Know your own limits before trying to copy the feats of the mighty.",
+        "United we stand, divided we fall.",
+        "Things that look grand from afar often shrink to nothing up close."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"Travellers by the Sea-Side.\" is: “Reflect on the dangers of presumption, the importance of prudence.” — The core moral of \"Travellers by the Sea-Side\" lies in the dangers of presumption, the importance of prudence, and the disappointment inherent in basing hopes on deceptive appearances rather than…"
+      "explanation": "The moral of \"Travellers by the Sea-Side.\" is: “Things that look grand from afar often shrink to nothing up close.” — The core moral of \"Travellers by the Sea-Side\" lies in the dangers of presumption, the importance of prudence, and the disappointment inherent in basing hopes on deceptive appearances rather than…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Travellers by the Sea-Side.\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Contentment — valuing real, present blessings over greed or illusion.",
         "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
       "answerIndex": 2,
       "explanation": "This fable introduces a group of Travellers journeying by the sea, who observe a large object in the distance through a hazy atmosphere. In in family life: A student might, in a hazy \"atmosphere,\" overhear a parent mention a possible trip or gift."

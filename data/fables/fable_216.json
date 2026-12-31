@@ -3,7 +3,7 @@
   "number": 216,
   "title": "A Boar Challenges an Ass",
   "theme": "Humility",
-  "shortMoral": "Speaks profoundly to the dangers of pride, the virtue of prudence, and the error of underestimating others.",
+  "shortMoral": "Never underestimate an opponent or expect trouble from only one direction.",
   "summary": "This fable recounts a heated exchange and subsequent challenge between a proud Boar and a seemingly unassuming Ass.",
   "audioFile": "fable_216.mp3",
   "imageFile": "fable_216.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"A Boar Challenges an Ass\"?",
       "choices": [
-        "Take heed of hypocrisy and the critical importance of integrity, where one's actions align with one's words.",
-        "Speaks profoundly to the dangers of pride, the virtue of prudence, and the error of underestimating others.",
-        "True strength protects what is right instead of twisting excuses for gain."
+        "Never underestimate an opponent or expect trouble from only one direction.",
+        "Show mercy to the harmless who injure no one and brighten the world.",
+        "A little help is worth a great deal of pity."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"A Boar Challenges an Ass\" is: “Speaks profoundly to the dangers of pride, the virtue of prudence, and the error of underestimating others.” — The moral of \"A Boar Challenges an Ass\" speaks profoundly to the dangers of pride, the virtue of prudence, and the error of underestimating others."
+      "answerIndex": 0,
+      "explanation": "The moral of \"A Boar Challenges an Ass\" is: “Never underestimate an opponent or expect trouble from only one direction.” — The moral of \"A Boar Challenges an Ass\" speaks profoundly to the dangers of pride, the virtue of prudence, and the error of underestimating others."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"A Boar Challenges an Ass\"?",
       "choices": [
         "Humility — knowing our true measure and resisting pride or vanity.",
         "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Perseverance — steady, faithful effort even when progress feels slow."
       ],
       "answerIndex": 0,
       "explanation": "This fable recounts a heated exchange and subsequent challenge between a proud Boar and a seemingly unassuming Ass. In family life: A student might observe a situation where an older sibling or parent, confident in their experience or authority, dismisses a younger sibling's idea"

@@ -2,8 +2,8 @@
   "id": "fable_352",
   "number": 352,
   "title": "The Spectacles",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Serves as a profound allegory for the diversity and subjectivity of human opinions.",
+  "theme": "Discernment",
+  "shortMoral": "Every person sees through their own lens, so hold your opinions with humble care.",
   "summary": "This fable recounts how Jupiter, in a moment of mirth, decided to grant humanity a remedy for its inherent short-sightedness.",
   "audioFile": "fable_352.mp3",
   "imageFile": "fable_352.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Spectacles\"?",
       "choices": [
-        "Seek the critical importance of discernment and the danger of judging solely by appearances.",
-        "Reflect on the virtues of diligence, prudence, and responsibility, while cautioning against the vice of sloth, often termed acedia.",
-        "Serves as a profound allegory for the diversity and subjectivity of human opinions."
+        "No honest defense can satisfy a bully who is bent on doing harm.",
+        "Every person sees through their own lens, so hold your opinions with humble care.",
+        "Vain badges of rank can become a fatal hindrance in danger."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Spectacles\" is: “Serves as a profound allegory for the diversity and subjectivity of human opinions.” — The fable of \"The Spectacles\" serves as a profound allegory for the diversity and subjectivity of human opinions, and the persistent human tendency to mistake one's own limited perspective for…"
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Spectacles\" is: “Every person sees through their own lens, so hold your opinions with humble care.” — The fable of \"The Spectacles\" serves as a profound allegory for the diversity and subjectivity of human opinions, and the persistent human tendency to mistake one's own limited perspective for…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Spectacles\"?",
       "choices": [
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Unity & Friendship — working together for the common good."
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable recounts how Jupiter, in a moment of mirth, decided to grant humanity a remedy for its inherent short-sightedness.."
     }
   ]

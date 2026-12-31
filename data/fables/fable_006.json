@@ -3,7 +3,7 @@
   "number": 6,
   "title": "The Wolf and the Lamb",
   "theme": "Justice",
-  "shortMoral": "A tyrant can always invent an excuse to harm the innocent.",
+  "shortMoral": "Any excuse will serve a tyrant.",
   "summary": "This fable recounts the encounter between a hungry Wolf and an innocent Lamb at a stream.",
   "audioFile": "fable_006.mp3",
   "imageFile": "fable_006.webp",
@@ -21,31 +21,31 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Wolf and the Lamb\"?",
       "choices": [
-        "Reflect on the critical importance of responsibility, diligence, and understanding the full scope of one's desires and blessings.",
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
-        "A tyrant can always invent an excuse to harm the innocent."
+        "One good turn deserves another.",
+        "Any excuse will serve a tyrant.",
+        "True brilliance endures the light of day, while false show shines only in the dark."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Wolf and the Lamb\" is: “A tyrant can always invent an excuse to harm the innocent.” — The moral of \"The Wolf and the Lamb\" profoundly speaks to the nature of injustice, the abuse of power, and the sin of calumny."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Wolf and the Lamb\" is: “Any excuse will serve a tyrant.” — The moral of \"The Wolf and the Lamb\" profoundly speaks to the nature of injustice, the abuse of power, and the sin of calumny."
     },
     {
       "question": "Why did the Wolf keep inventing new accusations against the Lamb?",
       "choices": [
-        "He had already decided to harm the Lamb and only wanted a pretext.",
         "He mistook the Lamb for another animal from a distant flock.",
-        "He was sincerely trying to solve a mystery about the stream."
+        "He was sincerely trying to solve a mystery about the stream.",
+        "He had already decided to harm the Lamb and only wanted a pretext."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "Even when the Lamb disproved each charge, the Wolf's malice turned to another false excuse."
     },
     {
       "question": "Which injustices does the exposition emphasize in this fable?",
       "choices": [
+        "Impatience and lack of preparation before winter.",
         "Abuse of power and calumny (false accusation).",
-        "Careless spending and foolish pride in clothing.",
-        "Impatience and lack of preparation before winter."
+        "Careless spending and foolish pride in clothing."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "A malevolent will can twist truth itself to justify harming someone weaker."
     }
   ]

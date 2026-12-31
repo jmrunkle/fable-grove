@@ -2,8 +2,8 @@
   "id": "fable_050",
   "number": 50,
   "title": "The Earthen Pot and the Pot of Brass",
-  "theme": "Discernment",
-  "shortMoral": "Seek the profound wisdom of understanding one's own limitations and vulnerabilities, and exercising prudence in choosing companions.",
+  "theme": "Prudence",
+  "shortMoral": "Equals make the best companions.",
   "summary": "This fable introduces us to two pots, one crafted from humble earthenware and the other from sturdy brass, both caught in the treacherous currents of an overflowing river.",
   "audioFile": "fable_050.mp3",
   "imageFile": "fable_050.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Earthen Pot and the Pot of Brass\"?",
       "choices": [
-        "Seek the profound wisdom of understanding one's own limitations and vulnerabilities, and exercising prudence in choosing companions.",
-        "Thankfulness turns our eyes from what we lack to the blessings we hold.",
-        "Guard against theft, deception, and complicity in sin, demonstrating that evasive language cannot hide moral culpability."
+        "Better to starve free than to be a fat slave.",
+        "Equals make the best companions.",
+        "In shared wrongdoing, the slow and weak often pay while the nimble escape."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Earthen Pot and the Pot of Brass\" is: “Seek the profound wisdom of understanding one's own limitations and vulnerabilities, and exercising prudence in choosing companions.” — The core moral of \"The Earthen Pot and the Pot of Brass\" is the profound wisdom of understanding one's own limitations and vulnerabilities, and exercising prudence in choosing companions…"
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Earthen Pot and the Pot of Brass\" is: “Equals make the best companions.” — The core moral of \"The Earthen Pot and the Pot of Brass\" is the profound wisdom of understanding one's own limitations and vulnerabilities, and exercising prudence in choosing companions…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Earthen Pot and the Pot of Brass\"?",
       "choices": [
-        "Unity & Friendship — working together for the common good.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable introduces us to two pots, one crafted from humble earthenware and the other from sturdy brass, both caught in the treacherous currents of an overflowing river. In family life: A younger child (earthen pot) who is more susceptible to peer pressure or unsuitable media m"
     }
   ]

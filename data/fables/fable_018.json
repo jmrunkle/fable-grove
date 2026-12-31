@@ -2,8 +2,8 @@
   "id": "fable_018",
   "number": 18,
   "title": "The Countryman and the Snake",
-  "theme": "Gratitude",
-  "shortMoral": "Take heed of extending unconditional kindness to those who possess an inherent and unchangeable evil nature.",
+  "theme": "Prudence",
+  "shortMoral": "Kindness will not change a wicked nature.",
   "summary": "This fable recounts the tale of a benevolent Countryman who, on a bitter winter's day, discovers a Snake near death from the cold.",
   "audioFile": "fable_018.mp3",
   "imageFile": "fable_018.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Countryman and the Snake\"?",
       "choices": [
-        "Take heed of extending unconditional kindness to those who possess an inherent and unchangeable evil nature.",
-        "Recognize profound barriers to true reconciliation and peace when deep, unatoned harms remain.",
-        "Reflect on the perils of disordered affection, partiality, and imprudence."
+        "Do not take ill treatment personally from those who cannot even get along with their own kind.",
+        "Know your own limits before trying to copy the feats of the mighty.",
+        "Kindness will not change a wicked nature."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Countryman and the Snake\" is: “Take heed of extending unconditional kindness to those who possess an inherent and unchangeable evil nature.” — The moral of \"The Countryman and the Snake\" is a timeless warning against extending unconditional kindness to those who possess an inherent and unchangeable evil nature, for their gratitude cannot…"
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Countryman and the Snake\" is: “Kindness will not change a wicked nature.” — The moral of \"The Countryman and the Snake\" is a timeless warning against extending unconditional kindness to those who possess an inherent and unchangeable evil nature, for their gratitude cannot…"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Countryman and the Snake\"?",
       "choices": [
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
       "answerIndex": 1,
       "explanation": "This fable recounts the tale of a benevolent Countryman who, on a bitter winter's day, discovers a Snake near death from the cold. In family life: This fable teaches us to exercise prudence in who we allow into the sanctity of our homes and influence our children."

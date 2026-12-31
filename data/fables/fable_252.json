@@ -2,8 +2,8 @@
   "id": "fable_252",
   "number": 252,
   "title": "The Eagle and the Owl",
-  "theme": "Truth & Honesty",
-  "shortMoral": "Beware the dangers of self-deception, vanity, and subjective bias.",
+  "theme": "Humility",
+  "shortMoral": "Fond pride can color our descriptions so brightly that no one else sees the truth.",
   "summary": "This fable recounts the story of an Eagle and an Owl who, after much contention, decide to become allies and swear not to harm each other's young.",
   "audioFile": "fable_252.mp3",
   "imageFile": "fable_252.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Eagle and the Owl\"?",
       "choices": [
-        "Beware the dangers of short-sighted solutions, the futility of trying to escape responsibility through illicit means.",
-        "Beware the dangers of self-deception, vanity, and subjective bias.",
-        "Reflect on the affirmation of duty, honor, and noble sacrifice over a life solely dedicated to physical comfort and self-preservation."
+        "He who has no loyalty to either side will be trusted by neither.",
+        "Fond pride can color our descriptions so brightly that no one else sees the truth.",
+        "Foolish wagers made in excess take sharp wit to untangle in the light of day."
       ],
       "answerIndex": 1,
-      "explanation": "The moral of \"The Eagle and the Owl\" is: “Beware the dangers of self-deception, vanity, and subjective bias.” — The moral of \"The Eagle and the Owl\" highlights the dangers of self-deception, vanity, and subjective bias, which can lead to miscommunication, rash judgment, and unintended harm."
+      "explanation": "The moral of \"The Eagle and the Owl\" is: “Fond pride can color our descriptions so brightly that no one else sees the truth.” — The moral of \"The Eagle and the Owl\" highlights the dangers of self-deception, vanity, and subjective bias, which can lead to miscommunication, rash judgment, and unintended harm."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Eagle and the Owl\"?",
       "choices": [
         "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Humility — knowing our true measure and resisting pride or vanity.",
         "Contentment — valuing real, present blessings over greed or illusion."
       ],
       "answerIndex": 1,

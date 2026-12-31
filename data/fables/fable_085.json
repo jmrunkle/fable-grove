@@ -2,8 +2,8 @@
   "id": "fable_085",
   "number": 85,
   "title": "The Mice in Council",
-  "theme": "Self-Control",
-  "shortMoral": "Recognize that it is easy to propose grand solutions, but much more difficult and often dangerous to execute them.",
+  "theme": "Prudence",
+  "shortMoral": "Easier said than done; a bold plan means little if no one dares carry it out.",
   "summary": "This fable recounts the dilemma of a community of mice living in a large country-house.",
   "audioFile": "fable_085.mp3",
   "imageFile": "fable_085.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Mice in Council\"?",
       "choices": [
-        "Recognize that it is easy to propose grand solutions, but much more difficult and often dangerous to execute them.",
-        "Take to heart timeless wisdom, primarily cautioning against the vice of pride and extolling the virtues of humility, prudence.",
-        "Recognize virtue of prudence and the superior value of quality, diligent care over hasty quantity."
+        "Easier said than done; a bold plan means little if no one dares carry it out.",
+        "Choose leaders for wisdom and strength, not for fine plumage.",
+        "Things that look grand from afar often shrink to nothing up close."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Mice in Council\" is: “Recognize that it is easy to propose grand solutions, but much more difficult and often dangerous to execute them.” — The core moral of \"The Mice in Council\" emphasizes that it is easy to propose grand solutions, but much more difficult and often dangerous to execute them."
+      "explanation": "The moral of \"The Mice in Council\" is: “Easier said than done; a bold plan means little if no one dares carry it out.” — The core moral of \"The Mice in Council\" emphasizes that it is easy to propose grand solutions, but much more difficult and often dangerous to execute them."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Mice in Council\"?",
       "choices": [
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
       "answerIndex": 0,
       "explanation": "This fable recounts the dilemma of a community of mice living in a large country-house. In in family life: Imagine a family discussing a shared household responsibility, such as organizing a notoriously cluttered garage or planning a difficult home repair."

@@ -2,8 +2,8 @@
   "id": "fable_314",
   "number": 314,
   "title": "The Frog and the Hen",
-  "theme": "Discernment",
-  "shortMoral": "Seek the admonition against idle criticism, especially from those who themselves contribute nothing of worth.",
+  "theme": "Humility",
+  "shortMoral": "Do not mock a small useful deed when you contribute nothing yourself.",
   "summary": "This fable introduces us to a boisterous Hen, whose triumphant cackling disturbs the peace of a nearby Frog.",
   "audioFile": "fable_314.mp3",
   "imageFile": "fable_314.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Frog and the Hen\"?",
       "choices": [
-        "Recognize virtues of perseverance, practical wisdom, and the effective use of small.",
-        "Beware of the danger of disordered appetites and the human tendency to prefer lower, immediate, or base pleasures over higher.",
-        "Seek the admonition against idle criticism, especially from those who themselves contribute nothing of worth."
+        "Refusing to help a companion in need may cost you their help when you need it most.",
+        "Empty show cannot hide poverty of substance when the truth is laid bare.",
+        "Do not mock a small useful deed when you contribute nothing yourself."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Frog and the Hen\" is: “Seek the admonition against idle criticism, especially from those who themselves contribute nothing of worth.” — The core moral of \"The Frog and the Hen\" is the admonition against idle criticism, especially from those who themselves contribute nothing of worth."
+      "explanation": "The moral of \"The Frog and the Hen\" is: “Do not mock a small useful deed when you contribute nothing yourself.” — The core moral of \"The Frog and the Hen\" is the admonition against idle criticism, especially from those who themselves contribute nothing of worth."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Frog and the Hen\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
         "Humility — knowing our true measure and resisting pride or vanity.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
         "Gratitude — appreciating our own gifts instead of complaining or envying others."
       ],
       "answerIndex": 0,

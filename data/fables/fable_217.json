@@ -3,7 +3,7 @@
   "number": 217,
   "title": "The Ass and the Lion Hunting",
   "theme": "Humility",
-  "shortMoral": "Recognize virtues of humility and self-knowledge, contrasting them with the vices of pride and vanity.",
+  "shortMoral": "Making a loud noise does not make you fierce to those who know who you are.",
   "summary": "This fable recounts the tale of a Lion who enlists an Ass as a hunting companion.",
   "audioFile": "fable_217.mp3",
   "imageFile": "fable_217.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Ass and the Lion Hunting\"?",
       "choices": [
-        "Recognize virtues of humility and self-knowledge, contrasting them with the vices of pride and vanity.",
-        "Challenges our natural human desire for justice, particularly regarding the distribution of earthly goods.",
-        "Remember the importance of prudence, temperance, and the wise stewardship of one's resources."
+        "Making a loud noise does not make you fierce to those who know who you are.",
+        "Betrayal by a trusted guardian is far worse than an attack by an open foe.",
+        "Travel and fashion cannot make a fool wise; true refinement comes from virtue."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Ass and the Lion Hunting\" is: “Recognize virtues of humility and self-knowledge, contrasting them with the vices of pride and vanity.” — The moral of \"The Ass and the Lion Hunting\" underscores the virtues of humility and self-knowledge, contrasting them with the vices of pride and vanity."
+      "explanation": "The moral of \"The Ass and the Lion Hunting\" is: “Making a loud noise does not make you fierce to those who know who you are.” — The moral of \"The Ass and the Lion Hunting\" underscores the virtues of humility and self-knowledge, contrasting them with the vices of pride and vanity."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Ass and the Lion Hunting\"?",
       "choices": [
-        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
         "Contentment — valuing real, present blessings over greed or illusion.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts the tale of a Lion who enlists an Ass as a hunting companion. In family life: A student can apply this fable by reflecting on their contributions to family chores or projects."
     }
   ]

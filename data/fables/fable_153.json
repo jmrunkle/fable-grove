@@ -3,7 +3,7 @@
   "number": 153,
   "title": "The Hare and the Hound",
   "theme": "Perseverance",
-  "shortMoral": "Diligence and patience succeed where overconfidence or laziness fail.",
+  "shortMoral": "Incentive makes all the difference; necessity runs faster than mere habit.",
   "summary": "This fable recounts the tale of a vigorous chase between a hunting dog and a nimble hare.",
   "audioFile": "fable_153.mp3",
   "imageFile": "fable_153.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Hare and the Hound\"?",
       "choices": [
-        "Wisdom looks past outward show to what is genuinely good and useful.",
-        "Seek the profound virtue of sacrificial love, particularly parental duty, and the deep joy found in self-giving.",
-        "Diligence and patience succeed where overconfidence or laziness fail."
+        "Incentive makes all the difference; necessity runs faster than mere habit.",
+        "As you treat others, so you may expect to be treated yourself.",
+        "Trying to outsmart fate through anxious fear can bring about the very harm you dread."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Hare and the Hound\" is: “Diligence and patience succeed where overconfidence or laziness fail.” — The enduring moral of \"The Hare and the Hound\" lies in the profound impact of one's motivation and the stakes involved on the intensity and perseverance of effort."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Hare and the Hound\" is: “Incentive makes all the difference; necessity runs faster than mere habit.” — The enduring moral of \"The Hare and the Hound\" lies in the profound impact of one's motivation and the stakes involved on the intensity and perseverance of effort."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Hare and the Hound\"?",
       "choices": [
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Perseverance — steady, faithful effort even when progress feels slow."
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "This fable recounts the tale of a vigorous chase between a hunting dog and a nimble hare. In in family life: A student might be asked to help with household chores."
     }
   ]

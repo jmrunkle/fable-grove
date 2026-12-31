@@ -3,7 +3,7 @@
   "number": 195,
   "title": "The Fowler and the Lark",
   "theme": "Justice",
-  "shortMoral": "Reflect on the severe consequences that can arise from even small transgressions.",
+  "shortMoral": "Even a small trespass can carry a steep price when mercy is absent.",
   "summary": "This fable recounts the stark encounter between a small Lark and a human Fowler.",
   "audioFile": "fable_195.mp3",
   "imageFile": "fable_195.webp",
@@ -21,17 +21,17 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Fowler and the Lark\"?",
       "choices": [
-        "Reflect on the destructive nature of greed and the necessity of justice, particularly distributive justice.",
-        "Reflect on the severe consequences that can arise from even small transgressions.",
-        "Dishonesty and flattery break trust; sincerity endures."
+        "Even a small trespass can carry a steep price when mercy is absent.",
+        "Do not grasp at too much at once, or greed will trap your own hand.",
+        "We often blame luck for troubles caused by our own carelessness."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Fowler and the Lark\" is: “Reflect on the severe consequences that can arise from even small transgressions.” — The moral of \"The Fowler and the Lark\" speaks to the severe consequences that can arise from even small transgressions, especially when those in power exhibit a complete lack of mercy and compassion."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Fowler and the Lark\" is: “Even a small trespass can carry a steep price when mercy is absent.” — The moral of \"The Fowler and the Lark\" speaks to the severe consequences that can arise from even small transgressions, especially when those in power exhibit a complete lack of mercy and compassion."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Fowler and the Lark\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
+        "Discernment — judging true worth instead of being fooled by appearances.",
         "Justice — fairness, kindness, and refusing to abuse power over the weak.",
         "Perseverance — steady, faithful effort even when progress feels slow."
       ],

@@ -3,7 +3,7 @@
   "number": 339,
   "title": "The Traveller",
   "theme": "Justice",
-  "shortMoral": "Reflect on the virtue of universal charity and a just regard for all creation.",
+  "shortMoral": "True kindness respects the gentle and weak, not only those we fear.",
   "summary": "This fable introduces us to a lone traveller who encounters two very different sets of creatures on his journey.",
   "audioFile": "fable_339.mp3",
   "imageFile": "fable_339.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Traveller\"?",
       "choices": [
-        "Reflect on the indispensable need for wisdom, prudence, and proper guidance to direct one's strength, talents.",
-        "About the dangers of false courage, pride, and speaking ill of others from a position of unearned security.",
-        "Reflect on the virtue of universal charity and a just regard for all creation."
+        "True kindness respects the gentle and weak, not only those we fear.",
+        "Do not try to imitate graces that do not fit your own nature.",
+        "False confidence born of mistaking another's strength for your own leads to ruin."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Traveller\" is: “Reflect on the virtue of universal charity and a just regard for all creation.” — The core moral of \"The Traveller\" lies in the virtue of universal charity and a just regard for all creation, warning against selective compassion driven by self-preservation or perceived importance."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Traveller\" is: “True kindness respects the gentle and weak, not only those we fear.” — The core moral of \"The Traveller\" lies in the virtue of universal charity and a just regard for all creation, warning against selective compassion driven by self-preservation or perceived importance."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Traveller\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Justice — fairness, kindness, and refusing to abuse power over the weak."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable introduces us to a lone traveller who encounters two very different sets of creatures on his journey. In family life: A student might, for example, be meticulously careful in their interactions with a strict parent or an older sibling who holds some authority or…"
     }
   ]

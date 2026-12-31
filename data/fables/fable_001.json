@@ -22,8 +22,8 @@
       "question": "What is the main moral of \"The Two Frogs\"?",
       "choices": [
         "Look before you leap.",
-        "Brilliantly exposes the vice of pride and the folly of contention.",
-        "Remember the importance of prudence, truthfulness, and the grave sin of deception."
+        "Biting the hand that pulls you from danger drives away your only rescue.",
+        "Be grateful for your own gifts instead of envying what others have."
       ],
       "answerIndex": 0,
       "explanation": "The moral of \"The Two Frogs\" is: “Look before you leap.” — The central moral of \"The Two Frogs\" underscores the cardinal virtue of prudence, which guides us to discern our true good in every circumstance and to choose the right means of achieving it."
@@ -31,19 +31,19 @@
     {
       "question": "Why did the second Frog hesitate before jumping into the cool well?",
       "choices": [
-        "He thought the water inside the well looked muddy and bitter.",
         "He wanted to invite more animals from the forest to join them first.",
-        "He worried that if the well dried up, they would be trapped with no way out."
+        "He worried that if the well dried up, they would be trapped with no way out.",
+        "He thought the water inside the well looked muddy and bitter."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "The cautious Frog practiced foresight by looking beyond immediate comfort to a possible trap."
     },
     {
       "question": "Which cardinal virtue does the exposition highlight in this fable?",
       "choices": [
         "Prudence — discerning the true good and choosing the right means.",
-        "Ambition — seeking the deepest well in the entire countryside.",
-        "Boldness — acting quickly before others can take the best spot."
+        "Boldness — acting quickly before others can take the best spot.",
+        "Ambition — seeking the deepest well in the entire countryside."
       ],
       "answerIndex": 0,
       "explanation": "Prudence is called the 'charioteer of the virtues' because it guides decisions with foresight and circumspection."

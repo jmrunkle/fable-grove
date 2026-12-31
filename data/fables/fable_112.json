@@ -3,7 +3,7 @@
   "number": 112,
   "title": "Mercury And The Woodman",
   "theme": "Truth & Honesty",
-  "shortMoral": "Champions the virtue of truthfulness and condemns the vice of dishonesty and greed.",
+  "shortMoral": "Honesty is the best policy.",
   "summary": "This fable recounts the tale of two woodmen and their encounters with the god Mercury.",
   "audioFile": "fable_112.mp3",
   "imageFile": "fable_112.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Mercury And The Woodman\"?",
       "choices": [
-        "Recognize destructive consequences of avarice, presumption, and a lack of fraternal charity.",
-        "Particularly with a goose characterized as \"affected, empty, vain,\" strongly condemns pride, pretense, and the lack of humility.",
-        "Champions the virtue of truthfulness and condemns the vice of dishonesty and greed."
+        "Nothing escapes the master's eye.",
+        "Honesty is the best policy.",
+        "Do not let gentle speech and a scholarly mask fool you into stepping outside safety."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"Mercury And The Woodman\" is: “Champions the virtue of truthfulness and condemns the vice of dishonesty and greed.” — The core moral of \"Mercury and the Woodman\" champions the virtue of truthfulness and condemns the vice of dishonesty and greed."
+      "answerIndex": 1,
+      "explanation": "The moral of \"Mercury And The Woodman\" is: “Honesty is the best policy.” — The core moral of \"Mercury and the Woodman\" champions the virtue of truthfulness and condemns the vice of dishonesty and greed."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Mercury And The Woodman\"?",
       "choices": [
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
       "answerIndex": 1,
       "explanation": "This fable recounts the tale of two woodmen and their encounters with the god Mercury. In family life: A student can apply this fable by practicing honesty and respecting the possessions of siblings and parents."

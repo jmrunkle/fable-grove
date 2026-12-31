@@ -3,7 +3,7 @@
   "number": 267,
   "title": "The Bee and the Fly",
   "theme": "Self-Control",
-  "shortMoral": "Guard against pride, uncontrolled anger, and rashness, while commending humility, temperance, and discretion.",
+  "shortMoral": "Modest gifts used with discretion beat great powers wasted in anger.",
   "summary": "This fable recounts a heated encounter between a proud Bee and a humble Fly.",
   "audioFile": "fable_267.mp3",
   "imageFile": "fable_267.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Bee and the Fly\"?",
       "choices": [
-        "Reflect on the importance of prudence, discernment.",
-        "Remember the importance of prudence and wisdom.",
-        "Guard against pride, uncontrolled anger, and rashness, while commending humility, temperance, and discretion."
+        "Do not trust flatterers.",
+        "Modest gifts used with discretion beat great powers wasted in anger.",
+        "The weakest part often makes the loudest complaint."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Bee and the Fly\" is: “Guard against pride, uncontrolled anger, and rashness, while commending humility, temperance, and discretion.” — The moral of \"The Bee and the Fly\" strongly condemns pride, uncontrolled anger, and rashness, while commending humility, temperance, and discretion."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Bee and the Fly\" is: “Modest gifts used with discretion beat great powers wasted in anger.” — The moral of \"The Bee and the Fly\" strongly condemns pride, uncontrolled anger, and rashness, while commending humility, temperance, and discretion."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Bee and the Fly\"?",
       "choices": [
         "Self-Control — mastering impulses, anger, and appetite with calm reason.",
-        "Unity & Friendship — working together for the common good.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Prudence — thinking ahead and weighing consequences before acting."
       ],
       "answerIndex": 0,
       "explanation": "This fable recounts a heated encounter between a proud Bee and a humble Fly.."

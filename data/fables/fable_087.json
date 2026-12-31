@@ -3,7 +3,7 @@
   "number": 87,
   "title": "The Creaking Wheel",
   "theme": "Humility",
-  "shortMoral": "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
+  "shortMoral": "The weakest part often makes the loudest complaint.",
   "summary": "This fable introduces a coachman who notices that one of the wheels of his coach is making a significant amount of noise.",
   "audioFile": "fable_087.mp3",
   "imageFile": "fable_087.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Creaking Wheel\"?",
       "choices": [
-        "Reflect on the dangers of vanity, hypocrisy, and prioritizing superficial appearances over truth and substance.",
-        "Recognize virtue of fortitude and the perils of irresolution.",
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth."
+        "The weakest part often makes the loudest complaint.",
+        "Clever loopholes cannot excuse breaking a solemn promise.",
+        "True kindness respects the gentle and weak, not only those we fear."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Creaking Wheel\" is: “Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.” — The core moral of \"The Creaking Wheel\" is that those who are weakest, least effective, or most deficient often make the most noise, complain the loudest, or seek the most attention."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Creaking Wheel\" is: “The weakest part often makes the loudest complaint.” — The core moral of \"The Creaking Wheel\" is that those who are weakest, least effective, or most deficient often make the most noise, complain the loudest, or seek the most attention."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Creaking Wheel\"?",
       "choices": [
         "Humility — knowing our true measure and resisting pride or vanity.",
-        "Perseverance — steady, faithful effort even when progress feels slow.",
-        "Prudence — thinking ahead and weighing consequences before acting."
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Discernment — judging true worth instead of being fooled by appearances."
       ],
       "answerIndex": 0,
       "explanation": "This fable introduces a coachman who notices that one of the wheels of his coach is making a significant amount of noise. In family life: A student might observe this fable at play if a sibling consistently complains loudly about their assigned chores, making a big fuss and deman"

@@ -3,7 +3,7 @@
   "number": 388,
   "title": "The Peacock",
   "theme": "Humility",
-  "shortMoral": "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.",
+  "shortMoral": "Pomp and show can weigh you down until you lose the agility that once served you.",
   "summary": "This fable tells the story of a Peacock who was initially distinguished only by a small crest.",
   "audioFile": "fable_388.mp3",
   "imageFile": "fable_388.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Peacock\"?",
       "choices": [
-        "Beware the dangers of short-sighted solutions, the futility of trying to escape responsibility through illicit means.",
-        "Seek the critical importance of inner substance, wisdom, and virtue over mere outward appearance or superficial grandeur.",
-        "Pride blinds us and invites a fall, whereas humility keeps us grounded in truth."
+        "Taking pleasure in an enemy's ruin does not lighten your own disaster.",
+        "Pomp and show can weigh you down until you lose the agility that once served you.",
+        "Never act in blind haste before knowing all the facts."
       ],
-      "answerIndex": 2,
-      "explanation": "The moral of \"The Peacock\" is: “Pride blinds us and invites a fall, whereas humility keeps us grounded in truth.” — The moral of \"The Peacock\" is a stern warning against the sin of vanity and ostentation, illustrating how an excessive desire for superficial glory can lead to a loss of true capability and dignity."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Peacock\" is: “Pomp and show can weigh you down until you lose the agility that once served you.” — The moral of \"The Peacock\" is a stern warning against the sin of vanity and ostentation, illustrating how an excessive desire for superficial glory can lead to a loss of true capability and dignity."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Peacock\"?",
       "choices": [
-        "Humility — knowing our true measure and resisting pride or vanity.",
-        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
-        "Discernment — judging true worth instead of being fooled by appearances."
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Unity & Friendship — working together for the common good.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable tells the story of a Peacock who was initially distinguished only by a small crest. In in family life: A student might apply this fable by not seeking excessive praise or attention for simple chores or duties."
     }
   ]

@@ -2,8 +2,8 @@
   "id": "fable_128",
   "number": 128,
   "title": "The Man and the Foxes",
-  "theme": "Justice",
-  "shortMoral": "Take heed of unchecked anger and disproportionate vengeance, which often lead to self-inflicted harm and greater suffering.",
+  "theme": "Self-Control",
+  "shortMoral": "Cruel revenge often burns the one who lights the match.",
   "summary": "This fable recounts the tale of a Man who, having suffered repeated damage to his vines and orchards by foxes, eventually traps one of the culprits.",
   "audioFile": "fable_128.mp3",
   "imageFile": "fable_128.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Man and the Foxes\"?",
       "choices": [
-        "Recognize virtue of prudence and the vices of insolence and servile flattery, especially in interactions with those in power.",
-        "Take heed of unchecked anger and disproportionate vengeance, which often lead to self-inflicted harm and greater suffering.",
-        "Recognize dangerous nature of malice, spite, and the imprudent desire for destructive power."
+        "Cruel revenge often burns the one who lights the match.",
+        "Heaven helps those who help themselves.",
+        "People readily condemn in others the very things they excuse in themselves."
       ],
-      "answerIndex": 1,
-      "explanation": "The moral of \"The Man and the Foxes\" is: “Take heed of unchecked anger and disproportionate vengeance, which often lead to self-inflicted harm and greater suffering.” — The moral of \"The Man and the Foxes\" is a stark warning against unchecked anger and disproportionate vengeance, which often lead to self-inflicted harm and greater suffering."
+      "answerIndex": 0,
+      "explanation": "The moral of \"The Man and the Foxes\" is: “Cruel revenge often burns the one who lights the match.” — The moral of \"The Man and the Foxes\" is a stark warning against unchecked anger and disproportionate vengeance, which often lead to self-inflicted harm and greater suffering."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Man and the Foxes\"?",
       "choices": [
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Prudence — thinking ahead and weighing consequences before acting."
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "explanation": "This fable recounts the tale of a Man who, having suffered repeated damage to his vines and orchards by foxes, eventually traps one of the culprits. In family life: When a sibling or family member accidentally or intentionally damages something you own, it's easy to react with an"
     }
   ]

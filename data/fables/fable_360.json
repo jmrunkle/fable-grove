@@ -3,7 +3,7 @@
   "number": 360,
   "title": "The Two Thieves and the Bear",
   "theme": "Justice",
-  "shortMoral": "Take to heart timeless truths concerning the nature of sin, justice.",
+  "shortMoral": "Wrongdoing in the dark often walks straight into an unexpected trap.",
   "summary": "This fable recounts the ill-fated scheme of two thieves who set out to steal a calf from an ox’s stall.",
   "audioFile": "fable_360.mp3",
   "imageFile": "fable_360.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Two Thieves and the Bear\"?",
       "choices": [
-        "Take to heart timeless truths concerning the nature of sin, justice.",
-        "Recognize destructive nature of irrational fear and anxiety, and the lack of prudence and fortitude in the face of perceived.",
-        "Particularly with a goose characterized as \"affected, empty, vain,\" strongly condemns pride, pretense, and the lack of humility."
+        "Wrongdoing in the dark often walks straight into an unexpected trap.",
+        "A small home filled with true friends is richer than a grand mansion without them.",
+        "Question inviting advice when the adviser stands to profit from your step."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"The Two Thieves and the Bear\" is: “Take to heart timeless truths concerning the nature of sin, justice.” — The moral of \"The Two Thieves and the Bear\" resounds with timeless truths concerning the nature of sin, justice, and the inevitable consequences of choosing a path contrary to virtue."
+      "explanation": "The moral of \"The Two Thieves and the Bear\" is: “Wrongdoing in the dark often walks straight into an unexpected trap.” — The moral of \"The Two Thieves and the Bear\" resounds with timeless truths concerning the nature of sin, justice, and the inevitable consequences of choosing a path contrary to virtue."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Two Thieves and the Bear\"?",
       "choices": [
-        "Discernment — judging true worth instead of being fooled by appearances.",
-        "Contentment — valuing real, present blessings over greed or illusion.",
-        "Justice — fairness, kindness, and refusing to abuse power over the weak."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "This fable recounts the ill-fated scheme of two thieves who set out to steal a calf from an ox’s stall. In family life: A student might be tempted to secretly take a sibling's toy, use a parent's electronic device without permission, or even take a small sum of money…"
     }
   ]

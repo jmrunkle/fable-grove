@@ -3,7 +3,7 @@
   "number": 169,
   "title": "The Dog Invited to Supper",
   "theme": "Truth & Honesty",
-  "shortMoral": "Beware the dangers of two principal vices: intemperate desire, specifically gluttony, and the subsequent sin of vainglory or lying.",
+  "shortMoral": "Greed invites embarrassment, and boasting tries in vain to cover it up.",
   "summary": "This fable introduces us to a rich man's dog who, witnessing elaborate preparations for a grand supper, decides to invite a friend of his own to partake in the unexpected bounty.",
   "audioFile": "fable_169.mp3",
   "imageFile": "fable_169.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Dog Invited to Supper\"?",
       "choices": [
-        "Beware the dangers of two principal vices: intemperate desire, specifically gluttony, and the subsequent sin of vainglory or lying.",
-        "The Tuna's final utterance reveals a profound moral failing: the sin of Schadenfreude, or a vengeful joy in another's suffering.",
-        "Take to heart profound moral insights, particularly concerning prudence, true freedom, and contentment."
+        "Deep, unhealed injuries cannot be erased by polite words alone.",
+        "Greed invites embarrassment, and boasting tries in vain to cover it up.",
+        "Even the tiniest contribution matters when joined with others for a noble purpose."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Dog Invited to Supper\" is: “Beware the dangers of two principal vices: intemperate desire, specifically gluttony, and the subsequent sin of vainglory or lying.” — This fable powerfully illustrates the dangers of two principal vices: intemperate desire, specifically gluttony, and the subsequent sin of vainglory or lying."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Dog Invited to Supper\" is: “Greed invites embarrassment, and boasting tries in vain to cover it up.” — This fable powerfully illustrates the dangers of two principal vices: intemperate desire, specifically gluttony, and the subsequent sin of vainglory or lying."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Dog Invited to Supper\"?",
       "choices": [
-        "Self-Control — mastering impulses, anger, and appetite with calm reason.",
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
-        "Contentment — valuing real, present blessings over greed or illusion."
+        "Contentment — valuing real, present blessings over greed or illusion.",
+        "Humility — knowing our true measure and resisting pride or vanity."
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "This fable introduces us to a rich man's dog who, witnessing elaborate preparations for a grand supper, decides to invite a friend of his own to partake in the unexpected bounty. This fable offers valuable lessons applicable to various aspects of a student's life:"
     }
   ]

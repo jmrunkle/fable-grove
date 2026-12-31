@@ -2,8 +2,8 @@
   "id": "fable_344",
   "number": 344,
   "title": "The Wolf and the Shepherds",
-  "theme": "Prudence",
-  "shortMoral": "Reflect on the sin of hypocrisy and rash judgment, particularly the vice of condemning in others what one practices oneself.",
+  "theme": "Truth & Honesty",
+  "shortMoral": "People readily condemn in others the very things they excuse in themselves.",
   "summary": "This fable recounts the observation of a hungry Wolf who peers into a shepherd's hut.",
   "audioFile": "fable_344.mp3",
   "imageFile": "fable_344.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Wolf and the Shepherds\"?",
       "choices": [
-        "Reflect on the sin of hypocrisy and rash judgment, particularly the vice of condemning in others what one practices oneself.",
-        "Seek the virtue of gratitude and contentment, contrasting sharply with the vices of envy and ingratitude.",
-        "Wisdom looks past outward show to what is genuinely good and useful."
+        "Foolish passion can disarm even the strongest.",
+        "People readily condemn in others the very things they excuse in themselves.",
+        "We would keep quieter about others' faults if we had to list our own first."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Wolf and the Shepherds\" is: “Reflect on the sin of hypocrisy and rash judgment, particularly the vice of condemning in others what one practices oneself.” — The core moral of \"The Wolf and the Shepherds\" lies in the sin of hypocrisy and rash judgment, particularly the vice of condemning in others what one practices oneself."
+      "answerIndex": 1,
+      "explanation": "The moral of \"The Wolf and the Shepherds\" is: “People readily condemn in others the very things they excuse in themselves.” — The core moral of \"The Wolf and the Shepherds\" lies in the sin of hypocrisy and rash judgment, particularly the vice of condemning in others what one practices oneself."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Wolf and the Shepherds\"?",
       "choices": [
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Humility — knowing our true measure and resisting pride or vanity.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
         "Truth & Honesty — speaking plainly and seeing past flattery or deceit."
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "This fable recounts the observation of a hungry Wolf who peers into a shepherd's hut. In family life: A student might apply this fable by reflecting on how they interact with siblings or parents."
     }
   ]

@@ -2,8 +2,8 @@
   "id": "fable_234",
   "number": 234,
   "title": "The Mules Laden with Corn and Gold",
-  "theme": "Humility",
-  "shortMoral": "Beware the dangers of pride, avarice, and attachment to worldly goods.",
+  "theme": "Contentment",
+  "shortMoral": "High wealth attracts danger, while humble simplicity travels in safety.",
   "summary": "This fable tells the story of two mules traveling a dangerous road. One mule proudly carries a heavy burden of gold, delighting in the jingling of his bells and his perceived importance.",
   "audioFile": "fable_234.mp3",
   "imageFile": "fable_234.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Mules Laden with Corn and Gold\"?",
       "choices": [
-        "Beware the dangers of pride, avarice, and attachment to worldly goods.",
-        "Diligence and patience succeed where overconfidence or laziness fail.",
-        "Guard against theft, deception, and complicity in sin, demonstrating that evasive language cannot hide moral culpability."
+        "Letting anger drive you to seek revenge can cost you your lasting liberty.",
+        "Pretending to talents you do not possess only exposes what you lack.",
+        "High wealth attracts danger, while humble simplicity travels in safety."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Mules Laden with Corn and Gold\" is: “Beware the dangers of pride, avarice, and attachment to worldly goods.” — The moral of this fable underscores the dangers of pride, avarice, and attachment to worldly goods, contrasting it with the safety and wisdom found in humility and detachment."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Mules Laden with Corn and Gold\" is: “High wealth attracts danger, while humble simplicity travels in safety.” — The moral of this fable underscores the dangers of pride, avarice, and attachment to worldly goods, contrasting it with the safety and wisdom found in humility and detachment."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Mules Laden with Corn and Gold\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Prudence — thinking ahead and weighing consequences before acting.",
-        "Humility — knowing our true measure and resisting pride or vanity."
+        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Perseverance — steady, faithful effort even when progress feels slow.",
+        "Contentment — valuing real, present blessings over greed or illusion."
       ],
       "answerIndex": 2,
       "explanation": "This fable tells the story of two mules traveling a dangerous road. In family life: Children can apply this fable by learning to value family relationships, character, and shared experiences more than material possessions or…"

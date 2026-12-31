@@ -2,8 +2,8 @@
   "id": "fable_173",
   "number": 173,
   "title": "Jupiter and the Herdsman",
-  "theme": "Discernment",
-  "shortMoral": "The Herdsman's actions in offer a rich opportunity for moral reflection through the lenses of Catholic theology and philosophy:.",
+  "theme": "Prudence",
+  "shortMoral": "Be careful what you wish for; getting your wish may bring a danger you did not expect.",
   "summary": "This fable recounts the tale of a Herdsman who loses a young Heifer and earnestly prays to Jupiter for assistance in finding the thief, promising to sacrifice a Kid if his prayer is answered.",
   "audioFile": "fable_173.mp3",
   "imageFile": "fable_173.webp",
@@ -21,18 +21,18 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"Jupiter and the Herdsman\"?",
       "choices": [
-        "The Herdsman's actions in offer a rich opportunity for moral reflection through the lenses of Catholic theology and philosophy:.",
-        "Remember the importance of cultivating one's unique talents and making genuine, original contributions.",
-        "Resonates deeply with principles taught in classical philosophy and Christian theology."
+        "Be careful what you wish for; getting your wish may bring a danger you did not expect.",
+        "An elaborate disguise often tangles up the deceiver when escape is needed most.",
+        "A humble, quiet station often brings safety that lofty rank cannot buy."
       ],
       "answerIndex": 0,
-      "explanation": "The moral of \"Jupiter and the Herdsman\" is: “The Herdsman's actions in offer a rich opportunity for moral reflection through the lenses of Catholic theology and philosophy:.” — The Herdsman's actions in \"Jupiter and the Herdsman\" offer a rich opportunity for moral reflection through the lenses of Catholic theology and philosophy:"
+      "explanation": "The moral of \"Jupiter and the Herdsman\" is: “Be careful what you wish for; getting your wish may bring a danger you did not expect.” — The Herdsman's actions in \"Jupiter and the Herdsman\" offer a rich opportunity for moral reflection through the lenses of Catholic theology and philosophy:"
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"Jupiter and the Herdsman\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Discernment — judging true worth instead of being fooled by appearances.",
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Prudence — thinking ahead and weighing consequences before acting.",
         "Unity & Friendship — working together for the common good."
       ],
       "answerIndex": 1,

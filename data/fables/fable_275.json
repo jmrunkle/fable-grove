@@ -2,8 +2,8 @@
   "id": "fable_275",
   "number": 275,
   "title": "The Beggar and his Dog",
-  "theme": "Contentment",
-  "shortMoral": "Beware the dangers of self-serving greed, the injustice of neglecting dependents, and the cyclical nature of exploitation.",
+  "theme": "Justice",
+  "shortMoral": "Greed that steals from the poorest exposes a heart emptier than theirs.",
   "summary": "This fable introduces us to a Beggar and his faithful Dog, seated at the gate of a noble courtier, about to partake of fragments from the kitchen.",
   "audioFile": "fable_275.mp3",
   "imageFile": "fable_275.webp",
@@ -21,19 +21,19 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Beggar and his Dog\"?",
       "choices": [
-        "Beware the dangers of self-serving greed, the injustice of neglecting dependents, and the cyclical nature of exploitation.",
-        "It is easy to despise what you cannot get.",
-        "Remember the importance of prudence and the perils of rash judgment."
+        "Do not throw away good teaching and proven method before you have mastered your balance.",
+        "Pride in fine dress is hollow when it scorns the humble hands that made it.",
+        "Greed that steals from the poorest exposes a heart emptier than theirs."
       ],
-      "answerIndex": 0,
-      "explanation": "The moral of \"The Beggar and his Dog\" is: “Beware the dangers of self-serving greed, the injustice of neglecting dependents, and the cyclical nature of exploitation.” — The moral of \"The Beggar and his Dog\" illuminates the dangers of self-serving greed, the injustice of neglecting dependents, and the cyclical nature of exploitation, even among the poor."
+      "answerIndex": 2,
+      "explanation": "The moral of \"The Beggar and his Dog\" is: “Greed that steals from the poorest exposes a heart emptier than theirs.” — The moral of \"The Beggar and his Dog\" illuminates the dangers of self-serving greed, the injustice of neglecting dependents, and the cyclical nature of exploitation, even among the poor."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Beggar and his Dog\"?",
       "choices": [
-        "Contentment — valuing real, present blessings over greed or illusion.",
         "Justice — fairness, kindness, and refusing to abuse power over the weak.",
-        "Self-Control — mastering impulses, anger, and appetite with calm reason."
+        "Truth & Honesty — speaking plainly and seeing past flattery or deceit.",
+        "Unity & Friendship — working together for the common good."
       ],
       "answerIndex": 0,
       "explanation": "This fable introduces us to a Beggar and his faithful Dog, seated at the gate of a noble courtier, about to partake of fragments from the kitchen. In family life: Students can apply this fable by practicing equitable sharing and prioritizing the needs of all family members, espec"

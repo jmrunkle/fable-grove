@@ -2,8 +2,8 @@
   "id": "fable_333",
   "number": 333,
   "title": "The Ostrich and the Pelican",
-  "theme": "Justice",
-  "shortMoral": "Seek the profound virtue of sacrificial love, particularly parental duty, and the deep joy found in self-giving.",
+  "theme": "Gratitude",
+  "shortMoral": "True love finds joy in giving itself for the care of those it cherishes.",
   "summary": "This fable introduces us to a striking contrast in parental philosophy, embodied by the Ostrich and the Pelican.",
   "audioFile": "fable_333.mp3",
   "imageFile": "fable_333.webp",
@@ -21,21 +21,21 @@
       "isMoralQuestion": true,
       "question": "What is the main moral of \"The Ostrich and the Pelican\"?",
       "choices": [
-        "Take heed of the virtues of humility, docility, and prudence, while cautioning against the vices of pride and presumption.",
-        "Pride and foolish ambition to seem greater than we are end in ruin.",
-        "Seek the profound virtue of sacrificial love, particularly parental duty, and the deep joy found in self-giving."
+        "True character is shown by removing obstacles for others, not stepping past them.",
+        "A cruel master who starves and overloads his helper has only himself to blame for the breakdown.",
+        "True love finds joy in giving itself for the care of those it cherishes."
       ],
       "answerIndex": 2,
-      "explanation": "The moral of \"The Ostrich and the Pelican\" is: “Seek the profound virtue of sacrificial love, particularly parental duty, and the deep joy found in self-giving.” — The core moral of \"The Ostrich and the Pelican\" is the profound virtue of sacrificial love, particularly parental duty, and the deep joy found in self-giving."
+      "explanation": "The moral of \"The Ostrich and the Pelican\" is: “True love finds joy in giving itself for the care of those it cherishes.” — The core moral of \"The Ostrich and the Pelican\" is the profound virtue of sacrificial love, particularly parental duty, and the deep joy found in self-giving."
     },
     {
       "question": "Which virtue or lesson from the exposition best fits \"The Ostrich and the Pelican\"?",
       "choices": [
-        "Justice — fairness, kindness, and refusing to abuse power over the weak.",
         "Unity & Friendship — working together for the common good.",
-        "Perseverance — steady, faithful effort even when progress feels slow."
+        "Gratitude — appreciating our own gifts instead of complaining or envying others.",
+        "Prudence — thinking ahead and weighing consequences before acting."
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "This fable introduces us to a striking contrast in parental philosophy, embodied by the Ostrich and the Pelican. In family life: This fable directly applies to the sacrifices parents make for their children."
     }
   ]
