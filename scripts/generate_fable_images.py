@@ -18,26 +18,25 @@ from pathlib import Path
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-DEFAULT_MODEL_ID = "OpenVINO/LCM_Dreamshaper_v7-fp16-ov"
-DEFAULT_MODEL_DIR = Path("models/lcm-dreamshaper-v7-ov")
+DEFAULT_MODEL_ID = "OpenVINO/Juggernaut-XL-v9-int8-ov"
+DEFAULT_MODEL_DIR = Path("models/juggernaut-xl-v9-int8-ov")
 
-STYLE_PREAMBLE = (
-    "classic children's storybook watercolor and ink illustration, "
-    "warm cream paper, moss green forest, and golden amber sunlight palette, "
-    "gentle friendly expressive animals, cozy Beatrix Potter inspired picture book art, "
-    "soft natural lighting, rich woodland background, clean composition, no text"
+STYLE_SUFFIX = (
+    "Warm classic watercolor and ink children's storybook illustration, "
+    "soft natural woodland lighting, gentle expressive characters, completely textless artwork."
 )
 
 NEGATIVE_PROMPT = (
     "text, words, letters, caption, title, watermark, signature, logo, frame, border, "
-    "scary, dark, gore, blood, violence, horror, creepy, deformed, mutated, extra limbs, "
-    "bad anatomy, blurry, low quality, photorealistic, modern clothing, 3d render"
+    "human clothes, dress, hat, scary, dark, gore, blood, violence, horror, creepy, "
+    "deformed, mutated, extra limbs, hybrid animal, bad anatomy, blurry, low quality, "
+    "photorealistic, 3d render"
 )
 
 CURATED_SCENES: dict[int, str] = {
-    1: "two small green frogs sitting beside a stone wishing well in a sunlit dry meadow, one frog looking thoughtfully down into the deep cool water while the other pauses cautiously at the stone rim",
-    120: "a friendly russet fox standing under a wooden garden arbor, looking up longingly at lush bunches of purple grapes hanging high out of reach in golden afternoon sunlight",
-    136: "a cheerful green tortoise walking steadily along a winding dirt forest path ahead of a confident brown hare napping peacefully beneath a leafy oak tree, woodland hills in the background",
+    1: "Two green frogs sitting on the mossy stone rim of an old round wishing well in a dry sunny meadow, one frog peering down into the deep dark water inside the well.",
+    120: "A single red fox standing on its hind legs under a wooden garden trellis, reaching upward toward bunches of ripe purple grapes hanging high out of reach on leafy green vines.",
+    136: "A small green tortoise walking steadily forward along a sunlit dirt forest path in the foreground, while a brown hare sleeps curled up under a large oak tree in the background.",
 }
 
 
@@ -48,10 +47,9 @@ def build_prompt(fable: dict) -> str:
         scene = CURATED_SCENES[num]
     else:
         story = re.sub(r"\s+", " ", str(fable.get("story", ""))).strip()
-        # Strip dialogue quotes slightly and take opening visual sentences
         snippet = re.sub(r'[“”"]', "", story)[:220].rsplit(" ", 1)[0].strip()
-        scene = f"{title}: {snippet}"
-    return f"{STYLE_PREAMBLE}, depicting {scene}"
+        scene = f"{title}. {snippet}"
+    return f"{scene} {STYLE_SUFFIX}"
 
 
 def parse_id_list(ids_arg: str | None) -> set[int] | None:
@@ -133,10 +131,10 @@ def main() -> int:
     parser.add_argument("--start", type=int, default=1, help="First fable number (default: 1)")
     parser.add_argument("--end", type=int, default=399, help="Last fable number inclusive (default: 399)")
     parser.add_argument("--limit", type=int, default=None, help="Optional max images to generate this run")
-    parser.add_argument("--width", type=int, default=768, help="Image width (default: 768)")
-    parser.add_argument("--height", type=int, default=512, help="Image height (default: 512)")
-    parser.add_argument("--steps", type=int, default=8, help="Inference steps (LCM models look crisp at 6-8 steps)")
-    parser.add_argument("--guidance", type=float, default=1.5, help="CFG guidance scale (LCM models use 1.0-2.0)")
+    parser.add_argument("--width", type=int, default=896, help="Image width, multiple of 64 (default: 896)")
+    parser.add_argument("--height", type=int, default=576, help="Image height, multiple of 64 (default: 576)")
+    parser.add_argument("--steps", type=int, default=20, help="Inference steps (default: 20 for SDXL; use 6-8 for LCM)")
+    parser.add_argument("--guidance", type=float, default=6.5, help="CFG guidance scale (default: 6.5 for SDXL; use 1.0-2.0 for LCM)")
     parser.add_argument("--quality", type=int, default=84, help="WebP quality 1-100 (default: 84)")
     parser.add_argument("--overwrite", action="store_true", help="Regenerate images even if file already exists")
     args = parser.parse_args()
