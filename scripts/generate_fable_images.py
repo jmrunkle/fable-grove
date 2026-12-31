@@ -33,6 +33,27 @@ NEGATIVE_PROMPT = (
     "blurry, low quality, photorealistic, 3d render"
 )
 
+NEGATIVE_PROMPT_WITH_HUMANS = (
+    "text, words, letters, caption, title, watermark, signature, logo, frame, border, "
+    "scary, dark, gore, blood, violence, horror, creepy, dead, corpse, skeleton, "
+    "deformed, mutated, extra limbs, hybrid animal, bad anatomy, "
+    "blurry, low quality, photorealistic, 3d render"
+)
+
+HUMAN_WORD_PATTERN = re.compile(
+    r"\b("
+    r"man|men|boy|farmer|gardener|carpenter|shepherd|shepherds|miser|hunter|"
+    r"thief|thieves|aesop|fisherman|fishermen|angler|fowler|sportsman|master|"
+    r"villagers|traveler|explorers|hero|hermit|wife|woman|lady|children|son|"
+    r"bird-catcher|storyteller|cloaked"
+    r")\b",
+    re.IGNORECASE,
+)
+
+
+def select_negative_prompt(prompt: str) -> str:
+    return NEGATIVE_PROMPT_WITH_HUMANS if HUMAN_WORD_PATTERN.search(prompt) else NEGATIVE_PROMPT
+
 HARSH_WORD_PATTERN = re.compile(
     r"\b("
     r"kill(?:ed|ing|s)?|devour(?:ed|ing|s)?|eaten|eat(?:ing|s)?(?=\s+(?:him|her|them|it|the\s+(?:lamb|kid|mouse|mice|frog|bird|cock|hen|hare|sheep|goat|calf)))|"
@@ -85,30 +106,77 @@ CURATED_SCENES: dict[int, str] = {
     190: "A plump speckled brown hen standing safely inside a wooden farmyard coop talking cautiously to a red fox standing outside the fence.",
     197: "A patient gray donkey standing on the left facing a bright orange red fox sitting on the right in a sunlit country lane.",
     198: "A bright red fox looking upward from a grassy meadow toward a proud colorful rooster crowing from a mossy stone wall.",
+    210: "A brown chimpanzee monkey, a gray donkey, and a tiny black mole on dirt hill, three separate different animals standing apart in a meadow.",
+    212: "A huge roaring golden lion with big fluffy mane on the right side facing a tiny bright orange red fox on the left side, extreme size difference.",
+    214: "A tall glossy brown horse standing on the left looking down at a plump pink pig with a curly tail lying in straw on the right along a sunny lane.",
     215: "A kind wise traveler in a long blue cloak walking along a sunny stone path carrying two woven cloth sacks, one hanging in front and one behind.",
+    216: "A sturdy dark brown wild boar with white tusks standing on the left facing a patient gray long-eared donkey standing on the right on a forest trail.",
     217: "A patient gray donkey walking on the left beside a golden lion standing on the right along a sunlit grassy hillside.",
+    219: "A friendly gray bottlenose dolphin swimming in sparkling blue ocean waves carrying a brown monkey sitting safely on its back near a sunny Greek coast.",
     221: "A fluffy orange tabby cat sitting on the left next to a sleek red fox sitting on the right on a sunny garden path.",
+    222: "A tall white horse standing in a green pasture on the right while a gray wolf and an orange fox watch from bushes on the left.",
     224: "A small bright green frog sitting on a lily pad in a pond looking up at a red fox perched on the mossy bank.",
     225: "A modestly clothed bearded farmer in a wool tunic standing beside a smooth round stone at a sunlit country garden pool.",
+    227: "A giant bright green grasshopper standing on a branch right next to a large brown owl in a sunny oak tree, two distinct creatures.",
     230: "A bearded traveler wearing a heavy warm wool cloak and boots gently blowing on his hands beside a small cozy campfire in snowy woods.",
     237: "A gray donkey with long ears wearing a loose golden lion fur cape over its back trotting proudly across a sunny meadow.",
     250: "A huge dark brown grizzly bear sitting on the left talking peacefully to a small bright orange red fox on the right on a mossy forest trail.",
+    254: "A human elderly bearded man in blue robes walking with a human little boy holding a rope leading a gray donkey behind them on a village road.",
     259: "A friendly spotted hunting dog bounding cheerfully across a golden meadow behind a quick little brown rabbit.",
-    261: "A majestic golden lion standing on the left facing a lean dark gray wolf on the right in a sunlit forest clearing.",
+    261: "A large golden maned lion standing on the left facing a lean dark gray timber wolf with pointed ears on the right in a sunny forest clearing.",
+    266: "A tiny reddish-brown ant on a leafy garden path on the left looking up at a smooth golden butterfly chrysalis cocoon hanging from a twig on the right.",
+    267: "A close-up macro of a yellow striped honeybee facing a black shiny housefly with big red eyes on a wooden beehive ledge.",
+    269: "A fluffy brown rabbit sitting beside a white sheep, a tall brown horse, and a spotted brown cow in a sunny green meadow.",
+    273: "A human bearded man standing on the left leading a four-legged gray donkey wearing saddle baskets on the right, normal human face, distinct animal donkey.",
+    280: "One plump gray-white farm goose standing in green grass in the foreground looking out at three graceful long-necked white swans swimming in a pond behind.",
     281: "A large gentle brown mastiff dog sitting beside a calm pond watching a white farm goose waddling peacefully along the grassy bank.",
+    284: "A huge gentle brown horned ox resting in a sunny meadow with a clearly visible black winged housefly perched right on the tip of its horn.",
     294: "An old-fashioned farmer in a linen shirt holding a wooden flail and bundles of golden wheat sheaves beside a rustic stone barn, no machines.",
+    299: "A fuzzy black garden spider sitting in a round lacy white web on the left next to a plump white silkworm caterpillar on a green leaf on the right.",
+    300: "A sleek black bird perched on a rock overlooking a clear cutaway pond filled with five bright orange goldfish swimming below the surface.",
+    303: "A bearded rustic bird-catcher holding a folded rope net standing near bushes on the left looking up at a colorful flock of woodland birds flying on the right.",
+    304: "A giant brown mastiff dog standing calmly on the left while four tiny shaggy scruffy puppy dogs yip around him on the right in a village lane.",
+    305: "A rustic country farmer wearing a hat and vest standing by a wooden fence on the left looking up at a glossy black raven perched on a branch on the right.",
     306: "A large golden lion on the left calmly looking at a patient gray donkey standing on the right on a sunlit mountain path.",
+    310: "A spotted golden wild cat lynx sitting on grass on the left staring at a small plump black mole poking out of a dark brown dirt mound on the right.",
+    311: "A human carpenter wearing a white shirt and brown apron sawing a log in a workshop, while a small brown pet monkey watches from a wooden stool.",
+    313: "A sleek orange cat crouched behind a garden wall looking across at a flock of six plump gray-and-white pigeons pecking seeds on cobblestones.",
+    315: "A majestic golden lion standing on a hill overlooking a group of animals below: a big brown bear, a red fox, a gray wolf, and a brown deer.",
+    316: "A red fox on the left, a white fluffy bunny rabbit in the middle, and a long skinny brown ferret weasel on the right, three separate animals.",
     319: "A smiling farm wife in a long modest apron and bonnet walking along a sunny garden path carrying a basket, while a glossy black raven perches on a wooden fence post, no bicycles.",
     320: "A dark gray wolf standing near pine trees on the left looking down at a small white woolly lamb standing beside a shallow stream on the right.",
-    336: "A cheerful gardener in a straw hat and tunic gently leading a gray donkey carrying baskets of cabbages and carrots through a lush garden.",
+    324: "A wise large gray elephant standing on the left in a sunny clearing speaking to a diverse group of animals on the right: a lion, deer, red fox, and rabbit.",
+    325: "Two bearded fishermen holding fishing nets on a sunlit pond bank on the right while three bright silvery fish swim visibly underwater in the foreground on the left.",
+    326: "A split underwater pond view showing a green mother frog sitting on a lily pad above and three cute black baby tadpoles with tails swimming underwater below.",
+    332: "Three birds on sunlit oak branches: a small dark gray jackdaw on the left, a large majestic brown eagle in the center, and a black-and-white long-tailed magpie on the right.",
+    333: "A tall long-necked black-and-white ostrich standing on the left facing a large white pelican with a wide yellow pouched bill standing on the right by a sunlit marsh.",
+    336: "A smiling human bearded farmer wearing a straw hat and blue overalls holding a watering can, standing beside a four-legged gray donkey carrying vegetable baskets.",
+    341: "A big brown garden spider hanging in a giant spider web on the left window frame, beside a plump pale white caterpillar spinning silk on a leaf on the right.",
     342: "A hardworking young man in a neat linen shirt crafting wood at a sunlit bench on the left while a sleepy friend in a shirt naps on a mossy bank on the right.",
+    344: "Inside a cozy wooden cabin three human bearded men sit eating at a table, while outside the open doorway a gray wolf peeks in.",
     348: "A sleek red fox sitting on the left facing a fluffy gray house cat sitting calmly on the right beneath a shady oak tree.",
+    349: "A fluffy orange tabby cat sitting on a stone wall looking up at a big dark brown winged bat hanging upside down from a tree branch above.",
+    351: "A big round-eyed barn owl perched on the left branch beside a tiny colorful singing brown bird perched on the right branch in a moonlit garden.",
     352: "A pair of round antique brass reading spectacles resting neatly on an open parchment storybook on a sunlit wooden table.",
+    353: "An elderly bearded human miser seated at a wooden desk counting gold coins on the left while a black-and-white long-tailed magpie holds a shiny coin in its beak on the right.",
+    356: "A human hunter in green coat holding a bow standing beside a large orange striped tiger and a small red fox in a sunny forest.",
+    359: "A huge plump dark bronze turkey with a giant fanned tail feathers standing right beside two small colorful red-combed roosters in a sunny barnyard.",
+    360: "Two human men in dark cloaks running startled outside an open wooden barn door while a huge grizzly bear stands inside the barn doorway.",
+    364: "A plump blue-gray cuckoo bird perched on a blooming branch looking at a large fuzzy yellow-and-black bumblebee flying right in front of it.",
+    365: "Two different dogs sitting face to face on a sunny lane: a tiny curly-eared white-and-brown spaniel on the left and a huge short-haired tan mastiff on the right.",
     366: "Two modestly clothed explorers in historical long coats shaking hands warmly beside a calm blue river lined with autumn trees.",
     367: "A strong bearded Greek hero wearing a modest brown draped tunic holding a wooden walking staff on a sunny hillside trail.",
     368: "A classical carved stone bust resting on a tall mossy garden pedestal with a tiny spiral-shelled garden snail creeping peacefully up its base.",
+    373: "A kindly bearded ancient Greek storyteller in a cream tunic leaning over a wooden fence on the left smiling at four plump hens and a rooster in a yard on the right.",
+    375: "A giant shiny silver salmon fish jumping high out of a blue river splash right in front of a human fisherman holding a fishing pole on the bank.",
+    376: "A macro close-up of a round yellow striped honeybee sitting on a straw beehive facing a thin skinny brown mosquito gnat flying in front of it.",
+    378: "Clear sunlit underwater stream showing three distinct fish swimming left to right: a large speckled trout, a smaller young trout, and a slender silver gudgeon beneath a floating fly.",
+    380: "A mallard duck with a shiny green head floating in blue water facing a plump brown shorebird with a very long straight beak standing on the grassy bank.",
     381: "A big brown bear standing at the edge of a sunny farmyard watching three plump white and brown hens pecking corn near a wooden coop.",
+    382: "A bumpy brown toad sitting beside a mossy stone on the left looking up at a delicate golden winged mayfly hovering over wildflowers on the right.",
+    393: "A large wise brown barn owl sitting beside a tiny brown sparrow in a nest and a slender gray cuckoo bird perched on the same oak tree branch.",
     395: "An elderly bearded hermit in a long brown hooded robe sitting quietly beneath an oak tree beside a gentle brown bear in a sunlit forest.",
+    396: "A countryside sportsman in a tweed jacket and cap walking along a sunlit heather path on the left accompanied by a floppy-eared brown-and-white spaniel dog on the right.",
 }
 
 
@@ -281,11 +349,12 @@ def main() -> int:
         seed = 1000 + int(entry["number"]) * 37 + int(args.seed_offset) * 1009
 
         is_lcm = "lcm" in str(model_dir).lower() or "lcm" in str(args.model_id).lower()
+        neg = None if is_lcm else select_negative_prompt(prompt)
         t0 = time.perf_counter()
         tensor = generate_one(
             pipe,
             prompt=prompt,
-            negative_prompt=None if is_lcm else NEGATIVE_PROMPT,
+            negative_prompt=neg,
             width=args.width,
             height=args.height,
             steps=args.steps,
