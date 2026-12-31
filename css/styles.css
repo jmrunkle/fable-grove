@@ -1018,15 +1018,34 @@ select {
   color: var(--moss-dark);
 }
 
-/* Moral Banner (Hide / Reveal) */
+/* Storybook Illustration Frame */
+.fable-illustration {
+  max-width: var(--measure);
+  margin: 0 auto 1.65rem;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1.5px solid var(--border);
+  background: var(--paper-soft);
+  box-shadow: var(--shadow-md);
+}
+
+.fable-illustration img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+/* Illuminated Moral Banner (Visible by default with optional Hide toggle) */
 .moral-banner {
   max-width: var(--measure);
-  margin: 0 auto 1.5rem;
-  border-radius: var(--radius-md);
-  border: 1px solid rgba(200, 141, 50, 0.42);
-  border-left: 5px solid var(--amber);
-  background: linear-gradient(135deg, var(--amber-tint) 0%, #FFF9EC 100%);
-  padding: 1.05rem 1.2rem;
+  margin: 0 auto 1.65rem;
+  border-radius: var(--radius-lg);
+  border: 1.5px solid rgba(200, 141, 50, 0.55);
+  border-left: 6px solid var(--amber);
+  background: linear-gradient(135deg, #FDF4DF 0%, #FFFBF2 65%, #FBF3DF 100%);
+  padding: 1.25rem 1.45rem;
+  box-shadow: 0 6px 22px rgba(200, 141, 50, 0.14), inset 0 0 0 1px rgba(255, 255, 255, 0.65);
 }
 
 .moral-banner-top {
@@ -1037,20 +1056,32 @@ select {
   flex-wrap: wrap;
 }
 
+.moral-heading-group {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+}
+
 .moral-title {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
   font-family: var(--font-serif);
-  font-size: 1.08rem;
+  font-size: 1.14rem;
   font-weight: 700;
   color: var(--amber-dark);
   margin: 0;
 }
 
+.moral-toggle-btn {
+  color: var(--ink-muted);
+  font-size: 0.8rem;
+}
+
 .moral-body {
-  margin-top: 0.75rem;
-  padding-top: 0.75rem;
+  margin-top: 0.8rem;
+  padding-top: 0.85rem;
   border-top: 1px dashed rgba(200, 141, 50, 0.45);
   animation: fadeSlide 220ms ease;
 }
@@ -1062,9 +1093,10 @@ select {
 .moral-quote {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: 1.2rem;
+  font-size: 1.32rem;
   font-style: italic;
-  line-height: 1.5;
+  font-weight: 600;
+  line-height: 1.45;
   color: var(--ink);
 }
 
@@ -1520,6 +1552,154 @@ select {
   border-radius: var(--radius-md);
   background: var(--paper);
   border: 1px solid var(--border);
+}
+
+/* Key Moral Question Highlight */
+.quiz-card.is-moral-question {
+  border-color: rgba(200, 141, 50, 0.5);
+  border-left: 5px solid var(--amber);
+  background: linear-gradient(135deg, #FFFBF1 0%, var(--paper) 100%);
+}
+
+.quiz-question-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.35rem;
+}
+
+.quiz-question-meta .quiz-question-label {
+  margin-bottom: 0;
+}
+
+.moral-q-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.14rem 0.55rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  background: var(--amber-tint);
+  color: var(--amber-dark);
+  border: 1px solid rgba(200, 141, 50, 0.42);
+}
+
+.quiz-summary-moral {
+  margin: 0.4rem 0 0 !important;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.96rem !important;
+  color: var(--ink) !important;
+}
+
+/* Bidirectional Match-Up Additions */
+.matchup-setup-grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.hud-dir-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.18rem 0.58rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  background: var(--moss-tint);
+  color: var(--moss-dark);
+  border: 1px solid rgba(74, 107, 83, 0.28);
+}
+
+.hud-dir-badge.is-reverse {
+  background: var(--plum-tint);
+  color: var(--plum);
+  border-color: rgba(109, 89, 122, 0.28);
+}
+
+.matchup-moral-prompt {
+  padding: 1.3rem 1.4rem;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, #FDF4DF 0%, #FFFDF8 100%);
+  border: 1.5px solid rgba(200, 141, 50, 0.48);
+  border-left: 5px solid var(--amber);
+}
+
+.matchup-moral-eyebrow {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--amber-dark);
+  margin-bottom: 0.45rem;
+}
+
+.matchup-moral-quote {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+.matchup-feedback {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.matchup-feedback-thumb {
+  width: 96px;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.matchup-feedback-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.up-next-thumb {
+  width: 132px;
+  aspect-ratio: 3 / 2;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+  box-shadow: var(--shadow-sm);
+}
+
+.up-next-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 720px) {
+  .matchup-setup-grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .matchup-feedback {
+    flex-direction: column;
+  }
+
+  .matchup-feedback-thumb {
+    width: 140px;
+  }
+
+  .up-next-thumb {
+    width: 100%;
+    max-width: 240px;
+  }
 }
 
 .matchup-deck-pill {

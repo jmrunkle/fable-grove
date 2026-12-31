@@ -10,6 +10,13 @@
  */
 export const AUDIO_BASE_URL = "https://pub-2647d98ba3c04f4ca0e9f0cbf772352c.r2.dev/fables/";
 
+/**
+ * Public Cloudflare R2 base URL for optional storybook illustrations
+ * (`images/fable_001.webp` ... `images/fable_399.webp`).
+ * Missing or offline images hide gracefully with no broken icons.
+ */
+export const IMAGE_BASE_URL = "https://pub-2647d98ba3c04f4ca0e9f0cbf772352c.r2.dev/images/";
+
 export const STORAGE_KEYS = {
   progress: "fable_grove_progress_v1",
   speed: "fable_grove_speed_v1",

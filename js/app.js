@@ -2,6 +2,7 @@ import {
   AUDIO_BASE_URL,
   DATA_INDEX_URL,
   FEATURED_IDS,
+  IMAGE_BASE_URL,
   PAGE_SIZE,
   PLAYBACK_SPEEDS,
 } from "./config.js";
@@ -309,6 +310,18 @@ function getNormalizedAudioBaseUrl() {
   return trimmed.endsWith("/") ? trimmed : `${trimmed}/`;
 }
 
+function getNormalizedImageBaseUrl() {
+  const trimmed = (IMAGE_BASE_URL || "").trim();
+  if (!trimmed) return "";
+  return trimmed.endsWith("/") ? trimmed : `${trimmed}/`;
+}
+
+function getFableImageUrl(fable) {
+  const base = getNormalizedImageBaseUrl();
+  if (!base || !fable?.imageFile) return "";
+  return `${base}${encodeURIComponent(fable.imageFile).replace(/%2F/g, "/")}`;
+}
+
 function getThemeBadgeClass(theme) {
   const plumThemes = new Set(["Humility", "Truth & Honesty", "Contentment", "Discretion"]);
   const amberThemes = new Set(["Perseverance", "Diligence", "Gratitude", "Wisdom"]);
@@ -502,6 +515,11 @@ function renderLibraryView(container) {
         nextFable
           ? `
         <section class="up-next-card" aria-label="Up Next recommended fable">
+          ${
+            getFableImageUrl(nextFable)
+              ? `<div class="up-next-thumb"><img src="${escapeHtml(getFableImageUrl(nextFable))}" alt="" loading="lazy" decoding="async"></div>`
+              : ""
+          }
           <div class="up-next-main">
             <div class="up-next-meta">
               <span class="up-next-eyebrow">${oakLeafSvg({ complete: false, size: 16 })} Up Next on Your Trail · Fable ${nextFable.number} of ${total}</span>
@@ -624,6 +642,10 @@ function renderLibraryView(container) {
 
     <div id="fable-grid-slot"></div>
   `;
+
+  // Gracefully remove Up Next thumbnail if illustration is not uploaded yet or offline
+  const upNextThumb = container.querySelector(".up-next-thumb img");
+  upNextThumb?.addEventListener("error", () => upNextThumb.closest(".up-next-thumb")?.remove());
 
   const searchInput = container.querySelector("#fable-search");
   searchInput?.addEventListener("input", (e) => {
@@ -1030,22 +1052,33 @@ async function renderReaderView(container, fableId) {
 
         <section class="audio-panel" id="audio-panel" aria-label="Narration controls"></section>
 
+        ${
+          getFableImageUrl(fable)
+            ? `<figure class="fable-illustration" id="fable-illustration">
+                <img src="${escapeHtml(getFableImageUrl(fable))}" alt="Storybook illustration for ${escapeHtml(fable.title)}" loading="lazy" decoding="async">
+              </figure>`
+            : ""
+        }
+
         <section class="fable-story" aria-label="Fable story">
           ${renderStoryParagraphs(fable.story)}
         </section>
 
-        <section class="moral-banner" aria-label="The Moral">
+        <section class="moral-banner is-illuminated" aria-label="The Moral">
           <div class="moral-banner-top">
-            <h2 class="moral-title">${ICONS.lantern} The Moral</h2>
+            <div class="moral-heading-group">
+              <h2 class="moral-title">${ICONS.lantern} The Moral to Remember</h2>
+              <span class="${getThemeBadgeClass(fable.theme)}">${escapeHtml(fable.theme)}</span>
+            </div>
             <button
               type="button"
-              class="btn btn-amber btn-sm"
+              class="btn btn-ghost btn-sm moral-toggle-btn"
               id="toggle-moral-btn"
-              aria-expanded="false"
+              aria-expanded="true"
               aria-controls="moral-body"
-            >Reveal the Moral</button>
+            >Hide Moral</button>
           </div>
-          <div class="moral-body" id="moral-body" hidden>
+          <div class="moral-body" id="moral-body">
             <p class="moral-quote">“${escapeHtml(fable.shortMoral)}”</p>
             <p class="moral-hint">Pause for a moment: how did the characters’ choices lead to this lesson?</p>
           </div>
@@ -1066,6 +1099,10 @@ async function renderReaderView(container, fableId) {
     </article>
   `;
 
+  // Gracefully hide illustration frame if image isn't uploaded yet or offline
+  const illuImg = container.querySelector("#fable-illustration img");
+  illuImg?.addEventListener("error", () => illuImg.closest("#fable-illustration")?.remove());
+
   mountAudioPlayer(container.querySelector("#audio-panel"), fable);
 
   const toggleBtn = container.querySelector("#toggle-moral-btn");
@@ -1079,7 +1116,7 @@ async function renderReaderView(container, fableId) {
     } else {
       moralBody.setAttribute("hidden", "");
       toggleBtn.setAttribute("aria-expanded", "false");
-      toggleBtn.textContent = "Reveal the Moral";
+      toggleBtn.textContent = "Show Moral";
     }
   });
 
@@ -1110,6 +1147,7 @@ function renderMatchUpView(container) {
     bestScore: profile.progress.matchUpBest,
     profileName: profile.name,
     nextFable,
+    imageBaseUrl: getNormalizedImageBaseUrl(),
     onBestScore: updateMatchUpBest,
     onNavigateFable: (id) => {
       window.location.hash = `#fable/${id}`;
