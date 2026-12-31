@@ -8,6 +8,7 @@
 # Local AI image generation workspace
 .venv-ov/
 generated_images/
+contact_sheets/
 models/
 
 # Secrets & local environment

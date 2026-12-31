@@ -23,20 +23,44 @@ DEFAULT_MODEL_DIR = Path("models/juggernaut-xl-v9-int8-ov")
 
 STYLE_SUFFIX = (
     "Warm classic watercolor and ink children's storybook illustration, "
-    "soft natural woodland lighting, gentle expressive characters, completely textless artwork."
+    "soft natural sunlight, textless artwork."
 )
 
 NEGATIVE_PROMPT = (
     "text, words, letters, caption, title, watermark, signature, logo, frame, border, "
     "human clothes, dress, hat, scary, dark, gore, blood, violence, horror, creepy, "
-    "deformed, mutated, extra limbs, hybrid animal, bad anatomy, blurry, low quality, "
-    "photorealistic, 3d render"
+    "dead, corpse, skeleton, deformed, mutated, extra limbs, hybrid animal, bad anatomy, "
+    "blurry, low quality, photorealistic, 3d render"
+)
+
+HARSH_WORD_PATTERN = re.compile(
+    r"\b("
+    r"kill(?:ed|ing|s)?|devour(?:ed|ing|s)?|eaten|eat(?:ing|s)?(?=\s+(?:him|her|them|it|the\s+(?:lamb|kid|mouse|mice|frog|bird|cock|hen|hare|sheep|goat|calf)))|"
+    r"blood(?:y)?|dead|death|corpse|slaughter(?:ed|ing)?|strangl(?:e|ed|ing)|"
+    r"torn\s+to\s+pieces|tear(?:ing)?\s+(?:him|her|them)\s+to\s+pieces|"
+    r"hang(?:ed|ing)?|murder(?:ed|er|ing)?|drown(?:ed|ing)?|beat(?:en|ing)?|"
+    r"wound(?:ed|s)?|carcass|butcher(?:ed|ing|s)?|shot|stab(?:bed|bing)?|"
+    r"crucify|tortur(?:e|ed)|die(?:d|s)?|dying|skull|grave|bury|buried|"
+    r"poison(?:ed|ous)?|venom|gun(?:shot)?|knife|knives|axe|bloodshed"
+    r")\b",
+    re.IGNORECASE,
 )
 
 CURATED_SCENES: dict[int, str] = {
     1: "Two green frogs sitting on the mossy stone rim of an old round wishing well in a dry sunny meadow, one frog peering down into the deep dark water inside the well.",
+    2: "A gentle tan camel standing in a warm desert oasis looking up toward golden clouds in the sky, soft woodland-and-desert storybook scene.",
+    3: "A majestic golden lion standing proudly beside a shy goat, a white sheep, and a brown calf in a sunlit forest clearing.",
+    4: "A graceful stag with tall branching antlers bending down to admire his reflection in a clear blue forest pond, wildflowers along the mossy bank.",
+    5: "A colorful farmyard rooster scratching in golden straw and discovering a sparkling blue gemstone on the sunlit barnyard ground.",
+    6: "A gentle white lamb drinking peacefully at a clear shallow brook while a sly gray wolf stands further upstream watching from the mossy bank.",
+    9: "A friendly brown dog crossing a low wooden footbridge over a calm clear stream, holding a bone in his mouth and gazing down at his reflection in the water.",
+    12: "A tiny green frog puffing out its cheeks proudly on a grassy meadow beside a huge gentle brown ox grazing nearby.",
+    14: "A cheerful group of woodland animals working together in harmony to gather apples and acorns into a woven basket under an oak tree.",
+    115: "A young shepherd boy sitting on a sunny green hillside watching a flock of fluffy white sheep, with a distant gray wolf peeking from the forest edge.",
+    117: "Two little brown mice sitting together on a mossy log in a peaceful sunny meadow sharing seeds and berries, cozy rural hillside.",
     120: "A single red fox standing on its hind legs under a wooden garden trellis, reaching upward toward bunches of ripe purple grapes hanging high out of reach on leafy green vines.",
-    136: "A small green tortoise walking steadily forward along a sunlit dirt forest path in the foreground, while a brown hare sleeps curled up under a large oak tree in the background.",
+    136: "A small green tortoise and a brown hare together on a sunlit dirt forest path, the tortoise walking steadily in the foreground on the right while the brown rabbit rests lazily under an oak tree on the left.",
+    250: "A big brown bear and a clever red fox having a friendly conversation along a sunlit woodland trail lined with ferns and mossy stones.",
 }
 
 
@@ -47,8 +71,16 @@ def build_prompt(fable: dict) -> str:
         scene = CURATED_SCENES[num]
     else:
         story = re.sub(r"\s+", " ", str(fable.get("story", ""))).strip()
-        snippet = re.sub(r'[“”"]', "", story)[:220].rsplit(" ", 1)[0].strip()
-        scene = f"{title}. {snippet}"
+        # Strip dialogue quotation marks and soften harsh classic-translation vocabulary
+        clean_story = re.sub(r'[“”"]', "", story)
+        if HARSH_WORD_PATTERN.search(clean_story):
+            # Use a gentle, non-violent storybook composition based on the title
+            scene = f"{title}, peaceful classic woodland fable scene showing the characters meeting in a sunlit meadow or forest clearing."
+        else:
+            snippet = clean_story[:145].rsplit(" ", 1)[0].rstrip(",;:")
+            if not snippet.endswith((".", "!", "?")):
+                snippet += "."
+            scene = f"{title}. {snippet}"
     return f"{scene} {STYLE_SUFFIX}"
 
 
@@ -136,6 +168,7 @@ def main() -> int:
     parser.add_argument("--steps", type=int, default=20, help="Inference steps (default: 20 for SDXL; use 6-8 for LCM)")
     parser.add_argument("--guidance", type=float, default=6.5, help="CFG guidance scale (default: 6.5 for SDXL; use 1.0-2.0 for LCM)")
     parser.add_argument("--quality", type=int, default=84, help="WebP quality 1-100 (default: 84)")
+    parser.add_argument("--seed-offset", type=int, default=0, help="Seed offset for re-rolling images deterministically (default: 0)")
     parser.add_argument("--overwrite", action="store_true", help="Regenerate images even if file already exists")
     args = parser.parse_args()
 
@@ -197,7 +230,7 @@ def main() -> int:
         fable = json.loads(shard_path.read_text(encoding="utf-8")) if shard_path.exists() else entry
         prompt = build_prompt(fable)
         out_path = args.out_dir / f"{entry['id']}.webp"
-        seed = 1000 + int(entry["number"]) * 37
+        seed = 1000 + int(entry["number"]) * 37 + int(args.seed_offset) * 1009
 
         is_lcm = "lcm" in str(model_dir).lower() or "lcm" in str(args.model_id).lower()
         t0 = time.perf_counter()
