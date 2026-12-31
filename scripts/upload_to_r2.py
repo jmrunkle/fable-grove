@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
-"""Upload compressed Aesop's Fables MP3 narrations to Cloudflare R2.
+"""Upload Fable Grove MP3 narrations or storybook illustrations to Cloudflare R2.
 
-Maps local files like:
+Audio mode (default):
   001 - The Two Frogs.mp3  ->  fables/fable_001.mp3
+
+Images mode (--mode images):
+  fable_001.webp (or 001 - *.webp / *.png / *.jpg)  ->  images/fable_001.webp
 
 Supports --dry-run using only Python stdlib.
 Real uploads require boto3 (`pip install boto3`) and environment variables:
@@ -25,37 +28,50 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 
-def discover_audio_files(source_dir: Path, prefix: str) -> tuple[list[tuple[Path, str, int]], list[str]]:
+IMAGE_MIME_TYPES = {
+    ".webp": "image/webp",
+    ".png": "image/png",
+    ".jpg": "image/jpeg",
+    ".jpeg": "image/jpeg",
+}
+
+
+def discover_files(source_dir: Path, prefix: str, mode: str) -> tuple[list[tuple[Path, str, int, str]], list[str]]:
     clean_prefix = prefix.strip("/")
     key_prefix = f"{clean_prefix}/" if clean_prefix else ""
 
-    mappings: list[tuple[Path, str, int]] = []
+    allowed_exts = {".mp3"} if mode == "audio" else set(IMAGE_MIME_TYPES.keys())
+    mappings: list[tuple[Path, str, int, str]] = []
     seen_keys: dict[str, Path] = {}
     conflicts: list[str] = []
 
-    mp3_files = sorted(
-        (p for p in source_dir.iterdir() if p.is_file() and p.suffix.lower() == ".mp3"),
+    files = sorted(
+        (p for p in source_dir.iterdir() if p.is_file() and p.suffix.lower() in allowed_exts),
         key=lambda p: p.name.lower(),
     )
 
-    for path in mp3_files:
+    for path in files:
         m = re.match(r"^(?:fable_)?(\d+)", path.stem, re.IGNORECASE)
         if not m:
             conflicts.append(f"Skipped (no leading fable number): {path.name}")
             continue
         number = int(m.group(1))
-        object_key = f"{key_prefix}fable_{number:03d}.mp3"
+        ext = ".mp3" if mode == "audio" else path.suffix.lower()
+        if ext == ".jpeg":
+            ext = ".jpg"
+        content_type = "audio/mpeg" if mode == "audio" else IMAGE_MIME_TYPES[path.suffix.lower()]
+        object_key = f"{key_prefix}fable_{number:03d}{ext}"
         if object_key in seen_keys:
             conflicts.append(f"Conflict for {object_key}: {seen_keys[object_key].name} vs {path.name}")
             continue
         seen_keys[object_key] = path
-        mappings.append((path, object_key, path.stat().st_size))
+        mappings.append((path, object_key, path.stat().st_size, content_type))
 
     mappings.sort(key=lambda item: item[1])
     return mappings, conflicts
 
 
-def upload_one(client, bucket: str, path: Path, key: str, size: int) -> str:
+def upload_one(client, bucket: str, path: Path, key: str, size: int, content_type: str) -> str:
     try:
         head = client.head_object(Bucket=bucket, Key=key)
         if head.get("ContentLength") == size:
@@ -68,34 +84,44 @@ def upload_one(client, bucket: str, path: Path, key: str, size: int) -> str:
         bucket,
         key,
         ExtraArgs={
-            "ContentType": "audio/mpeg",
+            "ContentType": content_type,
             "CacheControl": "public, max-age=31536000, immutable",
         },
     )
-    return f"DONE  {key} ({size / (1024 * 1024):.2f} MB) <- {path.name}"
+    unit = f"{size / (1024 * 1024):.2f} MB" if size >= 200 * 1024 else f"{size / 1024:.1f} KB"
+    return f"DONE  {key} ({unit}) <- {path.name}"
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Upload Fable Grove MP3 narrations to Cloudflare R2.")
+    parser = argparse.ArgumentParser(description="Upload Fable Grove audio or illustrations to Cloudflare R2.")
+    parser.add_argument("--mode", choices=["audio", "images"], default="audio", help="Asset type to upload (default: audio)")
     parser.add_argument(
         "--source",
         type=Path,
-        default=Path(r"C:\Users\jmrun\Downloads\Expositions_Audio_Compressed"),
-        help="Folder containing local compressed MP3 files",
+        default=None,
+        help="Folder containing local files (defaults to Downloads audio folder or generated_images)",
     )
-    parser.add_argument("--prefix", default="fables/", help="R2 object key prefix (default: fables/)")
+    parser.add_argument("--prefix", default=None, help="R2 object key prefix (default: fables/ for audio, images/ for images)")
     parser.add_argument("--workers", type=int, default=6, help="Concurrent upload workers (default: 6)")
     parser.add_argument("--dry-run", action="store_true", help="Print key mappings without uploading")
     args = parser.parse_args()
 
-    if not args.source.exists():
-        print(f"ERROR: Source directory not found: {args.source}", file=sys.stderr)
+    source = args.source or (
+        Path(r"C:\Users\jmrun\Downloads\Expositions_Audio_Compressed")
+        if args.mode == "audio"
+        else Path("generated_images")
+    )
+    prefix = args.prefix if args.prefix is not None else ("fables/" if args.mode == "audio" else "images/")
+
+    if not source.exists():
+        print(f"ERROR: Source directory not found: {source}", file=sys.stderr)
         return 1
 
-    mappings, conflicts = discover_audio_files(args.source, args.prefix)
-    total_bytes = sum(size for _, _, size in mappings)
+    mappings, conflicts = discover_files(source, prefix, args.mode)
+    total_bytes = sum(size for _, _, size, _ in mappings)
 
-    print(f"Found {len(mappings)} MP3 files ({total_bytes / (1024 * 1024):.2f} MB total)")
+    label = "MP3" if args.mode == "audio" else "image"
+    print(f"Found {len(mappings)} {label} files ({total_bytes / (1024 * 1024):.2f} MB total)")
     if conflicts:
         print(f"Warnings/Conflicts ({len(conflicts)}):", file=sys.stderr)
         for c in conflicts:
@@ -103,13 +129,15 @@ def main() -> int:
 
     if args.dry_run:
         preview_count = 10
-        for path, key, size in mappings[:preview_count]:
-            print(f"  {path.name} -> {key} ({size / (1024 * 1024):.2f} MB)")
+        for path, key, size, ctype in mappings[:preview_count]:
+            unit = f"{size / (1024 * 1024):.2f} MB" if size >= 200 * 1024 else f"{size / 1024:.1f} KB"
+            print(f"  {path.name} -> {key} ({unit}, {ctype})")
         if len(mappings) > preview_count * 2:
             print(f"  ... ({len(mappings) - preview_count * 2} more files) ...")
         if len(mappings) > preview_count:
-            for path, key, size in mappings[-preview_count:]:
-                print(f"  {path.name} -> {key} ({size / (1024 * 1024):.2f} MB)")
+            for path, key, size, ctype in mappings[-preview_count:]:
+                unit = f"{size / (1024 * 1024):.2f} MB" if size >= 200 * 1024 else f"{size / 1024:.1f} KB"
+                print(f"  {path.name} -> {key} ({unit}, {ctype})")
         print(f"\nDry run complete: {len(mappings)} mapped, {len(conflicts)} conflicts.")
         return 1 if any(c.startswith("Conflict") for c in conflicts) else 0
 
@@ -140,13 +168,13 @@ def main() -> int:
         region_name="auto",
     )
 
-    print(f"Uploading to R2 bucket '{bucket}' (prefix '{args.prefix}') with {args.workers} workers…")
+    print(f"Uploading {args.mode} to R2 bucket '{bucket}' (prefix '{prefix}') with {args.workers} workers…")
     done = 0
     errors = 0
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
         future_map = {
-            pool.submit(upload_one, client, bucket, path, key, size): key
-            for path, key, size in mappings
+            pool.submit(upload_one, client, bucket, path, key, size, ctype): key
+            for path, key, size, ctype in mappings
         }
         for future in concurrent.futures.as_completed(future_map):
             key = future_map[future]

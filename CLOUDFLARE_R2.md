@@ -59,3 +59,24 @@ export const AUDIO_BASE_URL = "https://pub-<id>.r2.dev/fables/";
 (Or your custom domain, e.g. `"https://audio.yourdomain.com/fables/"`.)
 
 Commit and push `js/config.js`. All 399 fables will stream on demand (`preload="none"`), and if a recording is unavailable offline, the reader automatically falls back to the browser **🔊 Read Aloud** button.
+
+## 6. Optional: Storybook Illustrations (Local Intel Arc GPU → R2 `images/`)
+Fable Grove looks for optional WebP illustrations at `${IMAGE_BASE_URL}fable_001.webp` … `fable_399.webp` (missing images hide cleanly with no broken icons).
+
+To generate locally on an Intel Arc GPU with OpenVINO GenAI (Python 3.12):
+```powershell
+py -3.12 -m venv .venv-ov
+.venv-ov\Scripts\pip.exe install openvino openvino-genai pillow huggingface-hub
+
+# Test 3 classics first
+.venv-ov\Scripts\python.exe scripts/generate_fable_images.py --ids 1,120,136 --device GPU
+
+# Or generate all 399 (resumable — skips existing .webp files)
+.venv-ov\Scripts\python.exe scripts/generate_fable_images.py --device GPU
+```
+
+Then preview and upload to R2 under `images/`:
+```powershell
+python scripts/upload_to_r2.py --mode images --source generated_images --dry-run
+python scripts/upload_to_r2.py --mode images --source generated_images --prefix "images/"
+```

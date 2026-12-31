@@ -1,8 +1,14 @@
-# Audio assets live on Cloudflare R2, never in git
+# Audio & generated image assets live on Cloudflare R2, never in git
 *.mp3
 *.wav
 *.m4a
 *.ogg
+*.webp
+
+# Local AI image generation workspace
+.venv-ov/
+generated_images/
+models/
 
 # Secrets & local environment
 .env
