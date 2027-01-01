@@ -76,7 +76,7 @@ CURATED_SCENES: dict[int, str] = {
     6: "A dark gray wolf standing on the left mossy bank looking toward a small white fluffy lamb drinking from a clear shallow stream on the right.",
     9: "A friendly brown dog crossing a low wooden footbridge over a calm clear stream, holding a bone in his mouth and gazing down at his reflection in the water.",
     12: "A tiny green frog puffing out its cheeks proudly on a grassy meadow beside a huge gentle brown ox grazing nearby.",
-    14: "A cheerful group of woodland animals working together in harmony to gather apples and acorns into a woven basket under an oak tree.",
+    14: "A weary hungry man in a modest cream linen tunic and sage-green waist sash sitting slumped on a wooden bench beside an oak table holding an untouched loaf of bread, steaming bowl of stew, and cup of water in a sunny courtyard, arms folded tightly across his chest, mouth firmly shut, legs tucked back weakly, gazing ruefully toward his empty belly.",
     15: "A flock of plump white pigeons perched on a wooden dovecote roof looking up at a brown hawk soaring overhead in a warm blue sky.",
     23: "A large golden lion resting under a shady tree on the left, looking down gently at a tiny gray mouse standing beside his paw on the right.",
     28: "A golden spotted leopard resting near a leafy tree on the left facing a solid bright orange red fox on the right in a sunny glade.",

@@ -3,6 +3,7 @@ import {
   DATA_INDEX_URL,
   FEATURED_IDS,
   IMAGE_BASE_URL,
+  IMAGE_VERSIONS,
   PAGE_SIZE,
   PLAYBACK_SPEEDS,
 } from "./config.js";
@@ -319,7 +320,9 @@ function getNormalizedImageBaseUrl() {
 function getFableImageUrl(fable) {
   const base = getNormalizedImageBaseUrl();
   if (!base || !fable?.imageFile) return "";
-  return `${base}${encodeURIComponent(fable.imageFile).replace(/%2F/g, "/")}`;
+  const url = `${base}${encodeURIComponent(fable.imageFile).replace(/%2F/g, "/")}`;
+  const ver = IMAGE_VERSIONS?.[fable.id];
+  return ver ? `${url}?v=${encodeURIComponent(ver)}` : url;
 }
 
 function getThemeBadgeClass(theme) {

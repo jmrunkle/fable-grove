@@ -17,6 +17,14 @@ export const AUDIO_BASE_URL = "https://pub-2647d98ba3c04f4ca0e9f0cbf772352c.r2.d
  */
 export const IMAGE_BASE_URL = "https://pub-2647d98ba3c04f4ca0e9f0cbf772352c.r2.dev/images/";
 
+/**
+ * Per-fable cache-busting query versions for regenerated illustrations so
+ * browsers pick up updated assets immediately despite immutable R2 caching.
+ */
+export const IMAGE_VERSIONS = {
+  fable_014: "2",
+};
+
 export const STORAGE_KEYS = {
   progress: "fable_grove_progress_v1",
   speed: "fable_grove_speed_v1",
